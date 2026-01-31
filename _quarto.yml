@@ -1,0 +1,11 @@
+project:
+  type: website
+  output-dir: docs
+  
+website: 
+  title: "Beta-lactamase enzyme variants"
+  
+format: 
+  html:
+    theme: [sky, custom-sky.scss]
+    embed-resources: true

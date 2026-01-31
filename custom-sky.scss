@@ -1,0 +1,93 @@
+/*-- scss:defaults --*/
+
+/* Base theme */
+$theme: "sky";
+
+/* Lato */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600&display=swap');
+
+$font-family-sans-serif: "Lato", sans-serif;
+$presentation-heading-font: "Lato", sans-serif;
+
+/* Colours */
+$presentation-heading-color: #2c3e50;
+$presentation-text-color: #2c3e50;
+$presentation-background-color: #f7fbfc;
+$link-color: #2980b9;
+
+/*-- scss:rules --*/
+
+.reveal h3 {
+  font-size: 0.6em;
+  font-weight: 400;
+  text-transform: none;
+  max-width: 80%;
+  margin: 0 auto 0.6em auto;
+}
+
+/* Body text: intentionally small */
+.reveal p,
+.reveal li {
+  font-size: 0.3em;
+  max-width: none;
+  width: 100%;
+  margin-left: 0;   /* Remove auto margins */
+  margin-right: 0;
+  padding-left: 10%;   /* Create 10% padding on each side */
+  padding-right: 10%;  /* This gives us the 80% content width */
+  text-align: justify;
+  box-sizing: border-box;
+  
+}
+
+
+/* SVG text inside treemap */
+svg text {
+  fill: white !important;
+  font-family: "Lato", sans-serif !important;
+  font-size: 12px;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+/* Top-level treemap labels */
+svg text:first-of-type {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Alternative: use transform scale to shrink text */
+.reveal .cell-output-display svg text {
+  font-size: 9px !important;  /* Even smaller */
+  font-weight: 400 !important;
+}
+
+/* Shared content width for text + treemap */
+.reveal .slide-content,
+.reveal p,
+.reveal li,
+.reveal .cell-output-display,
+.reveal figure {
+  max-width: 80%;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0;  /* Remove any default padding */
+  box-sizing: border-box;
+}
+
+/* Make treemap dominate vertical space */
+.reveal .cell-output-display {
+  height: 75vh;
+  }
+
+.reveal .cell-output-display svg {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* Tighten spacing below treemap */
+.reveal .cell-output-display,
+.reveal figure {
+  margin-bottom: 0.2em !important;
+}

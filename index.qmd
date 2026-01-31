@@ -1,0 +1,32 @@
+---
+format: 
+  revealjs:
+    theme: [sky, custom-sky.scss]
+    height: 1000
+
+editor: source
+---
+
+### Beta-lactamase enzymes found in *Escherichia coli*
+
+Beta-lactamase enzymes have been grouped by their functional classification: extended-spectrum beta-lactamase (ESBL), carbapenemase, AmpC, broad-spectrum, narrow-spectrum, inhibitor-resistant (IR), and unknown function.
+Click on a functional group to zoom in and view the enzyme types within that group. Click on an enzyme type to view its variants.
+
+The data was sourced from Beta-Lactamase DataBase http://www.bldb.eu/
+
+```{r}
+#| label: treemap
+#| echo: false
+#| warning: false
+#| output: false
+
+source("code/03treemap.R")
+inter <- d3tree3(p, rootname = " ")
+```
+
+```{r}
+#| label: treemap2
+#| out-width: "100%"
+
+inter
+```

@@ -1,0 +1,3185 @@
+amblerclass,protein_name,protein_variant,phenotype,functionalinformation,natural_n_or_acquired_a,species,gen_bank_id
+D,OXA,OXA-1,2d,broad spectrum view,A,NA,HQ170510
+D,OXA,OXA-2,2d,ESBL view,A,NA,DQ112222
+D,OXA,OXA-3,2d,,A,NA,L07945
+D,OXA,OXA-4,2d,narrow spectrum,A,NA,AY878717
+D,OXA,OXA-5,2d,,A,NA,AF347074
+D,OXA,OXA-6,2d,,,NA,
+D,OXA,OXA-7,2d,,A,NA,X75562
+D,OXA,OXA-8,,,,NA,
+D,OXA,OXA-9,2d,,A,NA,KQ089875
+D,OXA,OXA-10,2d,narrow spectrum,A,NA,DQ288250
+D,OXA,OXA-11,2de,ESBL,A,NA,Z22590
+D,OXA,OXA-12,2d,,N,Aeromonas sobria,U10251
+D,OXA,OXA-13,2d,,A,NA,U59183
+D,OXA,OXA-14,2de,ESBL,A,NA,KJ420612
+D,OXA,OXA-15,2de,ESBL,A,NA,U63835
+D,OXA,OXA-16*,2de,,A,NA,AF043100
+D,OXA,OXA-17,2de,ESBL,A,NA,DQ902344
+D,OXA,OXA-18,2de,ESBL,A,NA,U85514
+D,OXA,OXA-19,2de,ESBL,A,NA,AF043381
+D,OXA,OXA-20,2d,narrow spectrum view,A,NA,AY307114
+D,OXA,OXA-21,2d,,A,NA,AB626885
+D,OXA,OXA-22,2d,narrow spectrum view,N,Ralstonia pickettii,AF064820
+D,OXA,OXA-23,2df,carbapenemase,A and N,Acinetobacter radioresistens,AY795964
+D,OXA,OXA-24,2df,carbapenemase view,A,NA,AY082394
+D,OXA,OXA-25,2df,carbapenemase,A,NA,AF201826
+D,OXA,OXA-26,2df,carbapenemase,A,NA,AF201827
+D,OXA,OXA-27,2df,carbapenemase,A,NA,AF201828
+D,OXA,OXA-28,2de,ESBL,A,NA,AF231133
+D,OXA,OXA-29,2d,view,N,Legionella gormanii,AJ400619
+D,OXA,OXA-30,,,,NA,—
+D,OXA,OXA-31,2de,ESBL,A,NA,AF294653
+D,OXA,OXA-32,2de,ESBL view,A,NA,HM131430
+D,OXA,OXA-33,,,,NA,—
+D,OXA,OXA-34,,,,NA,—
+D,OXA,OXA-35,2de,ESBL,A,NA,AF315786
+D,OXA,OXA-36,,,,NA,
+D,OXA,OXA-37,2d,,A,NA,AY007784
+D,OXA,OXA-38,,,,NA,
+D,OXA,OXA-39,,,,NA,
+D,OXA,OXA-40,,,,NA,—
+D,OXA,OXA-41,,,,NA,
+D,OXA,OXA-42,2d,,N,Burkholderia pseudomallei,AJ488302
+D,OXA,OXA-43,2d,,N,Burkholderia pseudomallei,AJ488303
+D,OXA,OXA-44,,,,NA,
+D,OXA,OXA-45,2de,ESBL,A,NA,AJ519683
+D,OXA,OXA-46,2d,view,A,NA,AF317511
+D,OXA,OXA-47,2d,Narrow,A,NA,AY237830
+D,OXA,OXA-48,2df,carbapenemase view,A,NA,LN864820
+D,OXA,OXA-49,2df,carbapenemase,A,NA,AY288523
+D,OXA,OXA-50,2d,,N,Pseudomonas aeruginosa,AY306130
+D,OXA,OXA-51,2df,carbapenemase,N,Acinetobacter baumannii,DQ385606
+D,OXA,OXA-52,,,,NA,
+D,OXA,OXA-53,2de,ESBL,A,NA,AY289608
+D,OXA,OXA-54,2df,carbapenemase view,N,Shewanella oneidensis,AY500137
+D,OXA,OXA-55,2df,carbapenemase,N,Shewanella algae,AY343493
+D,OXA,OXA-56,2d,,A,NA,AY445080
+D,OXA,OXA-57,2d,view,N,Burkholderia pseudomallei,CP008754
+D,OXA,OXA-58,2df,carbapenemase,A,NA,AY665723
+D,OXA,OXA-59,2d,,N,Burkholderia pseudomallei,FJ147202
+D,OXA,OXA-60,2d,carbapenemase,N,Ralstonia pickettii,AF525303
+D,OXA,OXA-61,2d,,N,Campylobacter coli,JOUN01000022
+D,OXA,OXA-62,2df,carbapenemase,N,Pandoraea pnomenusa,AY423074
+D,OXA,OXA-63,2d,,N,Brachyspira pilosicoli,AY619003
+D,OXA,OXA-64,2df,carbapenemase,N,Acinetobacter baumannii,AY750907
+D,OXA,OXA-65,2df,carbapenemase,N,Acinetobacter baumannii,AY750908
+D,OXA,OXA-66,2df,carbapenemase,N,Acinetobacter baumannii,AY750909
+D,OXA,OXA-67,2df,carbapenemase,N,Acinetobacter baumannii,DQ491200
+D,OXA,OXA-68,2df,carbapenemase,N,Acinetobacter baumannii,AY750910
+D,OXA,OXA-69,2df,carbapenemase,N,Acinetobacter baumannii,AY859527
+D,OXA,OXA-70,2df,carbapenemase,N,Acinetobacter baumannii,AY750912
+D,OXA,OXA-71,2df,carbapenemase,N,Acinetobacter baumannii,AY859528
+D,OXA,OXA-72,2df,carbapenemase,A,NA,AY739646
+D,OXA,OXA-73,2df,carbapenemase,A,NA,AY762325
+D,OXA,OXA-74,,,A,NA,EU161636
+D,OXA,OXA-75,2df,carbapenemase,N,Acinetobacter baumannii,AY859529
+D,OXA,OXA-76,2df,carbapenemase,N,Acinetobacter baumannii,AY949203
+D,OXA,OXA-77,2df,carbapenemase,N,Acinetobacter baumannii,AY949202
+D,OXA,OXA-78,2df,carbapenemase,N,Acinetobacter baumannii,AY862132
+D,OXA,OXA-79,2df,carbapenemase,N,Acinetobacter baumannii,EU019534
+D,OXA,OXA-80,2df,carbapenemase,N,Acinetobacter baumannii,EU019535
+D,OXA,OXA-81,,,,NA,—
+D,OXA,OXA-82,2df,carbapenemase,N,Acinetobacter baumannii,DQ987479
+D,OXA,OXA-83,2df,carbapenemase,N,Acinetobacter baumannii,DQ309277
+D,OXA,OXA-84,2df,carbapenemase,N,Acinetobacter baumannii,DQ309276
+D,OXA,OXA-85,2d,narrow spectrum,N,Fusobacterium nucleatum subsp. polymorphum,JANA01000064 AY227054
+D,OXA,OXA-86,2df,carbapenemase,N,Acinetobacter baumannii,DQ149247
+D,OXA,OXA-87,2df,carbapenemase,A,NA,DQ348075
+D,OXA,OXA-88,2df,carbapenemase,N,Acinetobacter baumannii,DQ392963
+D,OXA,OXA-89,2df,carbapenemase,N,Acinetobacter baumannii,DQ445683
+D,OXA,OXA-90,2df,carbapenemase,N,Acinetobacter baumannii,EU547443
+D,OXA,OXA-91,2df,carbapenemase,N,Acinetobacter baumannii,DQ519086
+D,OXA,OXA-92,2df,carbapenemase,N,Acinetobacter baumannii,DQ335566
+D,OXA,OXA-93,2df,carbapenemase,N,Acinetobacter baumannii,DQ519087
+D,OXA,OXA-94,2df,carbapenemase,N,Acinetobacter baumannii,DQ519088
+D,OXA,OXA-95,2df,carbapenemase,N,Acinetobacter baumannii,DQ519089
+D,OXA,OXA-96,2df,carbapenemase,A,NA,DQ519090
+D,OXA,OXA-97,2df,carbapenemase,A,NA,EF102240
+D,OXA,OXA-98,2df,carbapenemase,N,Acinetobacter baumannii,EU255288
+D,OXA,OXA-99,2df,carbapenemase,N,Acinetobacter baumannii,DQ888718
+D,OXA,OXA-100,2df,carbapenemase,N,Acinetobacter baumannii,EU547444
+D,OXA,OXA-101,,narrow spectrum,A,NA,AM412777
+D,OXA,OXA-102,,,,NA,
+D,OXA,OXA-103,,carbapenemase,N,Acinetobacter radioresistens,APQF01000011
+D,OXA,OXA-104,2df,carbapenemase,N,Acinetobacter baumannii,EF581285
+D,OXA,OXA-105,,,N,Acinetobacter radioresistens,JANRFO010000004
+D,OXA,OXA-106,2df,carbapenemase,N,Acinetobacter baumannii,EF650032
+D,OXA,OXA-107,2df,carbapenemase,N,Acinetobacter baumannii,LAVJ01000082
+D,OXA,OXA-108,2df,carbapenemase,N,Acinetobacter baumannii,EF650034
+D,OXA,OXA-109,2df,carbapenemase,N,Acinetobacter baumannii,EF650035
+D,OXA,OXA-110,2df,carbapenemase,N,Acinetobacter baumannii,EF650036
+D,OXA,OXA-111,2df,carbapenemase,N,Acinetobacter baumannii,EF650037
+D,OXA,OXA-112,2df,carbapenemase,N,Acinetobacter baumannii,EF650038
+D,OXA,OXA-113,2df,carbapenemase,N,Acinetobacter baumannii,EF653400
+D,OXA,OXA-114a,2d,view,N,Achromobacter xylosoxidans,CYTX01000006
+D,OXA,OXA-114b,,,N,Achromobacter sp. 2789STDY5608612,CYTE01000001
+D,OXA,OXA-114c,,,N,Achromobacter sp. 2789STDY5608616,CYTD01000008
+D,OXA,OXA-114d,,,N,Achromobacter xylosoxidans,HM104633
+D,OXA,OXA-114e,,,N,Achromobacter xylosoxidans,HM104634
+D,OXA,OXA-114f,,,N,Achromobacter xylosoxidans,HM368375
+D,OXA,OXA-114g,,,N,Achromobacter xylosoxidans,HM368376
+D,OXA,OXA-114h,,,N,Achromobacter xylosoxidans,JX206456
+D,OXA,OXA-114i,,,N,Achromobacter xylosoxidans,JX206450
+D,OXA,OXA-114j,,,N,Achromobacter xylosoxidans,JX206451
+D,OXA,OXA-114k,,,N,Achromobacter xylosoxidans,JX206452
+D,OXA,OXA-114l,,,N,Achromobacter xylosoxidans,JX206453
+D,OXA,OXA-114m,,,N,Achromobacter xylosoxidans,JX206454
+D,OXA,OXA-114n,,,N,Achromobacter xylosoxidans,JX206455
+D,OXA,OXA-114p,,,N,Achromobacter xylosoxidans,KF573363
+D,OXA,OXA-114q,,,N,Achromobacter xylosoxidans,KF573364
+D,OXA,OXA-114r,,,N,Achromobacter xylosoxidans,KF573365
+D,OXA,OXA-114s,,,N,Achromobacter xylosoxidans,KF573366
+D,OXA,OXA-114t,,,N,Achromobacter xylosoxidans,KF573367
+D,OXA,OXA-114u,,,N,Achromobacter xylosoxidans,KF573368
+D,OXA,OXA-114v,,,N,Achromobacter xylosoxidans,KF573369
+D,OXA,OXA-114w,,,N,Achromobacter xylosoxidans,KU323970
+D,OXA,OXA-114x,,,N,Achromobacter xylosoxidans,KU323971
+D,OXA,OXA-115,2df,carbapenemase,N,Acinetobacter baumannii,EU029998
+D,OXA,OXA-116,,,,NA,
+D,OXA,OXA-117,2df,carbapenemase,N,Acinetobacter baumannii,GQ423625
+D,OXA,OXA-118,2d,,A,NA,AF371964
+D,OXA,OXA-119,2d,,A,NA,DQ767903
+D,OXA,OXA-120,2df,carbapenemase,N,Acinetobacter baumannii,EU255289
+D,OXA,OXA-121,,carbapenemase,N,Acinetobacter baumannii,EU255290
+D,OXA,OXA-122,,carbapenemase,N,Acinetobacter baumannii,EU255291
+D,OXA,OXA-123,,carbapenemase,N,Acinetobacter baumannii,EU255292
+D,OXA,OXA-124,,carbapenemase,N,Acinetobacter baumannii,EU255293
+D,OXA,OXA-125,,carbapenemase,N,Acinetobacter baumannii,EU255294
+D,OXA,OXA-126,,carbapenemase,N,Acinetobacter baumannii,EU255295
+D,OXA,OXA-127,,carbapenemase,N,Acinetobacter baumannii,EU255296
+D,OXA,OXA-128,2df,carbapenemase,N,Acinetobacter baumannii,EU375515
+D,OXA,OXA-129,,,A,NA,FJWZ01000025
+D,OXA,OXA-130,2df,carbapenemase,N,Acinetobacter baumannii,EU547445
+D,OXA,OXA-131,,carbapenemase,N,Acinetobacter baumannii,EU547446
+D,OXA,OXA-132,2df,carbapenemase,N,Acinetobacter baumannii,EU547447
+D,OXA,OXA-133,2df,carbapenemase,N,Acinetobacter radioresistens,EU571228
+D,OXA,OXA-134,2df,carbapenemase,N,Acinetobacter lwoffii,HQ122933
+D,OXA,OXA-135,,,,NA,—
+D,OXA,OXA-136,2d,,N,Brachyspira pilosicoli,EU086831
+D,OXA,OXA-137,2d,,N,Brachyspira pilosicoli,EU086834
+D,OXA,OXA-138,2df,carbapenemase,N,Acinetobacter nosocomialis,EU670845
+D,OXA,OXA-139,2df,carbapenemase,A,NA,AM991978
+D,OXA,OXA-140,,,,NA,
+D,OXA,OXA-141,2de,ESBL,A,NA,EF552405
+D,OXA,OXA-142,2de,ESBL,A,NA,LC169567
+D,OXA,OXA-143,2df,carbapenemase,A,NA,GQ861437
+D,OXA,OXA-144,2df,carbapenemase,N,Acinetobacter baumannii,FJ872530
+D,OXA,OXA-145,2de,ESBL,A,NA,FJ790516
+D,OXA,OXA-146,2df,carbapenemase,A,NA,FJ194494
+D,OXA,OXA-147,2de,ESBL,A,NA,FJ848783
+D,OXA,OXA-148,2df,carbapenemase,N,Acinetobacter baumannii,GQ853679
+D,OXA,OXA-149,,carbapenemase,N,Acinetobacter baumannii,GQ853680
+D,OXA,OXA-150,2df,carbapenemase,N,Acinetobacter baumannii,GQ853681
+D,OXA,OXA-151,,carbapenemase,N,Pandoraea pnomenusa,CP009553
+D,OXA,OXA-152,,carbapenemase,N,Pandoraea pnomenusa,KP771980
+D,OXA,OXA-153,,carbapenemase,N,Pandoraea apista,KP771981
+D,OXA,OXA-154,,carbapenemase,N,Pandoraea sputorum,KP771982
+D,OXA,OXA-155,,carbapenemase,N,Pandoraea sputorum,KP771983
+D,OXA,OXA-156,,carbapenemase,N,Pandoraea pulmonicola,KP771984
+D,OXA,OXA-157,,carbapenemase,N,Pandoraea norimbergensis,KP771985
+D,OXA,OXA-158,,carbapenemase,N,Pandoraea sp. Va8523,KP771986
+D,OXA,OXA-159,,carbapenemase,N,Pandoraea sp. HD7676,KP771987
+D,OXA,OXA-160,2df,carbapenemase,A,NA,GU199038
+D,OXA,OXA-161,2de,ESBL,A,NA,GQ202693
+D,OXA,OXA-162,2df,carbapenemase,A,NA,GU197550
+D,OXA,OXA-163,2def,ESBL view,A,NA,HQ700343
+D,OXA,OXA-164,2df,carbapenemase,A,NA,GU831575
+D,OXA,OXA-165,2df,carbapenemase,A,NA,HM488986
+D,OXA,OXA-166,,carbapenemase,A,NA,HM488987
+D,OXA,OXA-167,,carbapenemase,A,NA,HM488988
+D,OXA,OXA-168,,carbapenemase,A,NA,HM488989
+D,OXA,OXA-169,,carbapenemase,A,NA,HM488990
+D,OXA,OXA-170,,carbapenemase,A,NA,HM488991
+D,OXA,OXA-171,2df,carbapenemase,A,NA,HM488992
+D,OXA,OXA-172,2df,carbapenemase,N,Acinetobacter baumannii,HM113558
+D,OXA,OXA-173,,carbapenemase,N,Acinetobacter baumannii,HM113559
+D,OXA,OXA-174,,carbapenemase,N,Acinetobacter baumannii,HM113560
+D,OXA,OXA-175,,carbapenemase,N,Acinetobacter baumannii,HM113561
+D,OXA,OXA-176,,carbapenemase,N,Acinetobacter baumannii,HM113562
+D,OXA,OXA-177,,carbapenemase,N,Acinetobacter baumannii,HM113563
+D,OXA,OXA-178,,carbapenemase,N,Acinetobacter baumannii,HM113564
+D,OXA,OXA-179,,carbapenemase,N,Acinetobacter baumannii,HM570035
+D,OXA,OXA-180,2df,carbapenemase,N,Acinetobacter baumannii,HM570036
+D,OXA,OXA-181,2df,carbapenemase view,A,NA,CM004561
+D,OXA,OXA-182,2df,carbapenemase,A,NA,HM640278
+D,OXA,OXA-183,,ESBL,A,NA,HQ111474
+D,OXA,OXA-184,,,N,Campylobacter jejuni,JQ396378
+D,OXA,OXA-185,,,N,Campylobacter jejuni,JQ396379
+D,OXA,OXA-186*,,,N,Acinetobacter lwoffii,—
+D,OXA,OXA-187*,,,N,Acinetobacter lwoffii,—
+D,OXA,OXA-188*,,,N,Acinetobacter lwoffii,—
+D,OXA,OXA-189*,,,N,Acinetobacter lwoffii,—
+D,OXA,OXA-190*,,,N,Acinetobacter lwoffii,—
+D,OXA,OXA-191*,,,N,Acinetobacter lwoffii,—
+D,OXA,OXA-192,,,N,Brachyspira pilosicoli,JF273470
+D,OXA,OXA-193,,,N,Campylobacter coli,CP013032
+D,OXA,OXA-194,2df,carbapenemase,N,Acinetobacter nosocomialis,HQ425492
+D,OXA,OXA-195,,carbapenemase,N,Acinetobacter nosocomialis,HQ425493
+D,OXA,OXA-196,,carbapenemase,N,Acinetobacter nosocomialis,HQ425494
+D,OXA,OXA-197,2df,carbapenemase,N,Acinetobacter nosocomialis,HQ425495
+D,OXA,OXA-198,,carbapenemase,A,NA,VKNX01000048
+D,OXA,OXA-199,2df,carbapenemase,A,NA,JN704570
+D,OXA,OXA-200,2df,carbapenemase,N,Acinetobacter baumannii,HQ734811
+D,OXA,OXA-201,,carbapenemase,N,Acinetobacter baumannii,HQ734812
+D,OXA,OXA-202,,carbapenemase,N,Acinetobacter baumannii,HQ734813
+D,OXA,OXA-203,2df,carbapenemase,N,Acinetobacter baumannii,HQ998857
+D,OXA,OXA-204,2df,carbapenemase,A,NA,KP027885
+D,OXA,OXA-205,,,A,NA,JF800667
+D,OXA,OXA-206,2df,carbapenemase,N,Acinetobacter baumannii,AB634250
+D,OXA,OXA-207,2df,carbapenemase,N,Acinetobacter baumannii,LLFS01000355
+D,OXA,OXA-208,2df,carbapenemase,N,Acinetobacter baumannii,KF305665
+D,OXA,OXA-209,,,A,NA,JF268688
+D,OXA,OXA-210,,ESBL,A,NA,JF795487
+D,OXA,OXA-211,2df,carbapenemase,N,Acinetobacter johnsonii,JN861779
+D,OXA,OXA-212,2df,carbapenemase,N,Acinetobacter johnsonii,JN861780
+D,OXA,OXA-213,2df,carbapenemase,N,Acinetobacter calcoaceticus,JN861781
+D,OXA,OXA-214,2df,carbapenemase,N,Acinetobacter haemolyticus,JN861782
+D,OXA,OXA-215,2df,carbapenemase,N,Acinetobacter haemolyticus,JN861783
+D,OXA,OXA-216,2df,carbapenemase,N,Acinetobacter baumannii,FR865168
+D,OXA,OXA-217,2df,carbapenemase,N,Acinetobacter baumannii,JN603240
+D,OXA,OXA-218,,,,NA,
+D,OXA,OXA-219,2df,carbapenemase,N,Acinetobacter baumannii,JN215211
+D,OXA,OXA-220,,,,NA,
+D,OXA,OXA-221,,,,NA,
+D,OXA,OXA-222,,,,NA,
+D,OXA,OXA-223,2df,carbapenemase,N,Acinetobacter baumannii,JN248564
+D,OXA,OXA-224,,,A,NA,JN412067
+D,OXA,OXA-225,2df,carbapenemase,A,NA,JN638887
+D,OXA,OXA-226,2de,ESBL,A,NA,FJ617207
+D,OXA,OXA-227,,,,NA,
+D,OXA,OXA-228,2df,carbapenemase,N,Acinetobacter bereziniae,JQ422053
+D,OXA,OXA-229,2df,carbapenemase,N,Acinetobacter bereziniae,JQ422052
+D,OXA,OXA-230,2df,carbapenemase,N,Acinetobacter bereziniae,JQ422054
+D,OXA,OXA-231,2df,carbapenemase,A,NA,JQ326200
+D,OXA,OXA-232,2df,carbapenemase view,A,NA,JX423831
+D,OXA,OXA-233,2df,carbapenemase,A,NA,KJ657570
+D,OXA,OXA-234,,carbapenemase,N,Acinetobacter baumannii,NG_050607
+D,OXA,OXA-235,2df,carbapenemase,A,NA,JQ820240
+D,OXA,OXA-236,,carbapenemase,A,NA,JQ820242
+D,OXA,OXA-237,2df,carbapenemase,A,NA,JQ820241
+D,OXA,OXA-238,,,,NA,
+D,OXA,OXA-239,2df,carbapenemase,A,NA,JQ837239
+D,OXA,OXA-240,,ESBL,A,NA,JX089628
+D,OXA,OXA-241,2df,carbapenemase,N,Acinetobacter baumannii,JX025021
+D,OXA,OXA-242,2df,carbapenemase,N,Acinetobacter baumannii,JX025022
+D,OXA,OXA-243,,,N,Achromobacter insuavis AXX-A,AFRQ01000031
+D,OXA,OXA-244,2df,carbapenemase,A,NA,KP659189
+D,OXA,OXA-245,2df,carbapenemase,A,NA,JX438001
+D,OXA,OXA-246,,,A,NA,EU886980
+D,OXA,OXA-247,2def,carbapenemase,A,NA,JX893517
+D,OXA,OXA-248,2df,carbapenemase,N,Acinetobacter baumannii,HE963769
+D,OXA,OXA-249,,carbapenemase,N,Acinetobacter baumannii,HE963770
+D,OXA,OXA-250,2df,carbapenemase,N,Acinetobacter baumannii,HE963771
+D,OXA,OXA-251,,,A,NA,JN118546
+D,OXA,OXA-252,,,N,Shewanella sp. ZOR0012,NG_050608
+D,OXA,OXA-253,2df,carbapenemase,A,NA,KC479324
+D,OXA,OXA-254,2df,carbapenemase,N,Acinetobacter baumannii,AB781687
+D,OXA,OXA-255,2df,carbapenemase,A,NA,KC479325
+D,OXA,OXA-256,,,A,NA,HE616889
+D,OXA,OXA-257,2df,carbapenemase,N,Acinetobacter bereziniae,KC567681
+D,OXA,OXA-258,,,N,Achromobacter ruhlandii,HE614014
+D,OXA,OXA-259,,carbapenemase,N,Acinetobacter baumannii,KF057028
+D,OXA,OXA-260,,carbapenemase,N,Acinetobacter baumannii NIPH 1362,APOR01000009
+D,OXA,OXA-261,,carbapenemase,N,Acinetobacter baumannii NIPH 201,APQV01000009
+D,OXA,OXA-262,,carbapenemase,N,Acinetobacter baumannii NIPH 67,APRA01000005
+D,OXA,OXA-263,,carbapenemase,N,Acinetobacter baumannii NIPH 329,APQY01000006
+D,OXA,OXA-264,,carbapenemase,N,Acinetobacter haemolyticus CIP 64.3,APQQ01000012
+D,OXA,OXA-265,,carbapenemase,N,Acinetobacter haemolyticus NIPH 261,APQR01000003
+D,OXA,OXA-266,,NOTE: Difference in position 2 compared with the sequence published in journal,N,Acinetobacter venetianus,APPO01000008
+D,OXA,OXA-267,,carbapenemase,N,Acinetobacter calcoaceticus ANC 3680,APQH01000006
+D,OXA,OXA-268,,carbapenemase,N,Acinetobacter calcoaceticus NIPH 13,APOE01000008
+D,OXA,OXA-269,,carbapenemase,N,Acinetobacter calcoaceticus ANC 3811,APQJ01000007
+D,OXA,OXA-270,,carbapenemase,N,Acinetobacter pittii ANC 4050,APQM01000006
+D,OXA,OXA-271,,carbapenemase,N,Acinetobacter pittii ANC 4052,APQO01000006
+D,OXA,OXA-272,,carbapenemase,N,Acinetobacter pittii,LSAL01000001
+D,OXA,OXA-273,,carbapenemase,N,Acinetobacter pittii ANC 3678,APQN01000012
+D,OXA,OXA-274,,carbapenemase,N,Acinetobacter guillouiae CIP 63.46,APOS01000038
+D,OXA,OXA-275,,carbapenemase,N,Acinetobacter guillouiae NIPH 991,APPJ01000001
+D,OXA,OXA-276,,carbapenemase,N,Acinetobacter schindleri NIPH 900,APPI01000013
+D,OXA,OXA-277,,carbapenemase,N,Acinetobacter schindleri CIP 107287,APPQ01000011
+D,OXA,OXA-278,2df,carbapenemase,N,Acinetobacter schindleri,KC771279
+D,OXA,OXA-279,,,N,Acinetobacter parvus DSM 16617 = CIP 108168,APOM01000058
+D,OXA,OXA-280,,carbapenemase,N,Acinetobacter johnsonii ANC 3681,APPZ01000001
+D,OXA,OXA-281,,carbapenemase,N,Acinetobacter johnsonii CIP 64.6,APON01000041
+D,OXA,OXA-282,,carbapenemase,N,Acinetobacter lwoffii NCTC 5866 = CIP 64.10 = NIPH 512,APQS01000019
+D,OXA,OXA-283,,carbapenemase,N,Acinetobacter lwoffii NCTC 5866 = CIP 64.10 = NIPH 512,AYHO01000005
+D,OXA,OXA-284,,carbapenemase,N,Acinetobacter sp. CIP 51.11,APRU01000004
+D,OXA,OXA-285,,carbapenemase,N,Acinetobacter sp. CIP 64.7,APRY01000059
+D,OXA,OXA-286,,carbapenemase,N,Acinetobacter sp. NIPH 809,APOI01000030
+D,OXA,OXA-287,,carbapenemase,N,Acinetobacter sp. CIP 56.2,NG_050609
+D,OXA,OXA-288,,carbapenemase,N,Acinetobacter sp. CIP 70.18,APRN01000033
+D,OXA,OXA-289,,,N,Acinetobacter sp. NIPH 298,NZ_KB850053
+D,OXA,OXA-290,,,N,Acinetobacter sp. CIP-A165,NZ_KB849206
+D,OXA,OXA-291,,carbapenemase,N,Acinetobacter sp. ANC 4105,APRL01000010
+D,OXA,OXA-292,,carbapenemase,N,Acinetobacter sp. NIPH 1867,APRO01000007
+D,OXA,OXA-293,,carbapenemase,N,Acinetobacter sp. ANC 3929,NG_050610
+D,OXA,OXA-294,,,N,Acinetobacter sp. NIPH 758,APPC01000015
+D,OXA,OXA-295,,,N,Acinetobacter sp. NIPH 2168,APRW01000016
+D,OXA,OXA-296,,,N,Acinetobacter bohemicus ANC 3994,APOH01000009
+D,OXA,OXA-297,,,N,Acinetobacter sp. NIPH 1847,APRR01000006
+D,OXA,OXA-298,,,N,Acinetobacter sp. NIPH 3623,APSA01000003
+D,OXA,OXA-299,,,N,Acinetobacter bouvetii DSM 14964 = CIP 107468,APQD01000016
+D,OXA,OXA-300,,carbapenemase,N,Acinetobacter bereziniae NIPH 3,APPK01000054
+D,OXA,OXA-301,,carbapenemase,N,Acinetobacter bereziniae LMG 1003 = CIP 70.12,APQG01000050
+D,OXA,OXA-302,,carbapenemase,N,Acinetobacter sp. CIP 64.2,APRT01000004
+D,OXA,OXA-303,,carbapenemase,N,Acinetobacter sp. ANC 3880,APSD01000035
+D,OXA,OXA-304,,carbapenemase,N,Acinetobacter sp. NIPH 542,APSC01000007
+D,OXA,OXA-305,,carbapenemase,N,Acinetobacter sp. NIPH 817,APPF01000021
+D,OXA,OXA-306,,carbapenemase,N,Acinetobacter sp. NIPH 2100,APSB01000022
+D,OXA,OXA-307,,carbapenemase,N,Acinetobacter sp. NIPH 1859,NG_050611
+D,OXA,OXA-308,,,N,Acinetobacter gerneri DSM 14967 = CIP 107464,APPN01000080
+D,OXA,OXA-309,2df,carbapenemase,N,Acinetobacter johnsonii,HF947514
+D,OXA,OXA-310,,,,NA,
+D,OXA,OXA-311,,,,NA,
+D,OXA,OXA-312,,carbapenemase,N,Acinetobacter baumannii,KF057029
+D,OXA,OXA-313,,carbapenemase,N,Acinetobacter baumannii,KF057030
+D,OXA,OXA-314,,carbapenemase,N,Acinetobacter baumannii,KF057031
+D,OXA,OXA-315,,carbapenemase,N,Acinetobacter baumannii,KF057032
+D,OXA,OXA-316,,carbapenemase,N,Acinetobacter baumannii,KF057033
+D,OXA,OXA-317,,carbapenemase,N,Acinetobacter baumannii,KF057034
+D,OXA,OXA-318,,,,NA,
+D,OXA,OXA-319,,,,NA,
+D,OXA,OXA-320,,,A,NA,KF151169
+D,OXA,OXA-321,,,,NA,
+D,OXA,OXA-322,,carbapenemase,N,Acinetobacter calcoaceticus,KF203096
+D,OXA,OXA-323,,carbapenemase,N,Acinetobacter calcoaceticus,KF203097
+D,OXA,OXA-324,,carbapenemase,N,Acinetobacter calcoaceticus,KF203098
+D,OXA,OXA-325,,carbapenemase,N,Acinetobacter calcoaceticus,KF203099
+D,OXA,OXA-326,,carbapenemase,N,Acinetobacter calcoaceticus,KF203100
+D,OXA,OXA-327,,carbapenemase,N,Acinetobacter calcoaceticus,KF203101
+D,OXA,OXA-328,,carbapenemase,N,Acinetobacter calcoaceticus,KF203102
+D,OXA,OXA-329,,carbapenemase,N,Acinetobacter calcoaceticus,KF203103
+D,OXA,OXA-330,,carbapenemase,N,Acinetobacter calcoaceticus,KF203104
+D,OXA,OXA-331,,carbapenemase,N,Acinetobacter calcoaceticus,KF203105
+D,OXA,OXA-332,,carbapenemase,N,Acinetobacter calcoaceticus,KF203106
+D,OXA,OXA-333,,carbapenemase,N,Acinetobacter johnsonii,KF203107
+D,OXA,OXA-334,,carbapenemase,N,Acinetobacter johnsonii,KF203108
+D,OXA,OXA-335,,carbapenemase,N,Acinetobacter lwoffii,KF203109
+D,OXA,OXA-336,,carbapenemase,N,Acinetobacter baumannii,KF048907
+D,OXA,OXA-337,,carbapenemase,N,Acinetobacter baumannii,KF048908
+D,OXA,OXA-338,,carbapenemase,N,Acinetobacter baumannii,KF048909
+D,OXA,OXA-339,,carbapenemase,N,Acinetobacter baumannii,KF048911
+D,OXA,OXA-340,,carbapenemase,N,Acinetobacter baumannii,KF048912
+D,OXA,OXA-341,,carbapenemase,N,Acinetobacter baumannii,KF048913
+D,OXA,OXA-342,,carbapenemase,N,Acinetobacter baumannii,KF048915
+D,OXA,OXA-343,,carbapenemase,N,Acinetobacter baumannii,KF048916
+D,OXA,OXA-344,,carbapenemase,N,Acinetobacter baumannii,KF048917
+D,OXA,OXA-345,,carbapenemase,N,Acinetobacter baumannii,KF048918
+D,OXA,OXA-346,,carbapenemase,N,Acinetobacter baumannii,KF048919
+D,OXA,OXA-347,,,A and N,Bacteroides spp.,ACWG01000053
+D,OXA,OXA-348,,carbapenemase,N,Acinetobacter calcoaceticus,KF297577
+D,OXA,OXA-349,,carbapenemase,N,Acinetobacter calcoaceticus,KF297578
+D,OXA,OXA-350,,carbapenemase,N,Acinetobacter calcoaceticus,KF297579
+D,OXA,OXA-351,,carbapenemase,N,Acinetobacter calcoaceticus,KF297580
+D,OXA,OXA-352,,carbapenemase,N,Acinetobacter calcoaceticus,KF297581
+D,OXA,OXA-353,,carbapenemase,N,Acinetobacter calcoaceticus,KF297582
+D,OXA,OXA-354,,carbapenemase,N,Acinetobacter calcoaceticus,KF297583
+D,OXA,OXA-355,,carbapenemase,N,Acinetobacter bereziniae,KF297584
+D,OXA,OXA-356,,carbapenemase,N,Acinetobacter bereziniae,KF297585
+D,OXA,OXA-357,,carbapenemase,N,Acinetobacter calcoaceticus,KF421160
+D,OXA,OXA-358,,carbapenemase,N,Acinetobacter calcoaceticus,KF421161
+D,OXA,OXA-359,,carbapenemase,N,Acinetobacter calcoaceticus,KF421162
+D,OXA,OXA-360,,carbapenemase,N,Acinetobacter schindleri,KF421163
+D,OXA,OXA-361,,carbapenemase,N,Acinetobacter lwoffii,KF460531
+D,OXA,OXA-362,,carbapenemase,N,Acinetobacter lwoffii,KF460532
+D,OXA,OXA-363,,carbapenemase,N,Acinetobacter lwoffii,KF460533
+D,OXA,OXA-364,,,N,Achromobacter dolens,JX306689
+D,OXA,OXA-365,,carbapenemase,N,Acinetobacter baumannii,KF885217
+D,OXA,OXA-366,,carbapenemase,A,NA,KP050485
+D,OXA,OXA-367,,,,NA,
+D,OXA,OXA-368,,,A,NA,KT736121
+D,OXA,OXA-369,,,,NA,
+D,OXA,OXA-370,,,A,NA,KJ488943
+D,OXA,OXA-371,,carbapenemase,N,Acinetobacter baumannii,AB871653
+D,OXA,OXA-372,,carbapenemase,A,NA,KJ746496
+D,OXA,OXA-373,,carbapenemase,N,Acinetobacter johnsonii,HG931732
+D,OXA,OXA-374,,carbapenemase,N,Acinetobacter baumannii,KF986255
+D,OXA,OXA-375,,carbapenemase,N,Acinetobacter baumannii,KF986256
+D,OXA,OXA-376,,carbapenemase,N,Acinetobacter baumannii,KF986257
+D,OXA,OXA-377,,carbapenemase,N,Acinetobacter baumannii,KF986258
+D,OXA,OXA-378,,carbapenemase,N,Acinetobacter baumannii,KF986259
+D,OXA,OXA-379,,carbapenemase,N,Acinetobacter baumannii,KF986260
+D,OXA,OXA-380,,carbapenemase,N,Acinetobacter baumannii,KF986261
+D,OXA,OXA-381,,carbapenemase,N,Acinetobacter baumannii,KJ135344
+D,OXA,OXA-382,,carbapenemase,N,Acinetobacter baumannii,KJ135345
+D,OXA,OXA-383,,carbapenemase,N,Acinetobacter baumannii,KF986262
+D,OXA,OXA-384,,carbapenemase,N,Acinetobacter baumannii,KF986263
+D,OXA,OXA-385,,carbapenemase,N,Acinetobacter baumannii,KF986253
+D,OXA,OXA-386,,carbapenemase,N,Acinetobacter baumannii,KF986254
+D,OXA,OXA-387,,carbapenemase,N,Acinetobacter baumannii,KJ173478
+D,OXA,OXA-388,,carbapenemase,N,Acinetobacter baumannii,KJ135343
+D,OXA,OXA-389,,carbapenemase,N,Acinetobacter baumannii,KJ135346
+D,OXA,OXA-390,,carbapenemase,N,Acinetobacter baumannii,KJ135342
+D,OXA,OXA-391,,carbapenemase,N,Acinetobacter baumannii,KJ427797
+D,OXA,OXA-392,,,A,NA,AB901044
+D,OXA,OXA-393,,,,NA,
+D,OXA,OXA-394,,,,NA,
+D,OXA,OXA-395,,,N,Pseudomonas aeruginosa,AY306133
+D,OXA,OXA-396,,,N,Pseudomonas aeruginosa,AY306134
+D,OXA,OXA-397,,carbapenemase,N,Acinetobacter baumannii,KM087865
+D,OXA,OXA-398,,carbapenemase,A,NA,KM087842
+D,OXA,OXA-399,,,,NA,
+D,OXA,OXA-400,,carbapenemase,N,Acinetobacter baumannii,KJ780078
+D,OXA,OXA-401,,carbapenemase,N,Acinetobacter baumannii,KJ780076
+D,OXA,OXA-402,,carbapenemase,N,Acinetobacter baumannii,JX865391
+D,OXA,OXA-403,,carbapenemase,N,Acinetobacter baumannii,KJ920337
+D,OXA,OXA-404,,carbapenemase,N,Acinetobacter baumannii,KJ920338
+D,OXA,OXA-405,,ESBL,A,NA,KM589641
+D,OXA,OXA-406,,carbapenemase,N,Acinetobacter baumannii,KJ584915
+D,OXA,OXA-407,,carbapenemase,N,Acinetobacter baumannii,KJ584916
+D,OXA,OXA-408,,carbapenemase,N,Acinetobacter baumannii,KJ584917
+D,OXA,OXA-409,,carbapenemase,N,Acinetobacter baumannii,KJ584918
+D,OXA,OXA-410,,carbapenemase,N,Acinetobacter baumannii,DAKAKM010000001
+D,OXA,OXA-411,,carbapenemase,N,Acinetobacter baumannii,KJ584920
+D,OXA,OXA-412,,carbapenemase,N,Acinetobacter baumannii,KJ584921
+D,OXA,OXA-413,,carbapenemase,N,Acinetobacter baumannii,KJ584922
+D,OXA,OXA-414,,carbapenemase,N,Acinetobacter baumannii,KJ584914
+D,OXA,OXA-415,,,A,NA,KJ865754
+D,OXA,OXA-416,,,N,Shewanella xiamenensis,KP264119
+D,OXA,OXA-417,,carbapenemase,N,Acinetobacter calcoaceticus,KM220587
+D,OXA,OXA-418,,carbapenemase,N,Acinetobacter bereziniae,KJ997966
+D,OXA,OXA-419,,,,NA,
+D,OXA,OXA-420,,carbapenemase,A and N,Acinetobacter baumannii,AB983359
+D,OXA,OXA-421,,carbapenemase,N,Acinetobacter pittii,KM401566
+D,OXA,OXA-422,,carbapenemase,A,NA,KM433671
+D,OXA,OXA-423,,carbapenemase,A,NA,KM433672
+D,OXA,OXA-424,,carbapenemase,N,Acinetobacter baumannii,KM588352
+D,OXA,OXA-425,,carbapenemase,N,Acinetobacter baumannii,KM588353
+D,OXA,OXA-426,,carbapenemase,N,Acinetobacter baumannii,KM588354
+D,OXA,OXA-427,,carbapenemase,A,NA,KX827604
+D,OXA,OXA-428,,,,NA,
+D,OXA,OXA-429,,carbapenemase,N,Acinetobacter baumannii,KM979376
+D,OXA,OXA-430,,carbapenemase,N,Acinetobacter baumannii,KM979377
+D,OXA,OXA-431,,carbapenemase,N,Acinetobacter baumannii,KM979378
+D,OXA,OXA-432,,carbapenemase,N,Acinetobacter baumannii,KM979379
+D,OXA,OXA-433,,carbapenemase,N,Acinetobacter baumannii,KM979380
+D,OXA,OXA-434,,,,NA,
+D,OXA,OXA-435,,carbapenemase,A,NA,KP144324
+D,OXA,OXA-436,,,A,NA,KT959105
+D,OXA,OXA-437,,carbapenemase,N,Acinetobacter baumannii,KP410856
+D,OXA,OXA-438,,,A,NA,KP410734
+D,OXA,OXA-439,,,A,NA,KP727573
+D,OXA,OXA-440,,carbapenemase,A,NA,KP727574
+D,OXA,OXA-441,,carbapenemase,N,Acinetobacter baumannii,JX865394
+D,OXA,OXA-442,,carbapenemase,N,Acinetobacter baumannii,KP844571
+D,OXA,OXA-443,,,N,Ralstonia mannitolilytica,LC030178
+D,OXA,OXA-444,,carbapenemase,N,Ralstonia mannitolilytica,CP010800
+D,OXA,OXA-445,,,,NA,
+D,OXA,OXA-446,,,N,Campylobacter jejuni,KR061495
+D,OXA,OXA-447,,,N,Campylobacter jejuni,KR061496
+D,OXA,OXA-448,,,N,Campylobacter jejuni,KR061497
+D,OXA,OXA-449,,,N,Campylobacter jejuni,KR061498
+D,OXA,OXA-450,,,N,Campylobacter coli,KR061502
+D,OXA,OXA-451,,,N,Campylobacter jejuni,KR061504
+D,OXA,OXA-452,,,N,Campylobacter jejuni,KR061505
+D,OXA,OXA-453,,,N,Campylobacter jejuni,KR061507
+D,OXA,OXA-454,,,N,Delftia acidovorans,LC037981
+D,OXA,OXA-455,,,N,Achromobacter insuavis,KP903885
+D,OXA,OXA-456,,,,NA,—
+D,OXA,OXA-457,,,N,Achromobacter insuavis,KP903887
+D,OXA,OXA-458,,,N,Achromobacter sp. 2015clin4ach,KP903888
+D,OXA,OXA-459,,,N,Achromobacter insuavis,KP903889
+D,OXA,OXA-460,,,N,Campylobacter coli,KR061508
+D,OXA,OXA-461,,,N,Campylobacter jejuni,KR061509
+D,OXA,OXA-462,,,,NA,
+D,OXA,OXA-463,,,,NA,
+D,OXA,OXA-464,,,N,Arcobacter butzleri,KU721146
+D,OXA,OXA-465,,,N,Campylobacter jejuni,KR061500
+D,OXA,OXA-466,,,N,Campylobacter jejuni,KR061501
+D,OXA,OXA-467,,,,NA,
+D,OXA,OXA-468,,,,NA,
+D,OXA,OXA-469,,,,NA,
+D,OXA,OXA-470,,,N,Brachyspira pilosicoli,KR182163
+D,OXA,OXA-471,,,N,Brachyspira pilosicoli,EU086833
+D,OXA,OXA-472,,,N,Brachyspira pilosicoli,KR182165
+D,OXA,OXA-473,,,N,Brachyspira pilosicoli,KR182166
+D,OXA,OXA-474,,,N,Brachyspira pilosicoli,KR182167
+D,OXA,OXA-475,,,N,Brachyspira pilosicoli,KR182168
+D,OXA,OXA-476,,,N,Brachyspira pilosicoli,KR182169
+D,OXA,OXA-477,,,N,Brachyspira pilosicoli,KR182170
+D,OXA,OXA-478,,,N,Brachyspira pilosicoli,KR182171
+D,OXA,OXA-479,,,N,Brachyspira pilosicoli,KR182172
+D,OXA,OXA-480,,carbapenemase,N,Acinetobacter baumannii,KR872296
+D,OXA,OXA-481*,,,A,NA,KP264123
+D,OXA,OXA-482,,carbapenemase,A,NA,KP264124
+D,OXA,OXA-483,,carbapenemase,A,NA,KP264125
+D,OXA,OXA-484,,,A,NA,KR401105
+D,OXA,OXA-485,,,N,Pseudomonas aeruginosa,LLNM01000004
+D,OXA,OXA-486,,,N,Pseudomonas aeruginosa,AY597426
+D,OXA,OXA-487,,,,NA,
+D,OXA,OXA-488,,,N,Pseudomonas aeruginosa,CP017969
+D,OXA,OXA-489,,,N,Campylobacter coli,CP013733
+D,OXA,OXA-490,,,N,Arcobacter butzleri,KU721147
+D,OXA,OXA-491,,,N,Arcobacter butzleri,KU721148
+D,OXA,OXA-492,,,,NA,
+D,OXA,OXA-493,,,N,Campylobacter lari,KU739135
+D,OXA,OXA-494,,,N,Pseudomonas aeruginosa,AY597430
+D,OXA,OXA-495,,,,NA,
+D,OXA,OXA-496,,carbapenemase,N,Acinetobacter lwoffii,KT200608
+D,OXA,OXA-497,,carbapenemase,N,Acinetobacter baumannii,LKJZ01000136
+D,OXA,OXA-498,,carbapenemase,N,Acinetobacter johnsonii,NG_068178
+D,OXA,OXA-499,,carbapenemase,A,NA,KT964029
+D,OXA,OXA-500,,carbapenemase,N,Acinetobacter pittii NRZ_01528,KU167108
+D,OXA,OXA-501,,carbapenemase,N,Acinetobacter pittii,KU167110
+D,OXA,OXA-502,,carbapenemase,N,Acinetobacter pittii,KU167111
+D,OXA,OXA-503,,carbapenemase,N,Acinetobacter pittii,KU167109
+D,OXA,OXA-504,,,N,Aeromonas caviae,KT355710
+D,OXA,OXA-505,,,A,NA,KU531433
+D,OXA,OXA-506,,carbapenemase,N,Acinetobacter pittii,KU571454
+D,OXA,OXA-507,,carbapenemase,N,Acinetobacter baumannii,KU551305
+D,OXA,OXA-508,,carbapenemase,N,Acinetobacter baumannii,KU596972
+D,OXA,OXA-509,,carbapenemase,N,Acinetobacter baumannii,KU692025
+D,OXA,OXA-510,,carbapenemase,N,Acinetobacter baumannii,JX865393
+D,OXA,OXA-511,,carbapenemase,N,Acinetobacter baumannii,KU710720
+D,OXA,OXA-512,,carbapenemase,N,Acinetobacter baumannii,KU726870
+D,OXA,OXA-513,,,N,Achromobacter insuavis,KU323972
+D,OXA,OXA-514,,carbapenemase,N,Shewanella sp. 10A,KU866382
+D,OXA,OXA-515,,carbapenemase,N,Shewanella sp. W17,KU866383
+D,OXA,OXA-516,,carbapenemase,N,Acinetobacter baumannii,KU871391
+D,OXA,OXA-517,,carbapenemase,A,NA,KU878974
+D,OXA,OXA-518,,,N,Campylobacter lari,KU739134
+D,OXA,OXA-519,,,A,NA,KX349732
+D,OXA,OXA-520,,,A,NA,KX388630
+D,OXA,OXA-521,,carbapenemase,N,Acinetobacter baumannii,KX462701
+D,OXA,OXA-522,,carbapenemase,N,Acinetobacter sp. MRSN7664,KX599408
+D,OXA,OXA-523,,carbapenemase,N,Acinetobacter baumannii,KX599401
+D,OXA,OXA-524,,carbapenemase,N,Acinetobacter baumannii,KX599402
+D,OXA,OXA-525,,carbapenemase,N,Acinetobacter baumannii,KX599406
+D,OXA,OXA-526,,carbapenemase,N,Acinetobacter sp. MRSN7369,KX599409
+D,OXA,OXA-527,,carbapenemase,N,Acinetobacter sp. MRSN7700,KX599404
+D,OXA,OXA-528,,carbapenemase,N,Acinetobacter baumannii,KX599407
+D,OXA,OXA-529,,carbapenemase,N,Acinetobacter baumannii,KX599405
+D,OXA,OXA-530,,carbapenemase,N,Acinetobacter baumannii,KX599398
+D,OXA,OXA-531,,carbapenemase,N,Acinetobacter baumannii,KX599400
+D,OXA,OXA-532,,carbapenemase,N,Acinetobacter baumannii,KX609247
+D,OXA,OXA-533,,carbapenemase,N,Acinetobacter pittii,KX668472
+D,OXA,OXA-534,,,A,NA,KX714285
+D,OXA,OXA-535,,carbapenemase,N,Shewanella sp. JAB,KX828709
+D,OXA,OXA-536,,carbapenemase,N,Acinetobacter baumannii,KX859240
+D,OXA,OXA-537,,carbapenemase,N,Acinetobacter schindleri,KX360747
+D,OXA,OXA-538,,,N,Shewanella xiamenensis,KX827284
+D,OXA,OXA-539,,,A,NA,KY094077
+D,OXA,OXA-540,,,A,NA,KJ138219
+D,OXA,OXA-541,,,A,NA,FM179467
+D,OXA,OXA-542,,carbapenemase,N,Acinetobacter pittii,KY646155
+D,OXA,OXA-543,,,A,NA,LLTZ01000057
+D,OXA,OXA-544,,,A,NA,LLMY01000078
+D,OXA,OXA-545,,carbapenemase,N,Acinetobacter baumannii AB25C30,KY674541
+D,OXA,OXA-546,,,N,Shewanella xiamenensis Sh1,KY682756
+D,OXA,OXA-547,,,N,Shewanella xiamenensis 111D,KY684124
+D,OXA,OXA-548,,,N,Shewanella hafniensis Sh29,KY682750
+D,OXA,OXA-549,,,N,Shewanella hafniensis Sh26,KY682751
+D,OXA,OXA-550,,,N,Shewanella hafniensis Sh20,KY682752
+D,OXA,OXA-551,,,N,Shewanella baltica Sh19,KY682753
+D,OXA,OXA-552,,,N,Shewanella hafniensis Sh24,KY682754
+D,OXA,OXA-553,,,N,Shewanella hafniensis Sh10,KY682755
+D,OXA,OXA-554,,carbapenemase,N,Acinetobacter baumannii CNM20000307,KY126221
+D,OXA,OXA-555,,carbapenemase,N,Acinetobacter baumannii CNM20010364,KY126224
+D,OXA,OXA-556,,carbapenemase,N,Acinetobacter baumannii CNM20040341,KY126231
+D,OXA,OXA-557,,carbapenemase,N,Acinetobacter baumannii CNM20040355,KY126232
+D,OXA,OXA-558,,carbapenemase,N,Acinetobacter baumannii CNM20050133,KY126234
+D,OXA,OXA-559,,carbapenemase,N,Acinetobacter baumannii CNM20071227,KY126237
+D,OXA,OXA-560,,carbapenemase,N,Acinetobacter baumannii CNM20071813,KY126238
+D,OXA,OXA-561,,carbapenemase,N,Acinetobacter baumannii CNM20081065,KY126240
+D,OXA,OXA-562,,carbapenemase,N,Acinetobacter baumannii CNM20081737,KY126241
+D,OXA,OXA-563,,carbapenemase,N,Acinetobacter pittii NRZ-24076,KY767021
+D,OXA,OXA-564,,carbapenemase,N,Acinetobacter pittii NRZ-24967,KY767022
+D,OXA,OXA-565,,carbapenemase,A,NA,KY883665
+D,OXA,OXA-566,,,A,NA,MF099636
+D,OXA,OXA-567,,,A,NA,MG062673
+D,OXA,OXA-568,,,N,Acinetobacter sp. LoGeW2-3,CP024011
+D,OXA,OXA-569,,,N,Ralstonia insidiosa WCHRI065162,MG736316
+D,OXA,OXA-570,,,N,Ralstonia insidiosa WCHRI065162,MG736317
+D,OXA,OXA-571,,,N,Ralstonia mannitolilytica WCHRM065837,MG736318
+D,OXA,OXA-572,,,N,Ralstonia mannitolilytica WCHRM065837,MG736319
+D,OXA,OXA-573,,,N,Ralstonia insidiosa ATCC 49129,CP016023
+D,OXA,OXA-574,,,N,Ralstonia insidiosa ATCC 49129,CP016023
+D,OXA,OXA-575,,carbapenemase,N,Acinetobacter haemolyticus,MG821355
+D,OXA,OXA-576,,,N,Campylobacter jejuni,MH085550
+D,OXA,OXA-577,,,N,Campylobacter jejuni,MH085533
+D,OXA,OXA-578,,,N,Campylobacter coli,CP017875
+D,OXA,OXA-579,,,N,Campylobacter jejuni,MH085522
+D,OXA,OXA-580,,,N,Campylobacter jejuni,MH085524
+D,OXA,OXA-581,,,N,Campylobacter jejuni,MH085525
+D,OXA,OXA-582,,,N,Campylobacter jejuni,MH085553
+D,OXA,OXA-583,,,N,Campylobacter jejuni,MH085527
+D,OXA,OXA-584,,,N,Campylobacter jejuni,MH085530
+D,OXA,OXA-585,,,N,Campylobacter jejuni,MH085531
+D,OXA,OXA-586,,,N,Campylobacter jejuni,MH085532
+D,OXA,OXA-587,,,N,Campylobacter jejuni,MH085534
+D,OXA,OXA-588,,,N,Campylobacter jejuni,MH085537
+D,OXA,OXA-589,,,N,Campylobacter jejuni,MH085538
+D,OXA,OXA-590,,,N,Campylobacter jejuni,MH085546
+D,OXA,OXA-591,,,N,Campylobacter jejuni subsp. jejuni PT14,CP003871
+D,OXA,OXA-592,,,N,Campylobacter jejuni,CP017229
+D,OXA,OXA-593,,,N,Campylobacter jejuni,MH085539
+D,OXA,OXA-594,,,N,Campylobacter jejuni,MH085516
+D,OXA,OXA-595,,,N,Campylobacter jejuni,MH085521
+D,OXA,OXA-596,,,N,Campylobacter jejuni,MH085535
+D,OXA,OXA-597,,,N,Campylobacter jejuni,MH085528
+D,OXA,OXA-598,,,N,Campylobacter jejuni,MH085544
+D,OXA,OXA-599,,,N,Campylobacter jejuni,MH085540
+D,OXA,OXA-600,,,N,Campylobacter jejuni,MH085536
+D,OXA,OXA-601,,,N,Campylobacter jejuni,MH085529
+D,OXA,OXA-602,,,N,Campylobacter jejuni,MH085548
+D,OXA,OXA-603,,,N,Campylobacter jejuni,MH085515
+D,OXA,OXA-604,,,N,Campylobacter jejuni,MH085547
+D,OXA,OXA-605,,,N,Campylobacter jejuni,MH085561
+D,OXA,OXA-606,,,N,Campylobacter jejuni,MH085549
+D,OXA,OXA-607,,,N,Campylobacter jejuni,MH085545
+D,OXA,OXA-608,,,N,Campylobacter jejuni,MH085517
+D,OXA,OXA-609,,,N,Campylobacter jejuni,MH085526
+D,OXA,OXA-610,,,N,Campylobacter jejuni,MH085542
+D,OXA,OXA-611,,,N,Campylobacter jejuni,CP028909
+D,OXA,OXA-612,,,N,Campylobacter jejuni,MH085543
+D,OXA,OXA-613,,,N,Campylobacter jejuni,MH085568
+D,OXA,OXA-614,,,N,Campylobacter jejuni,MH085567
+D,OXA,OXA-615,,,N,Campylobacter jejuni,MH085574
+D,OXA,OXA-616,,,N,Campylobacter jejuni,MH085566
+D,OXA,OXA-617,,,N,Campylobacter jejuni,MH085571
+D,OXA,OXA-618,,,N,Campylobacter jejuni,MH085570
+D,OXA,OXA-619,,,N,Campylobacter jejuni,MH085498
+D,OXA,OXA-620,,,N,Campylobacter jejuni,MH085499
+D,OXA,OXA-621,,,N,Campylobacter jejuni,MH085575
+D,OXA,OXA-622,,,N,Campylobacter jejuni,MH085569
+D,OXA,OXA-623,,,N,Campylobacter jejuni,MH085500
+D,OXA,OXA-624,,,N,Campylobacter jejuni,MH085572
+D,OXA,OXA-625,,,N,Campylobacter jejuni,MH085513
+D,OXA,OXA-626,,,N,Campylobacter jejuni,MH085504
+D,OXA,OXA-627,,,N,Campylobacter jejuni,MH085505
+D,OXA,OXA-628,,,N,Campylobacter jejuni,MH085507
+D,OXA,OXA-629,,,N,Campylobacter jejuni,MH085508
+D,OXA,OXA-630,,,N,Campylobacter jejuni,MH085510
+D,OXA,OXA-631,,,N,Campylobacter jejuni,MH085503
+D,OXA,OXA-632,,,N,Campylobacter jejuni,MH085514
+D,OXA,OXA-633,,,N,Campylobacter jejuni,MH085506
+D,OXA,OXA-634,,,N,Campylobacter jejuni,MH085509
+D,OXA,OXA-635,,,N,Campylobacter jejuni,MH085502
+D,OXA,OXA-636,,,N,Campylobacter jejuni,MH085501
+D,OXA,OXA-637,,,N,Campylobacter jejuni,MH085497
+D,OXA,OXA-638,,,N,Campylobacter jejuni,MH085565
+D,OXA,OXA-639,,,N,Campylobacter jejuni,MH085512
+D,OXA,OXA-640,,,N,Campylobacter jejuni,MH085564
+D,OXA,OXA-641,,carbapenemase,A,NA,MH211331
+D,OXA,OXA-642,,carbapenemase,N,Acinetobacter pittii PHEA-2,CP002177
+D,OXA,OXA-643,,carbapenemase,N,Acinetobacter johnsonii,MH188852
+D,OXA,OXA-644,,carbapenemase,N,Acinetobacter johnsonii,MH188853
+D,OXA,OXA-645,,carbapenemase,N,Acinetobacter johnsonii,MH188854
+D,OXA,OXA-646,,carbapenemase,N,Acinetobacter lwoffii,MH188855
+D,OXA,OXA-647,,carbapenemase,N,Acinetobacter lwoffii,MH188856
+D,OXA,OXA-648,,carbapenemase,N,Acinetobacter lwoffii,MH188857
+D,OXA,OXA-649,,carbapenemase,A,NA,MH211242
+D,OXA,OXA-650,,carbapenemase,N,Acinetobacter johnsonii,MH294485
+D,OXA,OXA-651,,carbapenemase,N,Acinetobacter johnsonii,LBMO01000061
+D,OXA,OXA-652,,carbapenemase,N,Acinetobacter johnsonii XBB1,CP010350
+D,OXA,OXA-653,,carbapenemase,N,Acinetobacter sp.,MH337637
+D,OXA,OXA-654,,carbapenemase,N,Acinetobacter baumannii,MH337646
+D,OXA,OXA-655,,,A,NA,MH384610
+D,OXA,OXA-656,,,A,NA,MH384611
+D,OXA,OXA-657,,carbapenemase,A,NA,MH450209
+D,OXA,OXA-658,,,N,Campylobacter jejuni,MH085573
+D,OXA,OXA-659,,,N,Campylobacter jejuni,MH085560
+D,OXA,OXA-660,,,N,Campylobacter jejuni,MH085562
+D,OXA,OXA-661,,,N,Acinetobacter venetianus,MH549401
+D,OXA,OXA-662,,carbapenemase,N,Acinetobacter johnsonii,MH549402
+D,OXA,OXA-663,,,A,NA,JCMW02000002
+D,OXA,OXA-664,,,,NA,—
+D,OXA,OXA-665,,carbapenemase,N,Acinetobacter rudis CIP 110305,ATGI01000038
+D,OXA,OXA-666,,carbapenemase,N,Acinetobacter kyonggiensis,FNPK01000009
+D,OXA,OXA-667,,carbapenemase,N,Acinetobacter guillouiae NBRC 110550,AP014630
+D,OXA,OXA-668,,carbapenemase,N,Acinetobacter sp. ETR1,JICM01000013
+D,OXA,OXA-669,,carbapenemase,N,Acinetobacter sp. Root1280,LMED01000027
+D,OXA,OXA-670,,carbapenemase,N,Acinetobacter colistiniresistens NIPH 2036,ATGK01000003
+D,OXA,OXA-671,,carbapenemase,N,Acinetobacter gyllenbergii CIP 110306,NG_062218
+D,OXA,OXA-672,,carbapenemase,N,Acinetobacter gyllenbergii NIPH 230,AYEQ01000166
+D,OXA,OXA-673,,carbapenemase,N,Acinetobacter sp. CIP 110321,AQFL01000004
+D,OXA,OXA-674,,carbapenemase,N,Acinetobacter sp. MN12,NG_062226
+D,OXA,OXA-675,,,A,NA,MH780096
+D,OXA,OXA-676,,,A,NA,MH780097
+D,OXA,OXA-677,,,A,NA,MH780098
+D,OXA,OXA-678,,carbapenemase,N,Acinetobacter pittii,MH780099
+D,OXA,OXA-679,,carbapenemase,N,Acinetobacter calcoaceticus,MH837623
+D,OXA,OXA-680,,carbapenemase,N,Acinetobacter baumannii,MH878938
+D,OXA,OXA-681,,,A,NA,MH986647
+D,OXA,OXA-682,,carbapenemase,N,Acinetobacter baumannii,MK011132
+D,OXA,OXA-683,,carbapenemase,N,Acinetobacter baumannii,MK011133
+D,OXA,OXA-684,,carbapenemase,N,Acinetobacter baumannii,MK011134
+D,OXA,OXA-685,,carbapenemase,N,Acinetobacter baumannii,MK011135
+D,OXA,OXA-686,,carbapenemase,N,Acinetobacter baumannii,MK011136
+D,OXA,OXA-687,,carbapenemase,N,Acinetobacter baumannii,MK011137
+D,OXA,OXA-688,,carbapenemase,N,Acinetobacter baumannii,MK011138
+D,OXA,OXA-689,,carbapenemase,N,Acinetobacter baumannii,MK011139
+D,OXA,OXA-690,,carbapenemase,N,Acinetobacter baumannii,MK011140
+D,OXA,OXA-691,,carbapenemase,N,Acinetobacter baumannii,MK011141
+D,OXA,OXA-692,,carbapenemase,N,Acinetobacter baumannii,MK011142
+D,OXA,OXA-693,,carbapenemase,N,Acinetobacter baumannii,MK011143
+D,OXA,OXA-694,,carbapenemase,N,Acinetobacter baumannii,MK011144
+D,OXA,OXA-695,,carbapenemase,N,Acinetobacter baumannii,MK011145
+D,OXA,OXA-696,,carbapenemase,N,Acinetobacter baumannii,MK011146
+D,OXA,OXA-697,,carbapenemase,N,Acinetobacter baumannii,MK011147
+D,OXA,OXA-698,,carbapenemase,N,Acinetobacter baumannii,MK011148
+D,OXA,OXA-699,,carbapenemase,N,Acinetobacter baumannii,MK011149
+D,OXA,OXA-700,,carbapenemase,N,Acinetobacter baumannii,MK011150
+D,OXA,OXA-701,,carbapenemase,N,Acinetobacter baumannii,MK011151
+D,OXA,OXA-702,,carbapenemase,N,Acinetobacter baumannii,MK011153
+D,OXA,OXA-703,,carbapenemase,N,Acinetobacter baumannii,MK011154
+D,OXA,OXA-704,,carbapenemase,N,Acinetobacter baumannii,MK011155
+D,OXA,OXA-705,,carbapenemase,N,Acinetobacter baumannii,MK011156
+D,OXA,OXA-706,,carbapenemase,N,Acinetobacter baumannii,MK011157
+D,OXA,OXA-707,,carbapenemase,N,Acinetobacter baumannii,MK011158
+D,OXA,OXA-708,,carbapenemase,N,Acinetobacter baumannii,MK011166
+D,OXA,OXA-709,,carbapenemase,N,Acinetobacter baumannii,MK011167
+D,OXA,OXA-710,,carbapenemase,N,Acinetobacter baumannii,MK011168
+D,OXA,OXA-711,,carbapenemase,N,Acinetobacter baumannii,MK011169
+D,OXA,OXA-712,,carbapenemase,N,Acinetobacter baumannii,MK011170
+D,OXA,OXA-713,,carbapenemase,N,Acinetobacter baumannii,MK011171
+D,OXA,OXA-714,,carbapenemase,N,Acinetobacter baumannii,MK011172
+D,OXA,OXA-715,,carbapenemase,N,Acinetobacter baumannii,MK011173
+D,OXA,OXA-716,,carbapenemase,N,Acinetobacter baumannii,MK011174
+D,OXA,OXA-717,,carbapenemase,N,Acinetobacter baumannii,MK011175
+D,OXA,OXA-718,,carbapenemase,N,Acinetobacter baumannii,MK011159
+D,OXA,OXA-719,,carbapenemase,N,Acinetobacter baumannii,MK011160
+D,OXA,OXA-720,,carbapenemase,N,Acinetobacter baumannii,MK011161
+D,OXA,OXA-721,,carbapenemase,N,Acinetobacter baumannii,MK011162
+D,OXA,OXA-722,,carbapenemase,N,Acinetobacter baumannii,MK011164
+D,OXA,OXA-723,,carbapenemase,N,Acinetobacter baumannii,MK011165
+D,OXA,OXA-724,2d,,N,Aeromonas hydrophila T429125,AJ276031
+D,OXA,OXA-725,,,N,Aeromonas hydrophila,CP000462 X80276
+D,OXA,OXA-726,,,N,Aeromonas hydrophila,LSZC01000019
+D,OXA,OXA-727,,,N,Acinetobacter sp.,MH651754
+D,OXA,OXA-728,,,N,Acinetobacter sp.,MH651755
+D,OXA,OXA-729,,carbapenemase,N,Shewanella algae,AY066004
+D,OXA,OXA-730,,,N,Acinetobacter calcoaceticus,MH684781
+D,OXA,OXA-731,,,N,Shewanella sp.,MH718729
+D,OXA,OXA-732,,,A,NA,JX846494
+D,OXA,OXA-733,,carbapenemase,N,Acinetobacter baumannii,MH780076
+D,OXA,OXA-734,,carbapenemase,N,Acinetobacter baumannii,MH780092
+D,OXA,OXA-735,,carbapenemase,N,Acinetobacter baumannii,MH780093
+D,OXA,OXA-736,,,A,NA,MH780094
+D,OXA,OXA-737,,,A,NA,MH780095
+D,OXA,OXA-738,,carbapenemase,N,Acinetobacter baumannii,MK105925
+D,OXA,OXA-739,,carbapenemase,N,Acinetobacter baumannii,MG717458
+D,OXA,OXA-740,,carbapenemase,N,Acinetobacter baumannii,MK105927
+D,OXA,OXA-741,,carbapenemase,N,Acinetobacter baumannii,MK105928
+D,OXA,OXA-742,,carbapenemase,N,Acinetobacter baumannii,MK105929
+D,OXA,OXA-743,,carbapenemase,N,Acinetobacter baumannii,MK105930
+D,OXA,OXA-744,,carbapenemase,N,Acinetobacter baumannii,MK105931
+D,OXA,OXA-745,,carbapenemase,N,Acinetobacter baumannii,MK105932
+D,OXA,OXA-746,,carbapenemase,N,Acinetobacter baumannii,MK105934
+D,OXA,OXA-747,,carbapenemase,N,Acinetobacter baumannii,MK105935
+D,OXA,OXA-748,,carbapenemase,N,Acinetobacter baumannii,MK105937
+D,OXA,OXA-749,,carbapenemase,N,Acinetobacter baumannii,MK105938
+D,OXA,OXA-750,,carbapenemase,N,Acinetobacter baumannii,MK105939
+D,OXA,OXA-751,,carbapenemase,N,Acinetobacter baumannii,MK105940
+D,OXA,OXA-752,,carbapenemase,N,Acinetobacter baumannii,MK105941
+D,OXA,OXA-753,,carbapenemase,N,Acinetobacter baumannii,MK105942
+D,OXA,OXA-754,,carbapenemase,N,Acinetobacter baumannii,MK105943
+D,OXA,OXA-755,,carbapenemase,N,Acinetobacter baumannii,MK105944
+D,OXA,OXA-756,,carbapenemase,N,Acinetobacter baumannii,MK105945
+D,OXA,OXA-757,,carbapenemase,N,Acinetobacter baumannii,MK105946
+D,OXA,OXA-758,,carbapenemase,N,Acinetobacter baumannii,MK105947
+D,OXA,OXA-759,,carbapenemase,N,Acinetobacter baumannii,MK105948
+D,OXA,OXA-760,,carbapenemase,N,Acinetobacter baumannii,MK105949
+D,OXA,OXA-761,,carbapenemase,N,Acinetobacter baumannii,MK105950
+D,OXA,OXA-762,,carbapenemase,N,Acinetobacter baumannii,MK105951
+D,OXA,OXA-763,,carbapenemase,N,Acinetobacter baumannii,MK105952
+D,OXA,OXA-764,,carbapenemase,N,Acinetobacter baumannii,MK105953
+D,OXA,OXA-765,,carbapenemase,N,Acinetobacter baumannii,MK105954
+D,OXA,OXA-766,,carbapenemase,N,Acinetobacter baumannii,MK105955
+D,OXA,OXA-767,,carbapenemase,N,Acinetobacter baumannii,MK105956
+D,OXA,OXA-768,,carbapenemase,N,Acinetobacter baumannii,MK105957
+D,OXA,OXA-769,,carbapenemase,N,Acinetobacter baumannii,MK105958
+D,OXA,OXA-770,,carbapenemase,N,Acinetobacter baumannii,MK105959
+D,OXA,OXA-771,,carbapenemase,N,Acinetobacter baumannii,MK105961
+D,OXA,OXA-772,,carbapenemase,N,Acinetobacter baumannii,MK105962
+D,OXA,OXA-773,,carbapenemase,N,Acinetobacter baumannii,MK105963
+D,OXA,OXA-774,,carbapenemase,N,Acinetobacter baumannii,MK105966
+D,OXA,OXA-775,,carbapenemase,N,Acinetobacter baumannii,MK105967
+D,OXA,OXA-776,,carbapenemase,N,Acinetobacter baumannii,MK105969
+D,OXA,OXA-777,,carbapenemase,N,Acinetobacter pittii,MK087756
+D,OXA,OXA-778,,carbapenemase,N,Acinetobacter pittii,MK087758
+D,OXA,OXA-779,,,A,NA,MH670655
+D,OXA,OXA-780,,,N,Aeromonas sp. ASNIH7,CP026226
+D,OXA,OXA-781,,carbapenemase,N,Acinetobacter baumannii,MG717456
+D,OXA,OXA-782,,carbapenemase,N,Acinetobacter baumannii,MG717457
+D,OXA,OXA-783,,,N,Campylobacter coli,MK181518
+D,OXA,OXA-784,,,N,Campylobacter jejuni,MK181519
+D,OXA,OXA-785,,,N,Campylobacter jejuni,MK181520
+D,OXA,OXA-786,,,N,Campylobacter jejuni,MK181521
+D,OXA,OXA-787,,,N,Achromobacter dolens,MK388909
+D,OXA,OXA-788,,,A,NA,MK416209
+D,OXA,OXA-789,,,N,Achromobacter sp. 2789STDY5608607,CYSX01000001
+D,OXA,OXA-790,,,N,Achromobacter xylosoxidans,MK388911
+D,OXA,OXA-791,,,N,Achromobacter xylosoxidans,MK388912
+D,OXA,OXA-792,,,,NA,
+D,OXA,OXA-793,,,A,NA,MK469978
+D,OXA,OXA-794,,,A,NA,MK482719
+D,OXA,OXA-795,,,A,NA,MK482720
+D,OXA,OXA-796,,broad spectrum,A,NA,HQ386835
+D,OXA,OXA-797,,carbapenemase,N,Acinetobacter baumannii,MK645223
+D,OXA,OXA-798,,carbapenemase,N,Acinetobacter baumannii,MK645910
+D,OXA,OXA-799,,carbapenemase,N,Acinetobacter baumannii,MK645911
+D,OXA,OXA-800,,carbapenemase,N,Acinetobacter baumannii,MK645912
+D,OXA,OXA-801,,carbapenemase,N,Acinetobacter pittii,MK645913
+D,OXA,OXA-802,,carbapenemase,N,Acinetobacter pittii,MK645914
+D,OXA,OXA-803,,carbapenemase,N,Acinetobacter pittii,MK645915
+D,OXA,OXA-804,,carbapenemase,N,Acinetobacter pittii,MK645916
+D,OXA,OXA-805,,carbapenemase,N,Acinetobacter oleivorans,MK645917
+D,OXA,OXA-806,,carbapenemase,N,Acinetobacter radioresistens,MK645918
+D,OXA,OXA-807,,carbapenemase,N,Acinetobacter radioresistens,MK645919
+D,OXA,OXA-808,,carbapenemase,N,Acinetobacter radioresistens,MK645920
+D,OXA,OXA-809,,carbapenemase,N,Acinetobacter radioresistens,MK645921
+D,OXA,OXA-810,,carbapenemase,N,Acinetobacter radioresistens,MK645922
+D,OXA,OXA-811,,carbapenemase,N,Acinetobacter radioresistens,MK645923
+D,OXA,OXA-812,,carbapenemase,N,Acinetobacter sp. 263903-1,JMNM01000002
+D,OXA,OXA-813,,carbapenemase,N,Acinetobacter radioresistens,FJ195387
+D,OXA,OXA-814,,carbapenemase,N,Acinetobacter radioresistens WC-A-157,ALIR01000002
+D,OXA,OXA-815,,carbapenemase,N,Acinetobacter radioresistens,CP030031
+D,OXA,OXA-816,,carbapenemase,N,Acinetobacter radioresistens,PISK01000039
+D,OXA,OXA-817,,carbapenemase,N,Acinetobacter radioresistens,MK645929
+D,OXA,OXA-818,,carbapenemase,N,Acinetobacter sp. 1461402,JEWP01000002
+D,OXA,OXA-819,,carbapenemase,N,Acinetobacter baumannii 573719,JFYA01000002
+D,OXA,OXA-820,,carbapenemase,N,Acinetobacter pittii,CP029610
+D,OXA,OXA-821,,carbapenemase,N,Acinetobacter pittii,LLDE01000064
+D,OXA,OXA-822,,carbapenemase,N,Acinetobacter calcoaceticus AC_2117,MK713326
+D,OXA,OXA-823,,,A,NA,MK750000
+D,OXA,OXA-824,,,A,NA,MK750001
+D,OXA,OXA-825,,carbapenemase,A,NA,MK807021
+D,OXA,OXA-826,,carbapenemase,N,Acinetobacter pittii,MK810442
+D,OXA,OXA-827,,,A,NA,MK840577
+D,OXA,OXA-828,,carbapenemase,N,Acinetobacter baumannii,MK913672
+D,OXA,OXA-829,,carbapenemase,N,Acinetobacter baumannii,MK913673
+D,OXA,OXA-830,,,N,Aeromonas simiae A6,MK926981
+D,OXA,OXA-831,,carbapenemase,N,Acinetobacter baumannii,MK933721
+D,OXA,OXA-832,,carbapenemase,N,Acinetobacter pittii,NGCT01000006
+D,OXA,OXA-833,,,A,NA,MK976702
+D,OXA,OXA-834,,carbapenemase,N,Acinetobacter baumannii,CP039520
+D,OXA,OXA-835,,,A,NA,MN057923
+D,OXA,OXA-836,,ESBL,A,NA,MN186038
+D,OXA,OXA-837,,,N,Cupriavidus gilardii,VSRI01000013
+D,OXA,OXA-838,,,A,NA,MN339504
+D,OXA,OXA-839,,,N,Achromobacter xylosoxidans 196353,MN339508
+D,OXA,OXA-840,,,N,Acinetobacter pittii 16A1546,MN339512
+D,OXA,OXA-841,,,N,Acinetobacter pittii 18A2411,MN339513
+D,OXA,OXA-842,,,N,Acinetobacter pittii 18A2303,MN339514
+D,OXA,OXA-843,,,N,Acinetobacter pittii 13A363,MN339515
+D,OXA,OXA-844,,,N,Acinetobacter calcoaceticus 13A419,MN339516
+D,OXA,OXA-845,,,N,Acinetobacter haemolyticus 17A1988,MN370853
+D,OXA,OXA-846,,,N,Pseudomonas aeruginosa 152697,MN370854
+D,OXA,OXA-847,,,N,Pseudomonas aeruginosa 185488,MN370855
+D,OXA,OXA-848,,,N,Pseudomonas aeruginosa 174797,MN370856
+D,OXA,OXA-849,,,N,Pseudomonas aeruginosa 174352,MN370857
+D,OXA,OXA-850,,,N,Pseudomonas aeruginosa 174261,MN370858
+D,OXA,OXA-851,,,N,Pseudomonas aeruginosa 174716,MN370859
+D,OXA,OXA-852,,,N,Acinetobacter baumannii 15-7P846-1,MN476889
+D,OXA,OXA-853,,,N,Acinetobacter baumannii 15-7P830-2,MN476890
+D,OXA,OXA-854,,,N,Acinetobacter baumannii 15-932-1,MN476891
+D,OXA,OXA-855,,,N,Acinetobacter baumannii 15-7P653-1,MN476892
+D,OXA,OXA-856,,,N,Acinetobacter baumannii 15-BauA-Bod1,MN476893
+D,OXA,OXA-857,,,N,Acinetobacter baumannii 17-HoPeS16-1,MN476894
+D,OXA,OXA-858,,,N,Acinetobacter baumannii 18-47P18L-1,MN476895
+D,OXA,OXA-859,,,N,Acinetobacter baumannii 18-47P16L-1,MN476896
+D,OXA,OXA-860,,,N,Acinetobacter baumannii 18-48P53L-2,MN476897
+D,OXA,OXA-861,,,N,Acinetobacter baumannii 18-48P53O-2,MN476898
+D,OXA,OXA-862,,,N,Acinetobacter baumannii 17-ODR-Czarnowa-101-1,MN476901
+D,OXA,OXA-863,,,N,Acinetobacter baumannii 17-Klo21/24-1,MN476902
+D,OXA,OXA-864,,,N,Acinetobacter baumannii K19-A3,MN476903
+D,OXA,OXA-865,,,N,Acinetobacter baumannii 19-Pos31-1,MN476904
+D,OXA,OXA-866,,,N,Acinetobacter baumannii 19-Pos108-2,MN476905
+D,OXA,OXA-867,,,N,Acinetobacter baumannii U17-ZW_S7.4-3,MN476906
+D,OXA,OXA-868,,,N,Acinetobacter baumannii U19-ZW-S7.1-1,MN476907
+D,OXA,OXA-869,,,N,Acinetobacter baumannii 19-Spa428-1,MN476908
+D,OXA,OXA-870,,,N,Acinetobacter baumannii 19-Spa315-2,MN476909
+D,OXA,OXA-871,,,N,Acinetobacter baumannii 19-Spa185-1,MN476910
+D,OXA,OXA-872,,,N,Acinetobacter baumannii 19-Spa428-2,MN476911
+D,OXA,OXA-873,,,N,Acinetobacter baumannii 19-Pos148-1,MN476913
+D,OXA,OXA-874,,,N,Acinetobacter baumannii 19-Pos159,MN476914
+D,OXA,OXA-875,,,N,Acinetobacter baumannii 19-Pos160-2,MN476915
+D,OXA,OXA-876,,,N,Acinetobacter baumannii 19-Pos188-2,MN476916
+D,OXA,OXA-877,,,N,Acinetobacter baumannii 19-Pos523-2,MN476917
+D,OXA,OXA-878,,,N,Acinetobacter baumannii 19-64P02,MN476918
+D,OXA,OXA-879,,,N,Acinetobacter baumannii 19-50P63L-2,MN476919
+D,OXA,OXA-880,,,N,Acinetobacter baumannii 19-50P73O,MN476920
+D,OXA,OXA-881,,,N,Acinetobacter baumannii 19-65P29,MN476921
+D,OXA,OXA-882,,,N,Acinetobacter baumannii 19-63P73,MN476922
+D,OXA,OXA-883,,,N,Acinetobacter baumannii 19-49P36L,MN476923
+D,OXA,OXA-884,,,N,Acinetobacter baumannii 19-50P57O-2,MN476924
+D,OXA,OXA-885,,,N,Acinetobacter baumannii 19-War26.1B,MN476925
+D,OXA,OXA-886,,,N,Acinetobacter baumannii 19-War33.2A,MN476926
+D,OXA,OXA-887,,,N,Acinetobacter baumannii 19-Klo102A,MN476927
+D,OXA,OXA-888,,,N,Acinetobacter baumannii U19-HoPeP28-1,MN476928
+D,OXA,OXA-889,,,N,Acinetobacter baumannii U19-StiWaS1-1,MN476929
+D,OXA,OXA-890,,,N,Acinetobacter baumannii U19-StiWaS2-1,MN476930
+D,OXA,OXA-891,,,N,Acinetobacter baumannii U19-StiWaS4-1,MN476931
+D,OXA,OXA-892,,,N,Acinetobacter baumannii U19-HoPeS40-3,MN476932
+D,OXA,OXA-893,,,,NA,
+D,OXA,OXA-894,,,N,Shewanella xiamenensis sx20,MN525568
+D,OXA,OXA-895,,carbapenemase,N,Acinetobacter bereziniae,CP018259
+D,OXA,OXA-896,,,A,NA,MN737579
+D,OXA,OXA-897,,carbapenemase,N,Acinetobacter baumannii,MN920418
+D,OXA,OXA-898,,carbapenemase,N,Ralstonia pickettii,MN968728
+D,OXA,OXA-899,,,N,Ralstonia pickettii,MN968729
+D,OXA,OXA-900,,,A,NA,MN936180
+D,OXA,OXA-901,,,N,Pseudomonas aeruginosa,CP025049
+D,OXA,OXA-902,,,N,Pseudomonas aeruginosa,LLLT01000004
+D,OXA,OXA-903,,,N,Pseudomonas aeruginosa,MT040741
+D,OXA,OXA-904,,,N,Pseudomonas aeruginosa,AY597435
+D,OXA,OXA-905,,,N,Pseudomonas aeruginosa,AY597444
+D,OXA,OXA-906,,,N,Pseudomonas aeruginosa,LLLI01000106
+D,OXA,OXA-907,,,N,Pseudomonas aeruginosa,MT040745
+D,OXA,OXA-908,,,N,Pseudomonas aeruginosa,CP023316
+D,OXA,OXA-909,,carbapenemase,N,Acinetobacter baumannii,CACSGU010000007
+D,OXA,OXA-910,,carbapenemase,N,Acinetobacter baumannii,CACSHE010000009
+D,OXA,OXA-911,,carbapenemase,N,Acinetobacter baumannii,MT135153
+D,OXA,OXA-912,,,N,Aeromonas veronii,CP012504
+D,OXA,OXA-913,,,N,Pseudomonas aeruginosa BWH050,JIFA01000005
+D,OXA,OXA-914,,,N,Pseudomonas aeruginosa,CP034354
+D,OXA,OXA-915,,carbapenemase,N,Acinetobacter lwoffii,LC537318
+D,OXA,OXA-916,,carbapenemase,N,Acinetobacter baumannii,MT437251
+D,OXA,OXA-917,,,N,compost metagenome,RCUT01028533
+D,OXA,OXA-918,,,A,NA,MT463291
+D,OXA,OXA-919,,,N,Ochrobactrum sp. CDB2,AKVI01000111
+D,OXA,OXA-920,,,A,NA,MT520791
+D,OXA,OXA-921,,,A,NA,LC543862
+D,OXA,OXA-922,,,A,NA,MT636504
+D,OXA,OXA-923,,,A,NA,MT675122
+D,OXA,OXA-924,,,A,NA,MT675123
+D,OXA,OXA-925,,,N,Achromobacter ruhlandii,CADILE010000006
+D,OXA,OXA-926,,,A,NA,JACNNG010000008
+D,OXA,OXA-927,,carbapenemase,N,Acinetobacter baumannii,JRHB01000001
+D,OXA,OXA-928,,,A,NA,MT891151
+D,OXA,OXA-929,,,A,NA,MK989990
+D,OXA,OXA-930,,,,NA,
+D,OXA,OXA-931,,,,NA,
+D,OXA,OXA-932,,,,NA,
+D,OXA,OXA-933,,,A,NA,MW073108
+D,OXA,OXA-934,,,A,NA,MW073109
+D,OXA,OXA-935,,ESBL,A,NA,CP083367
+D,OXA,OXA-936,,carbapenemase,N,Acinetobacter haemolyticus ATCC 19194,ADMT01000245
+D,OXA,OXA-937,,,A,NA,JADTBM010000005
+D,OXA,OXA-938,,carbapenemase,N,Acinetobacter baumannii,NGCA01000034
+D,OXA,OXA-939,,carbapenemase,N,Acinetobacter baumannii,NGCB01000015
+D,OXA,OXA-940,,carbapenemase,N,Acinetobacter baumannii,NGII01000019
+D,OXA,OXA-941,,carbapenemase,N,Acinetobacter pittii,NGIW01000033
+D,OXA,OXA-942,,carbapenemase,N,Acinetobacter pittii,MSOC01000027
+D,OXA,OXA-943,,carbapenemase,N,Acinetobacter pittii,NGIO01000005
+D,OXA,OXA-944,,carbapenemase,N,Acinetobacter guillouiae,MW474777
+D,OXA,OXA-945,,carbapenemase,A,NA,MW527086
+D,OXA,OXA-946,,carbapenemase,N,Acinetobacter calcoaceticus,MW581826
+D,OXA,OXA-947,,carbapenemase,N,Acinetobacter lactucae,MW581827
+D,OXA,OXA-948,,carbapenemase,N,Acinetobacter pittii,MW581828
+D,OXA,OXA-949,,carbapenemase,N,Acinetobacter lactucae,MW581829
+D,OXA,OXA-950,,,N,Aeromonas sp. ASNIH4,CP026217
+D,OXA,OXA-951,,,N,Aeromonas dhakensis,LC610789
+D,OXA,OXA-952,,carbapenemase,N,Acinetobacter bereziniae,MW805229
+D,OXA,OXA-953,,carbapenemase,N,Acinetobacter bereziniae,JADWNN010000017
+D,OXA,OXA-954,,carbapenemase,N,Acinetobacter baumannii,MW805236
+D,OXA,OXA-955,,carbapenemase,N,Acinetobacter baumannii,AAYMEH010000029
+D,OXA,OXA-956,,,N,Aeromonas salmonicida,CP021654
+D,OXA,OXA-957,,,N,uncultured bacterium,MZ126685
+D,OXA,OXA-958,,,N,Aeromonas allosaccharophila,LKKI01000011
+D,OXA,OXA-959,,,N,Aeromonas veronii,AP022264
+D,OXA,OXA-960,,carbapenemase,N,Shewanella chilikensis,MZ092827
+D,OXA,OXA-961,,carbapenemase,N,Shewanella chilikensis,MZ092828
+D,OXA,OXA-962,,carbapenemase,N,Shewanella chilikensis,AP024611
+D,OXA,OXA-963,,carbapenemase,N,Shewanella algae,MZ092830
+D,OXA,OXA-964,,carbapenemase,N,Shewanella algae,CP033575
+D,OXA,OXA-965,,carbapenemase,N,Shewanella algae,MZ092832
+D,OXA,OXA-966,,carbapenemase,N,Acinetobacter radioresistens SK82,ACVR01000032
+D,OXA,OXA-967,,carbapenemase,N,Acinetobacter radioresistens,MZ265719
+D,OXA,OXA-968,,carbapenemase,N,Acinetobacter radioresistens,MZ265720
+D,OXA,OXA-969,,carbapenemase,N,Acinetobacter radioresistens,MZ265721
+D,OXA,OXA-970,,carbapenemase,N,Acinetobacter baumannii,MZ265722
+D,OXA,OXA-971,,carbapenemase,N,Acinetobacter baumannii,MZ265723
+D,OXA,OXA-972,,carbapenemase,N,Acinetobacter baumannii,MZ265724
+D,OXA,OXA-973,,carbapenemase,N,Acinetobacter baumannii,MZ265725
+D,OXA,OXA-974,,carbapenemase,N,Acinetobacter baumannii,MZ265726
+D,OXA,OXA-975,,carbapenemase,N,Acinetobacter baumannii,MZ265727
+D,OXA,OXA-976,,carbapenemase,N,Acinetobacter baumannii Ab33333,AKAS01000012
+D,OXA,OXA-977,,carbapenemase,N,Acinetobacter baumannii,MZ265729
+D,OXA,OXA-978,,carbapenemase,N,Acinetobacter pittii,MZ265730
+D,OXA,OXA-979,,carbapenemase,N,Acinetobacter lactucae,MZ265731
+D,OXA,OXA-980,,carbapenemase,N,Acinetobacter lactucae,CP020015
+D,OXA,OXA-981,,,N,Acinetobacter gerneri,MZ265733
+D,OXA,OXA-982,,,N,Acinetobacter vivianii,MZ265734
+D,OXA,OXA-983,,carbapenemase,N,Acinetobacter bereziniae,MZ265735
+D,OXA,OXA-984,,,N,Acinetobacter courvalinii,MZ265736
+D,OXA,OXA-985,,carbapenemase,N,Acinetobacter lactucae,MZ265737
+D,OXA,OXA-986,,carbapenemase,N,Acinetobacter pittii,MZ265738
+D,OXA,OXA-987,,carbapenemase,N,Acinetobacter oleivorans,MZ265739
+D,OXA,OXA-988,,carbapenemase,N,Acinetobacter pittii,MZ265740
+D,OXA,OXA-989,,carbapenemase,N,Acinetobacter lactucae,MZ265741
+D,OXA,OXA-990,,carbapenemase,N,Acinetobacter calcoaceticus,MZ265742
+D,OXA,OXA-991,,carbapenemase,N,Acinetobacter schindleri,MZ265743
+D,OXA,OXA-992,,carbapenemase,N,Acinetobacter pittii,MZ265744
+D,OXA,OXA-993,,,N,Acinetobacter vivianii,MZ265745
+D,OXA,OXA-994,,,N,Acinetobacter vivianii,MZ265746
+D,OXA,OXA-995,,,N,Acinetobacter courvalinii,MZ265747
+D,OXA,OXA-996,,,N,Acinetobacter courvalinii,MZ265748
+D,OXA,OXA-997,,,N,Acinetobacter vivianii,MZ265749
+D,OXA,OXA-998,,,N,Acinetobacter courvalinii,MZ265750
+D,OXA,OXA-999,,,N,Acinetobacter gerneri,MZ265751
+D,OXA,OXA-1000,,carbapenemase,N,Acinetobacter pittii,MZ265752
+D,OXA,OXA-1001,,carbapenemase,N,Acinetobacter bereziniae,CDEL01000186
+D,OXA,OXA-1002,,carbapenemase,N,Acinetobacter pittii,MZ265755
+D,OXA,OXA-1003,,carbapenemase,N,Acinetobacter oleivorans,MZ265756
+D,OXA,OXA-1004,,,N,Acinetobacter courvalinii,MZ265757
+D,OXA,OXA-1005,,carbapenemase,N,Acinetobacter schindleri,CP044463
+D,OXA,OXA-1006,,,N,Acinetobacter johnsonii,MZ265759
+D,OXA,OXA-1007,,carbapenemase,N,Acinetobacter oleivorans,MZ265760
+D,OXA,OXA-1008,,carbapenemase,N,Acinetobacter lactucae,MZ265761
+D,OXA,OXA-1009,,carbapenemase,N,Acinetobacter calcoaceticus,MZ265762
+D,OXA,OXA-1010,,carbapenemase,N,Acinetobacter lactucae,MZ265763
+D,OXA,OXA-1011,,,A,NA,CP073309
+D,OXA,OXA-1012,,,A,NA,JAIZEM010000024
+D,OXA,OXA-1013,,carbapenemase,N,Acinetobacter baumannii,MZ424303
+D,OXA,OXA-1014,,,N,Pseudomonas aeruginosa,AY597443
+D,OXA,OXA-1015,,,A,NA,MZ449318
+D,OXA,OXA-1016,,carbapenemase,A,NA,MZ449319
+D,OXA,OXA-1017,,,A,NA,MZ497412
+D,OXA,OXA-1018,,,N,Pseudomonas aeruginosa,MZ672117
+D,OXA,OXA-1019,,,N,Pseudomonas aeruginosa,JADSYN010000004
+D,OXA,OXA-1020,,,N,Pseudomonas aeruginosa,MZ672119
+D,OXA,OXA-1021,,,N,Pseudomonas aeruginosa,JAGMWR010000010
+D,OXA,OXA-1022,,,N,Pseudomonas aeruginosa,CP027538
+D,OXA,OXA-1023,,,N,Pseudomonas aeruginosa,JADTTJ010000004
+D,OXA,OXA-1024,,,N,Pseudomonas aeruginosa,LLTM01000006
+D,OXA,OXA-1025,,,N,Pseudomonas aeruginosa,JADTTG010000011
+D,OXA,OXA-1026,,,N,Pseudomonas aeruginosa,AP024513
+D,OXA,OXA-1027,,,N,Pseudomonas aeruginosa,LLSP01000056
+D,OXA,OXA-1028,,,N,Pseudomonas aeruginosa 3575,JIEL01000026
+D,OXA,OXA-1029,,,N,Pseudomonas aeruginosa,JACEPN010000004
+D,OXA,OXA-1030,,,N,Pseudomonas aeruginosa BL19,AXPH01000016
+D,OXA,OXA-1031,,,N,Pseudomonas aeruginosa,MZ672130
+D,OXA,OXA-1032,,,N,Pseudomonas aeruginosa,AY597431
+D,OXA,OXA-1033,,,N,Pseudomonas aeruginosa,JADSVB010000015
+D,OXA,OXA-1034,,,N,Pseudomonas aeruginosa,AY597436
+D,OXA,OXA-1035,,,N,Pseudomonas aeruginosa,CP021774
+D,OXA,OXA-1036,,carbapenemase,N,Acinetobacter sp. ACNIH2,CP026412
+D,OXA,OXA-1037,,,N,Aeromonas caviae,LC650580
+D,OXA,OXA-1038,,carbapenemase,A,NA,OK180617
+D,OXA,OXA-1039,,carbapenemase,N,Shewanella xiamenensis,JGVI01000025
+D,OXA,OXA-1040,,carbapenemase,N,Acinetobacter baumannii,ABAXEG010000118
+D,OXA,OXA-1041,,carbapenemase,A,NA,RCUR01016391
+D,OXA,OXA-1042,,,A,NA,LC651191
+D,OXA,OXA-1043,,,N,Burkholderia cenocepacia,KR869142
+D,OXA,OXA-1044,,carbapenemase,N,Acinetobacter johnsonii,OL809969
+D,OXA,OXA-1045,,carbapenemase,N,Acinetobacter pittii,DQPZ01000311
+D,OXA,OXA-1046,,,A,NA,OL901270
+D,OXA,OXA-1047,,carbapenemase,N,Acinetobacter baumannii,OL901274
+D,OXA,OXA-1048,,carbapenemase,N,Acinetobacter baumannii,OL901275
+D,OXA,OXA-1049,,,A,NA,OL901276
+D,OXA,OXA-1050,,carbapenemase,N,Acinetobacter calcoaceticus,OL901278
+D,OXA,OXA-1051,,carbapenemase,N,Acinetobacter calcoaceticus,OL901279
+D,OXA,OXA-1052,,carbapenemase,N,Acinetobacter bereziniae,OM105665
+D,OXA,OXA-1053,,,A,NA,LC664104
+D,OXA,OXA-1054,,,,NA,
+D,OXA,OXA-1055,,,A,NA,OM321042
+D,OXA,OXA-1056,,carbapenemase,A,NA,OM460738
+D,OXA,OXA-1057,,carbapenemase,A,NA,OM460739
+D,OXA,OXA-1058,,carbapenemase,N,Acinetobacter baumannii,OM617740
+D,OXA,OXA-1059,,carbapenemase,N,Acinetobacter baumannii,OM617741
+D,OXA,OXA-1060,,carbapenemase,N,Acinetobacter baumannii,OM617742
+D,OXA,OXA-1061,,carbapenemase,N,Acinetobacter baumannii,OM617743
+D,OXA,OXA-1062,,carbapenemase,N,Acinetobacter baumannii,OM617744
+D,OXA,OXA-1063,,carbapenemase,N,Acinetobacter baumannii,OM617745
+D,OXA,OXA-1064,,carbapenemase,N,Acinetobacter baumannii,OM617746
+D,OXA,OXA-1065,,carbapenemase,N,Acinetobacter baumannii,OM617747
+D,OXA,OXA-1066,,carbapenemase,N,Acinetobacter baumannii,OM617749
+D,OXA,OXA-1067,,carbapenemase,N,Acinetobacter baumannii,OM617752
+D,OXA,OXA-1068,,carbapenemase,N,Acinetobacter baumannii,OM617754
+D,OXA,OXA-1069,,carbapenemase,N,Acinetobacter baumannii,OM617755
+D,OXA,OXA-1070,,carbapenemase,N,Acinetobacter baumannii,OM617756
+D,OXA,OXA-1071,,carbapenemase,N,Acinetobacter baumannii,OM617757
+D,OXA,OXA-1072,,carbapenemase,N,Acinetobacter baumannii,OM617758
+D,OXA,OXA-1073,,carbapenemase,N,Acinetobacter baumannii,OM617759
+D,OXA,OXA-1074,,carbapenemase,N,Acinetobacter baumannii,OM617760
+D,OXA,OXA-1075,,carbapenemase,N,Acinetobacter baumannii,OM617761
+D,OXA,OXA-1076,,carbapenemase,N,Acinetobacter baumannii,JAHKEE010000170
+D,OXA,OXA-1077,,carbapenemase,N,Acinetobacter baumannii,OM617763
+D,OXA,OXA-1078,,carbapenemase,N,Acinetobacter baumannii,OM617764
+D,OXA,OXA-1079,,carbapenemase,N,Acinetobacter baumannii,OM617765
+D,OXA,OXA-1080,,carbapenemase,N,Acinetobacter baumannii,OM617766
+D,OXA,OXA-1081,,carbapenemase,N,Acinetobacter bereziniae,OM638107
+D,OXA,OXA-1082,,,A,NA,ABETQT010000117
+D,OXA,OXA-1083,,,A,NA,RCZW01000003
+D,OXA,OXA-1084,,,A,NA,OM638110
+D,OXA,OXA-1085,,,A,NA,OM638111
+D,OXA,OXA-1086,,,A,NA,OM643280
+D,OXA,OXA-1087,,,A,NA,DAHPRQ010000094
+D,OXA,OXA-1088,,,A,NA,OM681521
+D,OXA,OXA-1089,,,N,Longilinea arvoryzae KOME-1,DF967972
+D,OXA,OXA-1090,,,N,Hyphomonas beringensis 25B14_1,AWFF01000032
+D,OXA,OXA-1091,,,N,Bradyrhizobium sp. BTAi1,CP000494
+D,OXA,OXA-1092,,carbapenemase,N,Acinetobacter baumannii,OL944013
+D,OXA,OXA-1093,,carbapenemase,N,Acinetobacter baumannii,OL944014
+D,OXA,OXA-1094,,,N,Acinetobacter baumannii 1C,OM933710
+D,OXA,OXA-1095,,,A,NA,OM933714
+D,OXA,OXA-1096,,,N,Acinetobacter baumannii 1N,OM933719
+D,OXA,OXA-1097,,,N,Acinetobacter baumannii 1Q,OM933721
+D,OXA,OXA-1098,,,N,Acinetobacter baumannii 1R,OM933722
+D,OXA,OXA-1099,,,N,Brachyspira pilosicoli B2904,CP003490
+D,OXA,OXA-1100,,,N,Brachyspira pilosicoli 188,OM977009
+D,OXA,OXA-1101,,,N,Brachyspira pilosicoli Y33,OM977010
+D,OXA,OXA-1102,,,N,Brachyspira pulli BB2,OM977011
+D,OXA,OXA-1103,,,N,Brachyspira pulli CC17,OM977012
+D,OXA,OXA-1104,,,N,Brachyspira pulli DD19,OM977013
+D,OXA,OXA-1105,,,N,Brachyspira pulli DD40,OM977014
+D,OXA,OXA-1106,,,N,Brachyspira pulli Y27,OM977015
+D,OXA,OXA-1107,,,N,Brachyspira pulli 193,OM977016
+D,OXA,OXA-1108,,,N,Aliarcobacter butzleri,JAKKPO010000005
+D,OXA,OXA-1109,,carbapenemase,N,Acinetobacter baumannii,ON101846
+D,OXA,OXA-1110,,carbapenemase,N,Acinetobacter lwoffii,JAMXXN010000022
+D,OXA,OXA-1111,,carbapenemase,N,Acinetobacter lwoffii,ON101848
+D,OXA,OXA-1112,,carbapenemase,N,Acinetobacter lwoffii,JAMXXR010000020
+D,OXA,OXA-1113,,carbapenemase,N,Acinetobacter pittii,ON101850
+D,OXA,OXA-1114,,carbapenemase,N,Acinetobacter pittii,ON101851
+D,OXA,OXA-1115,,carbapenemase,N,Acinetobacter pittii,ON101852
+D,OXA,OXA-1116,,carbapenemase,N,Acinetobacter schindleri,ON101853
+D,OXA,OXA-1117,,carbapenemase,N,Acinetobacter baumannii,ON212676
+D,OXA,OXA-1118,,carbapenemase,N,Acinetobacter baumannii,ON212677
+D,OXA,OXA-1119,,,A,NA,ON586156
+D,OXA,OXA-1120,,,A,NA,ON721379
+D,OXA,OXA-1121,,carbapenemase,N,Acinetobacter baumannii,ON651457
+D,OXA,OXA-1122,,carbapenemase,N,Acinetobacter baumannii,ON651458
+D,OXA,OXA-1123,,carbapenemase,N,Acinetobacter baumannii,ON651459
+D,OXA,OXA-1124,,,N,Pseudomonas aeruginosa,DAFOUR010000010
+D,OXA,OXA-1125,,,N,Pseudomonas aeruginosa,CP031660
+D,OXA,OXA-1126,,,N,Pseudomonas aeruginosa,DAFSBG010000007
+D,OXA,OXA-1127,,,N,Pseudomonas aeruginosa,ABETQF010000011
+D,OXA,OXA-1128,,,N,Pseudomonas aeruginosa,ON651479
+D,OXA,OXA-1129,,,N,Pseudomonas aeruginosa,DAFPJF010000020
+D,OXA,OXA-1130,,,N,Pseudomonas aeruginosa,ON651481
+D,OXA,OXA-1131,,,N,Pseudomonas aeruginosa,DAHOFV010000012
+D,OXA,OXA-1132,,,N,Pseudomonas aeruginosa,DAFOIK010000009
+D,OXA,OXA-1133,,,N,Pseudomonas aeruginosa,DAFORN010000011
+D,OXA,OXA-1134,,,N,Pseudomonas aeruginosa,ON651485
+D,OXA,OXA-1135,,,N,Pseudomonas aeruginosa,CP029660
+D,OXA,OXA-1136,,,A,NA,ON651491
+D,OXA,OXA-1137,,carbapenemase,N,Acinetobacter lactucae,ON651493
+D,OXA,OXA-1138,,carbapenemase,N,Acinetobacter pittii,ON651494
+D,OXA,OXA-1139,,carbapenemase,A,NA,ON651495
+D,OXA,OXA-1140,,,N,Pseudomonas aeruginosa,CP093021
+D,OXA,OXA-1141,,,A,NA,OP131858
+D,OXA,OXA-1142,,,N,Burkholderia cenocepacia,OP131859
+D,OXA,OXA-1143,,,N,Aeromonas caviae,JABSNY010000040
+D,OXA,OXA-1144,,carbapenemase,N,Acinetobacter sp. Ag2,LBNA01000029
+D,OXA,OXA-1145,,carbapenemase,N,Acinetobacter proteolyticus,OP131862
+D,OXA,OXA-1146,,,A,NA,OP158702
+D,OXA,OXA-1147,,,A,NA,OP158703
+D,OXA,OXA-1148,,,A,NA,DAHLVQ010000131
+D,OXA,OXA-1149,,carbapenemase,N,Pandoraea commovens,CP102780
+D,OXA,OXA-1150,,carbapenemase,N,Acinetobacter pittii,OP297830
+D,OXA,OXA-1151,,carbapenemase,N,Acinetobacter calcoaceticus,OP297832
+D,OXA,OXA-1152,,carbapenemase,N,Pandoraea sputorum,OP626812
+D,OXA,OXA-1153,,,N,Aeromonas taiwanensis,LC732273
+D,OXA,OXA-1154,,,N,Aeromonas caviae,LC732548
+D,OXA,OXA-1155,,,N,Aeromonas caviae,LC732549
+D,OXA,OXA-1156,,,N,Aeromonas caviae,LC732550
+D,OXA,OXA-1157,,,N,Aeromonas veronii bv. veronii,LC732551
+D,OXA,OXA-1158,,,N,Aeromonas caviae,LC732552
+D,OXA,OXA-1159,,,N,Aeromonas caviae,LC733697
+D,OXA,OXA-1160,,,N,Aeromonas sp. ASNIH3,CP026222
+D,OXA,OXA-1161,,,N,Aeromonas caviae,AP026375
+D,OXA,OXA-1162,,,N,Aeromonas veronii bv. veronii,LC733700
+D,OXA,OXA-1163,,,N,Aeromonas caviae,CP025705
+D,OXA,OXA-1164,,carbapenemase,N,Acinetobacter pittii,OP745004
+D,OXA,OXA-1165,,carbapenemase,N,Acinetobacter pittii,OP745006
+D,OXA,OXA-1166,,carbapenemase,N,Acinetobacter pittii,JAFJYU010000004
+D,OXA,OXA-1167,,,A,NA,OP802841
+D,OXA,OXA-1168,,,A,NA,OP806895
+D,OXA,OXA-1169,,,A,NA,OP806896
+D,OXA,OXA-1170,,,A,NA,OP806897
+D,OXA,OXA-1171,,,A,NA,OP806898
+D,OXA,OXA-1172,,,A,NA,OP806899
+D,OXA,OXA-1173,,,A,NA,OP806900
+D,OXA,OXA-1174,,,N,Pseudomonas aeruginosa,DAFPKV010000005
+D,OXA,OXA-1175,,,A,NA,OP806894
+D,OXA,OXA-1176,,carbapenemase,N,Ralstonia mannitolilytica,LC739023
+D,OXA,OXA-1177,,,N,Ralstonia mannitolilytica,LC739022
+D,OXA,OXA-1178,,carbapenemase,N,Acinetobacter baumannii,OP895673
+D,OXA,OXA-1179,,,,NA,
+D,OXA,OXA-1180,,,,NA,
+D,OXA,OXA-1181,,,A,NA,AAXJYH010000046
+D,OXA,OXA-1182,,carbapenemase,A,NA,OP966823
+D,OXA,OXA-1183,,,A,NA,DAHPAU010000116
+D,OXA,OXA-1184,,,A,NA,ABEUBA010000002
+D,OXA,OXA-1185,,carbapenemase,N,Acinetobacter calcoaceticus,LC742738
+D,OXA,OXA-1186,,carbapenemase,A,NA,OQ442837
+D,OXA,OXA-1187,,,A,NA,OQ592372
+D,OXA,OXA-1188,,,N,Pseudomonas aeruginosa,DAFPTJ010000012
+D,OXA,OXA-1189,,carbapenemase,N,Acinetobacter sp. WC-141,AMSS01000032
+D,OXA,OXA-1190,,carbapenemase,N,Acinetobacter bereziniae,SIRF01000003
+D,OXA,OXA-1191,,carbapenemase,N,Acinetobacter bereziniae,LKDJ02000001
+D,OXA,OXA-1192,,carbapenemase,N,Acinetobacter bereziniae,NG_157037
+D,OXA,OXA-1193,,carbapenemase,N,Acinetobacter bereziniae,JADWNY010000007
+D,OXA,OXA-1194,,carbapenemase,N,Acinetobacter bereziniae,JADWNU010000003
+D,OXA,OXA-1195,,carbapenemase,N,Acinetobacter bereziniae,NG_157040
+D,OXA,OXA-1196,,carbapenemase,N,Acinetobacter bereziniae,NG_157041
+D,OXA,OXA-1197,,carbapenemase,N,Acinetobacter bereziniae,NG_157042
+D,OXA,OXA-1198,,,N,Pseudomonas aeruginosa,OQ695552
+D,OXA,OXA-1199,,,N,Pseudomonas aeruginosa,STTE01000017
+D,OXA,OXA-1200,,,A,NA,OQ813782
+D,OXA,OXA-1201,,,A,NA,OQ858941
+D,OXA,OXA-1202,,,A,NA,LC623924
+D,OXA,OXA-1203,,,A,NA,NG_203407
+D,OXA,OXA-1204,,,,NA,
+D,OXA,OXA-1205,,,A,NA,ABKONT010000057
+D,OXA,OXA-1206,,,N,Cupriavidus taiwanensis,JASNFM010000029
+D,OXA,OXA-1207,,,A,NA,ABLIYU020000056
+D,OXA,OXA-1208,,carbapenemase,N,Acinetobacter sp.,LC771429
+D,OXA,OXA-1209,,,,NA,
+D,OXA,OXA-1210,,,,NA,
+D,OXA,OXA-1211,,,A,NA,OR282803
+D,OXA,OXA-1212,,,A,NA,OR282804
+D,OXA,OXA-1213,,,A,NA,OR282805
+D,OXA,OXA-1214,,carbapenemase,N,Acinetobacter baumannii,OR367330
+D,OXA,OXA-1215,,carbapenemase,N,Acinetobacter proteolyticus,CP119223
+D,OXA,OXA-1216,,carbapenemase,A,NA,OR367338
+D,OXA,OXA-1217,,carbapenemase,A,NA,OR449067
+D,OXA,OXA-1218,,carbapenemase,A,NA,OR449070
+D,OXA,OXA-1219,,carbapenemase,A,NA,OR449071
+D,OXA,OXA-1220,,carbapenemase,A,NA,OR449072
+D,OXA,OXA-1221,,,,NA,
+D,OXA,OXA-1222,,carbapenemase,N,Acinetobacter pittii,LC777321
+D,OXA,OXA-1223,,carbapenemase,A,NA,OR695062
+D,OXA,OXA-1224,,carbapenemase,N,Acinetobacter pittii,CP018909
+D,OXA,OXA-1225,,carbapenemase,N,Acinetobacter bereziniae,PP125276
+D,OXA,OXA-1226,,,A,NA,PP296992
+D,OXA,OXA-1227,,carbapenemase,N,Pandoraea sputorum,LC797989
+D,OXA,OXA-1228,,carbapenemase,N,Pandoraea sputorum,LC797990
+D,OXA,OXA-1229,,carbapenemase,N,Acinetobacter baumannii,PP328940
+D,OXA,OXA-1230,,carbapenemase,N,Acinetobacter baumannii,PP328941
+D,OXA,OXA-1231,,,A,NA,PP328942
+D,OXA,OXA-1232,,,A,NA,PP328943
+D,OXA,OXA-1233,,,A,NA,PP328944
+D,OXA,OXA-1234,,carbapenemase,N,Acinetobacter sp.,PP328952
+D,OXA,OXA-1235,,carbapenemase,N,Acinetobacter pittii,PP328953
+D,OXA,OXA-1236,,carbapenemase,N,Acinetobacter variabilis,PP328954
+D,OXA,OXA-1237,,carbapenemase,N,Acinetobacter pittii,NG_242587
+D,OXA,OXA-1238,,,N,Achromobacter sp.,PP446293
+D,OXA,OXA-1239,,carbapenemase,A,NA,ABHGGG010000076
+D,OXA,OXA-1240,,,A,NA,PP551583
+D,OXA,OXA-1241,,carbapenemase,A,NA,NG_242744
+D,OXA,OXA-1242,,,A,NA,ON651448
+D,OXA,OXA-1243,,,A,NA,PP682640
+D,OXA,OXA-1244,,oxacillinase,N,Pseudomonas aeruginosa TS2362,PP766712
+D,OXA,OXA-1245,,oxacillinase,N,Pseudomonas aeruginosa TS2378,PP766713
+D,OXA,OXA-1246,,oxacillinase,N,Pseudomonas aeruginosa TS23100,PP766714
+D,OXA,OXA-1247,,,A,NA,PP766715
+D,OXA,OXA-1248,,,A,NA,PP766716
+D,OXA,OXA-1249,,carbapenemase,N,Acinetobacter baumannii ABAM62,PP858917
+D,OXA,OXA-1250,,oxacillinase,N,Pseudomonas aeruginosa,PP850000
+D,OXA,OXA-1251,,,N,Pseudomonas aeruginosa,PP850002
+D,OXA,OXA-1252,,oxacillinase,N,Pseudomonas aeruginosa,PP850003
+D,OXA,OXA-1253,,oxacillinase,N,Pseudomonas aeruginosa,PP850004
+D,OXA,OXA-1254,,oxacillinase,N,Pseudomonas aeruginosa,PP850005
+D,OXA,OXA-1255,,oxacillinase,N,Pseudomonas aeruginosa,PP850006
+D,OXA,OXA-1256,,oxacillinase,N,Pseudomonas aeruginosa,PP850007
+D,OXA,OXA-1257,,,A,NA,PP895198
+D,OXA,OXA-1258,,,N,Acinetobacter sp. ANC 7201,CP121303
+D,OXA,OXA-1259,,,N,Acinetobacter faecalis ANC 7202,JAXHPQ010000007
+D,OXA,OXA-1260,,,N,Acinetobacter faecalis ANC 7225,JAXHPO010000090
+D,OXA,OXA-1261,,,N,Acinetobacter faecalis ANC 7520,JAXHPG010000001
+D,OXA,OXA-1262,,,N,Acinetobacter faecalis ANC 7521,JAXHPF010000002
+D,OXA,OXA-1263,,,N,Acinetobacter faecalis ANC 7652,JAXHPD010000006
+D,OXA,OXA-1264,,carbapenemase,N,Pandoraea apista 2411469,PQ196143
+D,OXA,OXA-1265,,carbapenemase,N,Acinetobacter baumannii 24A4062,PQ196145
+D,OXA,OXA-1266,,carbapenemase,N,Acinetobacter pittii 24A4042,PQ196146
+D,OXA,OXA-1267,,oxacillinase,N,Pseudomonas aeruginosa 2210222,PQ203856
+D,OXA,OXA-1268,,oxacillinase,N,Pseudomonas aeruginosa 2210377,PQ203857
+D,OXA,OXA-1269,,oxacillinase,N,Pseudomonas aeruginosa 22AGE-04,PQ203858
+D,OXA,OXA-1270,,oxacillinase,N,Pseudomonas aeruginosa 22AIX-03,PQ203859
+D,OXA,OXA-1271,,oxacillinase,N,Pseudomonas aeruginosa 22AMI-51,PQ203860
+D,OXA,OXA-1272,,oxacillinase,N,Pseudomonas aeruginosa 22ANG-13,PQ203861
+D,OXA,OXA-1273,,oxacillinase,N,Pseudomonas aeruginosa 22ANT-13,PQ203862
+D,OXA,OXA-1274,,oxacillinase,N,Pseudomonas aeruginosa 22ARR-03,PQ203863
+D,OXA,OXA-1275,,,N,Pseudomonas aeruginosa 22BBIL-09,PQ203864
+D,OXA,OXA-1276,,oxacillinase,N,Pseudomonas aeruginosa 22BET-26,PQ203865
+D,OXA,OXA-1277,,oxacillinase,N,Pseudomonas aeruginosa 22BRE-12,PQ203866
+D,OXA,OXA-1278,,oxacillinase,N,Pseudomonas aeruginosa 22CAR-03,PQ203867
+D,OXA,OXA-1279,,oxacillinase,N,Pseudomonas aeruginosa 22CHA-08,PQ203868
+D,OXA,OXA-1280,,oxacillinase,N,Pseudomonas aeruginosa 22CHE-06,PQ203869
+D,OXA,OXA-1281,,oxacillinase,N,Pseudomonas aeruginosa 22CLA-15,PQ203870
+D,OXA,OXA-1282,,oxacillinase,N,Pseudomonas aeruginosa 22ELB-08,PQ203871
+D,OXA,OXA-1283,,oxacillinase,N,Pseudomonas aeruginosa 22LIB-04,PQ203872
+D,OXA,OXA-1284,,,N,Pseudomonas aeruginosa 22NEV-04,PQ203873
+D,OXA,OXA-1285,,oxacillinase,N,Pseudomonas aeruginosa 22NOU-03,PQ203874
+D,OXA,OXA-1286,,oxacillinase,N,Pseudomonas aeruginosa 22NOU-08,PQ203875
+D,OXA,OXA-1287,,oxacillinase,N,Pseudomonas aeruginosa 22ORL-21,PQ203876
+D,OXA,OXA-1288,,oxacillinase,N,Pseudomonas aeruginosa 22ORL-33,PQ203877
+D,OXA,OXA-1289,,oxacillinase,N,Pseudomonas aeruginosa 22PCO-02,PQ203878
+D,OXA,OXA-1290,,,N,Pseudomonas aeruginosa 22PCO-18,PQ203879
+D,OXA,OXA-1291,,oxacillinase,N,Pseudomonas aeruginosa 22PPB-08,PQ203880
+D,OXA,OXA-1292,,oxacillinase,N,Pseudomonas aeruginosa 22PPS-09,PQ203881
+D,OXA,OXA-1293,,oxacillinase,N,Pseudomonas aeruginosa 22PPS-15,PQ203882
+D,OXA,OXA-1294,,,N,Pseudomonas aeruginosa 22PSA-14,PQ203883
+D,OXA,OXA-1295,,oxacillinase,N,Pseudomonas aeruginosa 22ROC-01,PQ203885
+D,OXA,OXA-1296,,oxacillinase,N,Pseudomonas aeruginosa 22SD93-01,PQ203886
+D,OXA,OXA-1297,,oxacillinase,N,Pseudomonas aeruginosa 22SPI-03,PQ203887
+D,OXA,OXA-1298,,oxacillinase,N,Pseudomonas aeruginosa 22VAN-06,PQ203888
+D,OXA,OXA-1299,,oxacillinase,N,Pseudomonas aeruginosa 2310614,PQ203889
+D,OXA,OXA-1300,,oxacillinase,N,Pseudomonas aeruginosa 2311165,PQ203890
+D,OXA,OXA-1301,,oxacillinase,N,Pseudomonas aeruginosa 2411649,PQ203891
+D,OXA,OXA-1302,,,A,NA,PQ218334
+D,OXA,OXA-1303,,carbapenemase,A,NA,NG_243521
+D,OXA,OXA-1304,,,A,NA,PQ399801
+D,OXA,OXA-1305,,,A,NA,PQ394558
+D,OXA,OXA-1306,,,A,NA,PQ394559
+D,OXA,OXA-1307,,,A,NA,PQ394560
+D,OXA,OXA-1308,,,A,NA,PQ394561
+D,OXA,OXA-1309,,,A,NA,PQ394562
+D,OXA,OXA-1310,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-3,PQ118408
+D,OXA,OXA-1311,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-17,PQ118409
+D,OXA,OXA-1312,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-60,PQ118410
+D,OXA,OXA-1313,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-204,PQ118411
+D,OXA,OXA-1314,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-11,PQ118412
+D,OXA,OXA-1315,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-120,PQ118413
+D,OXA,OXA-1316,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-212,PQ118414
+D,OXA,OXA-1317,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-145,PQ118415
+D,OXA,OXA-1318,,carbapenemase,N,Acinetobacter pittii Aci-IMMIH-38,PQ118416
+D,OXA,OXA-1319,,carbapenemase,N,Acinetobacter sp. Aci-IMMIH-172,PQ118417
+D,OXA,OXA-1320,,carbapenemase,N,Acinetobacter lactucae Aci-IMMIH-29,PQ118418
+D,OXA,OXA-1321,,carbapenemase,N,Acinetobacter lactucae Aci-IMMIH-234,PQ118419
+D,OXA,OXA-1322,,carbapenemase,A,NA,ABVZLG010000080
+D,OXA,OXA-1323,,,,NA,
+D,OXA,OXA-1324,,,,NA,
+D,OXA,OXA-1325,,carbapenemase,A,NA,ABQHCR020000021
+D,OXA,OXA-1326,,,,NA,
+D,OXA,OXA-1327,,,N,Riemerella anatipestifer RCAD1124,JAQZHV010000008
+D,OXA,OXA-1328,,carbapenemase,N,Acinetobacter baumannii BUK-IK,PQ659032
+D,OXA,OXA-1329,,carbapenemase,N,Acinetobacter baumannii 24A4313,PQ763677
+D,OXA,OXA-1330,,carbapenemase,N,Acinetobacter pittii 24A4273,PQ763678
+D,OXA,OXA-1331,,carbapenemase,N,Acinetobacter pittii 24A4171,PQ763679
+D,OXA,OXA-1332,,,A,NA,PV035073
+D,OXA,OXA-1333,,,A,NA,PV035075
+D,OXA,OXA-1334,,oxacillinase,N,Pseudomonas aeruginosa 2412365,PV054791
+D,OXA,OXA-1335,,carbapenemase,N,Acinetobacter baumannii 24A4333,PV054823
+D,OXA,OXA-1336,,carbapenemase,N,Acinetobacter baumannii 24A4355,PV054824
+D,OXA,OXA-1337,,carbapenemase,N,Acinetobacter baumannii 24A4347,PV054825
+D,OXA,OXA-1338,,carbapenemase,N,Acinetobacter baumannii 24A4390,PV054827
+D,OXA,OXA-1339,,carbapenemase,N,Acinetobacter baumannii 24A4411,PV054828
+D,OXA,OXA-1340,,carbapenemase,N,Acinetobacter baumannii 24A4427,PV054829
+D,OXA,OXA-1341,,carbapenemase,N,Acinetobacter baumannii 24A4434,PV054830
+D,OXA,OXA-1342,,carbapenemase,N,Acinetobacter pittii 24A4442,PV054831
+D,OXA,OXA-1343,,carbapenemase,N,Acinetobacter pittii 24A4299,PV054832
+D,OXA,OXA-1344,,carbapenemase,N,Acinetobacter pittii 24A4364,PV054833
+D,OXA,OXA-1345,,carbapenemase,N,Acinetobacter pittii 25A4468,PV054834
+D,OXA,OXA-1346,,carbapenemase,N,Acinetobacter geminorum 24A4362,PV054835
+D,OXA,OXA-1347,,carbapenemase,N,Acinetobacter oleivorans 25A4479,PV054836
+D,OXA,OXA-1348,,carbapenemase,N,Acinetobacter lactucae 25A4484,PV054837
+D,OXA,OXA-1349,,,A,NA,PV075120
+D,OXA,OXA-1350,,,A,NA,PV075121
+D,OXA,OXA-1351,,,A,NA,PV075122
+D,OXA,OXA-1352,,,A,NA,PV075123
+D,OXA,OXA-1353,,,A,NA,PV075124
+D,OXA,OXA-1354,,oxacillinase,N,Pseudomonas aeruginosa 23-017962-01,PV075125
+D,OXA,OXA-1355,,oxacillinase,N,Pseudomonas aeruginosa 23-017955-01,PV075127
+D,OXA,OXA-1356,,oxacillinase,N,Pseudomonas aeruginosa 23-002007-01,PV075128
+D,OXA,OXA-1357,,oxacillinase,N,Pseudomonas aeruginosa 23-058626-01,PV075129
+D,OXA,OXA-1358,,oxacillinase,N,Pseudomonas aeruginosa 23-058292-01,PV075130
+D,OXA,OXA-1359,,oxacillinase,N,Pseudomonas aeruginosa 23-029412-01,PV075131
+D,OXA,OXA-1360,,oxacillinase,N,Pseudomonas aeruginosa 22-118600-01,PV075132
+D,OXA,OXA-1361,,oxacillinase,N,Pseudomonas aeruginosa 23-041413-01,PV075133
+D,OXA,OXA-1362,,oxacillinase,N,Pseudomonas aeruginosa 23-020000-01,PV075134
+D,OXA,OXA-1363,,oxacillinase,N,Pseudomonas aeruginosa 22-126823-01,PV075135
+D,OXA,OXA-1364,,oxacillinase,N,Pseudomonas aeruginosa 23-002856-01,PV075136
+D,OXA,OXA-1365,,oxacillinase,N,Pseudomonas aeruginosa 23-101774-01,PV075137
+D,OXA,OXA-1366,,,A,NA,PV075138
+D,OXA,OXA-1367,,,A,NA,PV075139
+D,OXA,OXA-1368,,,A,NA,PV075140
+D,OXA,OXA-1369,,,A,NA,PV075141
+D,OXA,OXA-1370,,,A,NA,PV075142
+D,OXA,OXA-1371,,,A,NA,CP180193
+D,OXA,OXA-1372,,,A,NA,PV103220
+D,OXA,OXA-1373,,carbapenemase,N,Acinetobacter pittii NRZ-101171,PV088246
+D,OXA,OXA-1374,,carbapenemase,N,Acinetobacter baumannii 25A4508,PV184585
+D,OXA,OXA-1375,,carbapenemase,N,Acinetobacter bereziniae 25A4491,PV184586
+D,OXA,OXA-1376,,carbapenemase,N,Acinetobacter baumannii 25A4529,PV184580
+D,OXA,OXA-1377,,carbapenemase,N,Acinetobacter baumannii 25A4566,PV429982
+D,OXA,OXA-1378,,,N,Chromobacterium haemolyticum JARB-RN-0104,LC873141
+D,OXA,OXA-1379,,,N,medical waste metagenome,PV672126
+D,OXA,OXA-1380,,carbapenemase,N,Acinetobacter baumannii CRABYJ24,JBLZGS010000002
+D,OXA,OXA-1381,,,A,NA,PV707973
+D,OXA,OXA-1382,,,A,NA,PV767493
+D,OXA,OXA-1383,,,N,Pigmentiphaga litoralis E30,PQ035968
+D,OXA,OXA-1384,,,A,NA,PV787182
+D,OXA,OXA-1385,,,A,NA,PV787183
+D,OXA,OXA-1386,,,N,Aeromonas dhakensis iisa,PV844849
+D,OXA,OXA-1387,,,N,Pseudomonas aeruginosa 16AR0073,PV878567
+D,OXA,OXA-1388,,carbapenemase,N,Acinetobacter baumannii 20AR0393,PV878568
+D,OXA,OXA-1389,,,N,Klebsiella pneumoniae 20AR1002,PV878569
+D,OXA,OXA-1390,,carbapenemase,N,Acinetobacter baumannii 22AR0290,PV878571
+D,OXA,OXA-1391,,,N,Klebsiella pneumoniae 22AR0575,PV878572
+D,OXA,OXA-1392,,,N,Pseudomonas aeruginosa 23AR0082,PV878573
+D,OXA,OXA-1393,,,N,Pseudomonas putida 24AR0173,PV878574
+D,OXA,OXA-1394,,,N,Aeromonas dhakensis 24AR0665,PV878575
+D,OXA,OXA-1395,,oxacillinase,N,Pseudomonas aeruginosa 24AR0817,PV878576
+D,OXA,OXA-1396,,,N,Escherichia coli 24AR1034,PV878578
+D,OXA,OXA-1397,,,N,Escherichia coli 24AR1128,PV878579
+D,OXA,OXA-1398,,,N,Escherichia coli 25AR0189,PV878580
+D,OXA,OXA-1399,,,N,Escherichia coli 544I5,PX204141
+D,OXA,OXA-1400,,,N,Citrobacter freundii NRZ-105696,PX238183
+D,OXA,OXA-1401,,,,NA,
+D,OXA,OXA-1402,,,,NA,
+D,OXA,OXA-1403,,,,NA,
+D,OXA,OXA-1404,,,,NA,
+D,OXA,OXA-1405,,,,NA,
+D,OXA,OXA-1406,,,,NA,
+D,OXA,OXA-1407,,,,NA,
+D,OXA,OXA-1408,,,,NA,
+D,OXA,OXA-1409,,,,NA,
+D,OXA,OXA-1410,,,,NA,
+D,OXA,OXA-1411,,,,NA,
+D,OXA,OXA-1412,,,,NA,
+D,OXA,OXA-1413,,,,NA,
+D,OXA,OXA-1414,,,,NA,
+D,OXA,OXA-1415,,,,NA,
+D,OXA,OXA-1416,,,,NA,
+D,OXA,OXA-1417,,,,NA,
+D,OXA,OXA-1418,,,,NA,
+D,OXA,OXA-1419,,carbapenemase,N,Acinetobacter johnsonii 16H4P8,JBNRUQ010000003
+D,OXA,OXA-MSI,,,N,Massilia sp. SB1-3,KP109676
+D,OXA,OXA-P4,,carbapenemase,N,Acinetobacter tandoii DSM 14970 = CIP 107469,BK010558
+D,OXA,OXA-P99,2de,,A,NA,AF350424
+D,OXA,OXA-D84*,,,N,Burkholderia thailandensis E264 E264; ATCC 700388,CP000085
+C,ACC,ACC-1,1,,A,NA,HG530658 AJ133121
+C,ACC,ACC-1a,1,,N,Hafnia alvei,AF180953
+C,ACC,ACC-1b,1,,N,Hafnia alvei,AF180955
+C,ACC,ACC-1c,,,N,Hafnia alvei,AF180959
+C,ACC,ACC-1d,1,,N,Hafnia alvei,ADCU02000001
+C,ACC,ACC-2,,,N,Hafnia alvei,AF180952
+C,ACC,ACC-3,,,,NA,—
+C,ACC,ACC-4,,,A,NA,KM087831
+C,ACC,ACC-5,,,,NA,—
+C,ACC,ACC-6,,,,NA,—
+C,ACC,ACC-7,,,N,Hafnia alvei N11-01820,MG028657
+C,ACC,ACC-8,,,A,NA,MT872413
+C,ACC,ACC-P1,1,,N,Hafnia alvei HA-7,AF180958
+C,ACC,ACC-P2,1,,N,Hafnia alvei,HE819401
+C,ACC,ACC-P3,,,N,Hafnia alvei HA-5,AF180956
+C,CMY,CMY-1,1 and 1e,,A,NA,X92508
+C,CMY,CMY-2,1 and 1e,,A,NA,KJ909290
+C,CMY,CMY-2b,,,A,NA,U77414
+C,CMY,CMY-3,1 and 1e,,A,NA,—
+C,CMY,CMY-4,1 and 1e,,A,NA,LNHZ01000079
+C,CMY,CMY-5,1 and 1e,,A,NA,Y17716
+C,CMY,CMY-6,1 and 1e,,A,NA,JF503991
+C,CMY,CMY-7,1 and 1e,,A,NA,DQ173300
+C,CMY,CMY-8,,,A,NA,AB201268
+C,CMY,CMY-8b,,,A,NA,DQ094251
+C,CMY,CMY-9,1 and 1e,,A,NA,AB061794
+C,CMY,CMY-10,1 and 1e,,A,NA,AF381615
+C,CMY,CMY-11,1 and 1e,,A,NA,AF357599
+C,CMY,CMY-12,1 and 1e,,A,NA,Y16785
+C,CMY,CMY-13,1 and 1e,,A,NA,ACDJ02000023
+C,CMY,CMY-14,1 and 1e,,A,NA,EU600193
+C,CMY,CMY-15,1 and 1e,,A,NA,AJ555823
+C,CMY,CMY-16,1 and 1e,,A,NA,JX442976
+C,CMY,CMY-17,1 and 1e,,A,NA,AY513266
+C,CMY,CMY-18,1 and 1e,,A,NA,AY743434
+C,CMY,CMY-19,1 and 1e,,A,NA,AB194410
+C,CMY,CMY-20,1 and 1e,,A,NA,AY960293
+C,CMY,CMY-21,1 and 1e,,A,NA,DQ139328
+C,CMY,CMY-22,1 and 1e,,A,NA,DQ256079
+C,CMY,CMY-23,1 and 1e,,A,NA,DQ438952
+C,CMY,CMY-24,1 and 1e,,A,NA,EF415650
+C,CMY,CMY-25,1 and 1e,,A,NA,ADLG01000012
+C,CMY,CMY-26,1 and 1e,,A,NA,AB300358
+C,CMY,CMY-27,1 and 1e,,A,NA,EU515250
+C,CMY,CMY-28,1 and 1e,,A,NA,EF561644
+C,CMY,CMY-29,1 and 1e,,A,NA,EF685371
+C,CMY,CMY-30,1 and 1e,,A,NA,LMYO01000054
+C,CMY,CMY-31,1 and 1e,,A,NA,EF622224
+C,CMY,CMY-32,1 and 1e,,A,NA,EU496815
+C,CMY,CMY-33,1 and 1e,,A,NA,EU496816
+C,CMY,CMY-34,1 and 1e,,N,Citrobacter freundii,EF394370
+C,CMY,CMY-35,1 and 1e,,N,Citrobacter freundii,EF394371
+C,CMY,CMY-36,1 and 1e,,A,NA,S83226
+C,CMY,CMY-37,1 and 1e,,N,Citrobacter freundii,AB280919
+C,CMY,CMY-38,1 and 1e,,A,NA,AM931008
+C,CMY,CMY-39,1 and 1e,,N,Citrobacter freundii,AB372224
+C,CMY,CMY-40,1 and 1e,,A,NA,EU515251
+C,CMY,CMY-41,1 and 1e,,N,Citrobacter freundii,AB429270
+C,CMY,CMY-42,1 and 1e,,A,NA,HM146927
+C,CMY,CMY-43,1 and 1e,,A,NA,FJ360626
+C,CMY,CMY-44,1 and 1e,,A,NA,FJ437066
+C,CMY,CMY-45,1 and 1e,,A,NA,FN546177
+C,CMY,CMY-46,1 and 1e,,A,NA,FN556186
+C,CMY,CMY-47,1 and 1e,,N,Citrobacter freundii,HM046998
+C,CMY,CMY-48,1 and 1e,,N,Citrobacter freundii,HM569226
+C,CMY,CMY-49,1 and 1e,,N,Citrobacter freundii,GQ402541
+C,CMY,CMY-50,1 and 1e,,A,NA,FN645444
+C,CMY,CMY-51,1 and 1e,,A,NA,JQ733571
+C,CMY,CMY-52,1 and 1e,,,NA,
+C,CMY,CMY-53,1 and 1e,,A,NA,HQ336940
+C,CMY,CMY-54,1 and 1e,,A,NA,HM544039
+C,CMY,CMY-55,1 and 1e,,A,NA,HM544040
+C,CMY,CMY-56,1 and 1e,,A,NA,HQ322613
+C,CMY,CMY-57,1 and 1e,,A,NA,HQ285243
+C,CMY,CMY-58,1 and 1e,,A,NA,HQ185697
+C,CMY,CMY-59,1 and 1e,,A,NA,NG_048854
+C,CMY,CMY-60,1 and 1e,,A,NA,JF460794
+C,CMY,CMY-61,1 and 1e,,A,NA,JF460795
+C,CMY,CMY-62,1 and 1e,,A,NA,JF460796
+C,CMY,CMY-63,1 and 1e,,N,Citrobacter freundii,HQ650104
+C,CMY,CMY-64,1 and 1e,,A,NA,HQ832678
+C,CMY,CMY-65,1 and 1e,,N,Citrobacter freundii,EF426097
+C,CMY,CMY-66,1 and 1e,,A,NA,JN714478
+C,CMY,CMY-67,1 and 1e,,N,Citrobacter freundii,JQ711185
+C,CMY,CMY-68,1 and 1e,,N,Citrobacter freundii,JN714480
+C,CMY,CMY-69,1 and 1e,,A,NA,JX049132
+C,CMY,CMY-70,1 and 1e,,A,NA,LAMY01000095
+C,CMY,CMY-71,1 and 1e,,N,Citrobacter freundii,JQ711184
+C,CMY,CMY-72,1 and 1e,,N,Citrobacter freundii,AF349570
+C,CMY,CMY-73,1 and 1e,,N,Citrobacter freundii,GQ351345
+C,CMY,CMY-74,1 and 1e,,N,Citrobacter freundii,JX440349
+C,CMY,CMY-75,1 and 1e,,N,Citrobacter freundii,AF349569
+C,CMY,CMY-76,1 and 1e,,N,Citrobacter freundii,JQ733573
+C,CMY,CMY-77,1 and 1e,,N,Citrobacter freundii,JX440353
+C,CMY,CMY-78,1 and 1e,,N,Citrobacter freundii,JQ733575
+C,CMY,CMY-79,1 and 1e,,N,Citrobacter freundii,JQ733576
+C,CMY,CMY-80,1 and 1e,,N,Citrobacter freundii,JQ733577
+C,CMY,CMY-81,1 and 1e,,N,Citrobacter freundii,JQ733578
+C,CMY,CMY-82,1 and 1e,,N,Citrobacter freundii,KJ207203
+C,CMY,CMY-83,1 and 1e,,N,Citrobacter freundii,JX440351
+C,CMY,CMY-84,1 and 1e,,N,Citrobacter freundii,JQ733579
+C,CMY,CMY-85,1 and 1e,,N,Citrobacter freundii,KJ207202
+C,CMY,CMY-86,1 and 1e,,N,Citrobacter freundii,KJ207204
+C,CMY,CMY-87,1 and 1e,,A,NA,AB699171
+C,CMY,CMY-88,1 and 1e,,,NA,
+C,CMY,CMY-89,1 and 1e,,N,Citrobacter freundii,HE819403
+C,CMY,CMY-90,1 and 1e,,N,Citrobacter freundii,HE819404
+C,CMY,CMY-91,1 and 1e,,,NA,
+C,CMY,CMY-92,1 and 1e,,,NA,
+C,CMY,CMY-93,1 and 1e,,N,Citrobacter freundii,KF992025
+C,CMY,CMY-94,1 and 1e,,A,NA,JX514368
+C,CMY,CMY-95,1 and 1e,,A,NA,JX514369
+C,CMY,CMY-96,1 and 1e,,A,NA,KC007362
+C,CMY,CMY-97,1 and 1e,,A,NA,KC007363
+C,CMY,CMY-98*,1 and 1e,,N,Citrobacter freundii,KC603538
+C,CMY,CMY-99,1 and 1e,,A,NA,KF305673
+C,CMY,CMY-100,1 and 1e,,N,Citrobacter freundii,KF526113
+C,CMY,CMY-101,1 and 1e,,A,NA,ASQL01000002
+C,CMY,CMY-102,1 and 1e,,A,NA,KF526115
+C,CMY,CMY-103,1 and 1e,,N,Citrobacter freundii,KF526116
+C,CMY,CMY-104,1 and 1e,,N,Citrobacter freundii,KF150216
+C,CMY,CMY-105,1 and 1e,,N,Citrobacter freundii,KJ207205
+C,CMY,CMY-106,1 and 1e,,N,Citrobacter freundii,KM983294
+C,CMY,CMY-107,1 and 1e,,A,NA,GQ162215
+C,CMY,CMY-108,1 and 1e,,A,NA,KF564648
+C,CMY,CMY-109,1 and 1e,,N,Citrobacter freundii,AJ746169
+C,CMY,CMY-110,1 and 1e,,A,NA,AB872957
+C,CMY,CMY-111,1 and 1e,,A,NA,KJ155695
+C,CMY,CMY-112,1 and 1e,,N,Citrobacter freundii,KM087837
+C,CMY,CMY-113,1 and 1e,,N,Citrobacter freundii,KM087836
+C,CMY,CMY-114,1 and 1e,,N,Citrobacter freundii,KM087846
+C,CMY,CMY-115,1 and 1e,,N,Citrobacter freundii,KM087839
+C,CMY,CMY-116,1 and 1e,,N,Citrobacter freundii,KM087840
+C,CMY,CMY-117,1 and 1e,,N,Citrobacter freundii,KM087844
+C,CMY,CMY-118,1 and 1e,,N,Citrobacter freundii,KM087838
+C,CMY,CMY-119,1 and 1e,,N,Citrobacter freundii,KM087845
+C,CMY,CMY-120,1 and 1e,,,NA,
+C,CMY,CMY-121,1 and 1e,,A,NA,KM507172
+C,CMY,CMY-122,1 and 1e,,N,Citrobacter freundii,KM985460
+C,CMY,CMY-123,,,,NA,—
+C,CMY,CMY-124,1 and 1e,,N,Citrobacter freundii,KM985462
+C,CMY,CMY-125,1 and 1e,,N,Citrobacter freundii,KM985463
+C,CMY,CMY-126,,,,NA,—
+C,CMY,CMY-127,1 and 1e,,N,Citrobacter freundii,KM985465
+C,CMY,CMY-128,1 and 1e,,N,Citrobacter freundii,KM985466
+C,CMY,CMY-129,1 and 1e,,N,Citrobacter freundii,KM985467
+C,CMY,CMY-130,1 and 1e,,A,NA,KP207589
+C,CMY,CMY-131,1 and 1e,,A,NA,KP281294
+C,CMY,CMY-132,1 and 1e,,A,NA,KP862820
+C,CMY,CMY-133,1 and 1e,,A,NA,KP862819
+C,CMY,CMY-134,1 and 1e,,A,NA,KP860987
+C,CMY,CMY-135,1 and 1e,,N,Citrobacter freundii,KP981366
+C,CMY,CMY-136,1 and 1e,,A,NA,MG844436
+C,CMY,CMY-137,1 and 1e,,N,Citrobacter freundii WCHCF65,NZ_LIDR01000193
+C,CMY,CMY-138,1 and 1e,,A,NA,KT997883
+C,CMY,CMY-139,1 and 1e,,A,NA,KU641016
+C,CMY,CMY-140,1 and 1e,,A,NA,KX354367
+C,CMY,CMY-141,1 and 1e,,A,NA,KX537750
+C,CMY,CMY-142,1 and 1e,,A,NA,KX881969
+C,CMY,CMY-143,1 and 1e,,A,NA,KY009534
+C,CMY,CMY-144,1 and 1e,,N,Citrobacter freundii,KY066478
+C,CMY,CMY-145,1 and 1e,,A,NA,KX470426
+C,CMY,CMY-146,1 and 1e,,A,NA,KX034085
+C,CMY,CMY-147,1 and 1e,,A,NA,KY563765
+C,CMY,CMY-148,1 and 1e,,A,NA,KY624573
+C,CMY,CMY-149,1 and 1e,,A,NA,KY624574
+C,CMY,CMY-150,1 and 1e,,N,Citrobacter freundii,MF085377
+C,CMY,CMY-151,1 and 1e,,N,Citrobacter freundii D36-1,KY780116
+C,CMY,CMY-152,1 and 1e,,N,Citrobacter freundii CWH001,KY978224
+C,CMY,CMY-153,1 and 1e,,A,NA,MF042206
+C,CMY,CMY-154,1 and 1e,,A,NA,MF196231
+C,CMY,CMY-155,1 and 1e,,A,NA,KR261698
+C,CMY,CMY-156,1 and 1e,,A,NA,MF770636
+C,CMY,CMY-157,1 and 1e,,N,Citrobacter sp.,MF795088
+C,CMY,CMY-158,1 and 1e,,A,NA,MF804901
+C,CMY,CMY-159,1 and 1e,,A,NA,MF804902
+C,CMY,CMY-160,1 and 1e,,A,NA,MH243359
+C,CMY,CMY-161,1 and 1e,,A,NA,MH067963
+C,CMY,CMY-162,1 and 1e,,A,NA,MH378228
+C,CMY,CMY-163,1 and 1e,,A,NA,MH450208
+C,CMY,CMY-164,1 and 1e,,A,NA,MK965968
+C,CMY,CMY-165,1 and 1e,,A,NA,MN104598
+C,CMY,CMY-166,1 and 1e,,A,NA,MN128596
+C,CMY,CMY-167,1 and 1e,,A,NA,MN219694
+C,CMY,CMY-168,1 and 1e,,A,NA,MN550986
+C,CMY,CMY-169,1 and 1e,,A,NA,MN550987
+C,CMY,CMY-170,1 and 1e,,A,NA,MN550988
+C,CMY,CMY-171,1 and 1e,,A,NA,MN164523
+C,CMY,CMY-172,1 and 1e,,A,NA,WNQH01000063
+C,CMY,CMY-173,,,,NA,
+C,CMY,CMY-174,1 and 1e,,A,NA,CP066542
+C,CMY,CMY-175,1 and 1e,,N,Citrobacter freundii,MZ092822
+C,CMY,CMY-176,1 and 1e,,N,Citrobacter freundii,JADVIT010000011
+C,CMY,CMY-177,1 and 1e,,A,NA,OK217282
+C,CMY,CMY-178,,,A,NA,OK554431
+C,CMY,CMY-179,1 and 1e,,N,Citrobacter freundii,JAACOI010000003
+C,CMY,CMY-180,,,N,Citrobacter freundii,CP024672
+C,CMY,CMY-181,,,N,Citrobacter freundii,AAXUDL010000004
+C,CMY,CMY-182,,,N,Citrobacter freundii complex sp. CFNIH3,CP026235
+C,CMY,CMY-183,,,N,Citrobacter freundii complex sp. CFNIH9,CP026238
+C,CMY,CMY-184,,,A,NA,OP950674
+C,CMY,CMY-185,,,A,NA,OQ297612
+C,CMY,CMY-186,,,A,NA,JASAUU010000053
+C,CMY,CMY-187,,,,NA,
+C,CMY,CMY-188,,,N,Citrobacter freundii,OR562100
+C,CMY,CMY-189,,,N,Citrobacter freundii GN346,D13207
+C,CMY,CMY-190,,,A,NA,OR896917
+C,CMY,CMY-191,,,A,NA,PP575761
+C,CMY,CMY-192,,,A,NA,PP693800
+C,CMY,CMY-193,,,,NA,
+C,CMY,CMY-194,,,A,NA,PQ374838
+C,CMY,CMY-195,,,A,NA,PQ394536
+C,CMY,CMY-196,,,A,NA,PQ394537
+C,CMY,CMY-197,,,A,NA,PQ394538
+C,CMY,CMY-198,,,A,NA,PQ394539
+C,CMY,CMY-199,,,A,NA,PQ394540
+C,CMY,CMY-200,,,N,Citrobacter sp. 23-018578-01,PV075191
+C,CMY,CMY-201,,,N,Citrobacter freundii 23-042031-01,PV075192
+C,CMY,CMY-202,,,N,Citrobacter freundii 23-017264-01,PV075193
+C,CMY,CMY-203,,,N,Citrobacter freundii 23-016849-01,PV075194
+C,CMY,CMY-204,,,N,Citrobacter freundii 23-041705-01,PV075195
+C,CMY,CMY-205,,,N,Citrobacter freundii 23-010872-01,PV075196
+C,CMY,CMY-206,,,N,Citrobacter freundii 23-023222-01,PV075197
+C,CMY,CMY-207,,,N,Citrobacter freundii 23-023498-01,PV075198
+C,CMY,CMY-208,,,N,Citrobacter sp. 23-017283-01,PV075199
+C,CMY,CMY-209,,,N,Citrobacter freundii 23-010621-01,PV075200
+C,CMY,CMY-210,,,N,Citrobacter freundii 23-028462-01,PV075201
+C,CMY,CMY-211,,,N,Citrobacter sp. 23-050264-01,PV075202
+C,CMY,CMY-212,,,N,Citrobacter freundii 22-113968-01,PV075203
+C,CMY,CMY-213,,,N,Citrobacter sp. 23-028113-01,PV075204
+C,CMY,CMY-214,,,N,Citrobacter braakii 22-126271-01,PV075205
+C,CMY,CMY-215,,,N,Citrobacter freundii 23-127599-01,PV075206
+C,CMY,CMY-216,,,N,Citrobacter sp. 23-128761-01,PV075207
+C,CMY,CMY-217,,,N,Citrobacter sp. 23-018591-01,PV075208
+C,CMY,CMY-218,,,A,NA,PV088248
+C,CMY,CMY-219,,,A,NA,PV268422
+C,CMY,CMY-220,,IR,N,Citrobacter freundii,DAFMKX010000034
+C,CMY,CMY-221,,IR,N,Citrobacter freundii,DAFMKV010000031
+C,CMY,CMY-222,,IR,N,Citrobacter freundii,DAFMLC010000012
+C,CMY,CMY-223,,IR,N,Citrobacter freundii,DAFMLA010000036
+C,CMY,CMY-224,,,N,Citrobacter freundii HDC438,PX230295
+C,DHA,DHA-1,1,,A,NA,JN638038
+C,DHA,DHA-2,1,,A,NA,AF259520
+C,DHA,DHA-3,1,,A,NA,AY494945
+C,DHA,DHA-4,,,N,Morganella morganii,JTBT01000001
+C,DHA,DHA-5,1,,N,Morganella morganii,JF273491
+C,DHA,DHA-6,1,,A,NA,HQ322612
+C,DHA,DHA-7,1,,A,NA,HQ456945
+C,DHA,DHA-8,,,,NA,
+C,DHA,DHA-9,,,N,Morganella morganii,KJ207201
+C,DHA,DHA-10,,,N,Morganella morganii,KP050490
+C,DHA,DHA-11,,,,NA,
+C,DHA,DHA-12,1,,A,NA,HG798963
+C,DHA,DHA-13,1,,N,Morganella morganii,KM087855
+C,DHA,DHA-14,1,,A,NA,DQ478687
+C,DHA,DHA-15,1,,A,NA,KM087853
+C,DHA,DHA-16,1,,N,Morganella morganii,KM087852
+C,DHA,DHA-17,1,,N,Morganella morganii,KM087850
+C,DHA,DHA-18,1,,N,Morganella morganii,KM087841
+C,DHA,DHA-19,1,,N,Morganella morganii,KM087849
+C,DHA,DHA-20,1,,A,NA,KM087848
+C,DHA,DHA-21,1,,N,Morganella morganii,KM087847
+C,DHA,DHA-22,1,,A,NA,KM087856
+C,DHA,DHA-23,,,A,NA,KX068223
+C,DHA,DHA-24,,,A,NA,KU759569
+C,DHA,DHA-25,,,A,NA,KY563770
+C,DHA,DHA-26,,,A,NA,MH067966
+C,DHA,DHA-27,,,A,NA,MH067965
+C,DHA,DHA-28,,,N,Morganella morganii,MK088090
+C,DHA,DHA-29,,,A,NA,MN219696
+C,DHA,DHA-30,,,N,Morganella morganii subsp. sibonii,LC773167
+C,DHA,DHA-31,,,N,Morganella morganii subsp. morganii,DAPFMC010000005
+C,DHA,DHA-32,,,,NA,
+C,DHA,DHA-33,,,A,NA,ABOYVS010000063
+C,DHA,DHA-34,,,A,NA,PQ394546
+C,DHA,DHA-35,,,A,NA,PV075209
+C,DHA,DHA-36,,,N,Morganella morganii 22-114646-01,PV075210
+C,DHA,DHA-37,,,N,Morganella morganii 23-017065-01,PV075211
+C,DHA,DHA-38,,,A,NA,PV700363
+C,FOX,FOX-1,1,,A,NA,X77455
+C,FOX,FOX-2,1,,A and N,Aeromonas caviae,JX849668
+C,FOX,FOX-3,1,,A,NA,JCKL01000013
+C,FOX,FOX-4,1,,A,NA,AJ277535
+C,FOX,FOX-5,1,,A,NA,CP007558
+C,FOX,FOX-6,,,A,NA,—
+C,FOX,FOX-7,1,,A,NA,AJ703796
+C,FOX,FOX-8,1,,A,NA,HM565917
+C,FOX,FOX-9,1,,A,NA,JF896803
+C,FOX,FOX-10,1,,A,NA,JX049131
+C,FOX,FOX-11,,,A,NA,
+C,FOX,FOX-12,,,N,Aeromonas caviae INSRAET68,HG975301
+C,FOX,FOX-13,,,A,NA,KU641008
+C,FOX,FOX-14,,,A,NA,KX263248
+C,FOX,FOX-15,,,A,NA,MF795087
+C,FOX,FOX-16,,,A,NA,MH067964
+C,FOX,FOX-17,,,A,NA,MT135152
+C,FOX,FOX-18,,,N,Aeromonas veronii,MZ092825
+C,FOX,FOX-19,,,N,Aeromonas allosaccharophila,MZ092826
+C,FOX,FOX-20,,,A,NA,OP297845
+C,FOX,FOX-21,,,N,Aeromonas allosaccharophila,LC733689
+C,FOX,FOX-22,,,,NA,
+C,FOX,FOX-23,,cephalosporinase,N,Klebsiella oxytoca 23-057422-01,PV075119
+C,LAT,LAT-1,,,A,NA,X78117
+C,MOX,MOX-1,1,,A,NA,D13304
+C,MOX,MOX-2,1,,A,NA,AJ276453
+C,MOX,MOX-3,1,,N,Aeromonas sp. HCUZ 2422275,EU515248
+C,MOX,MOX-4,1,,N,Aeromonas caviae,FJ262599
+C,MOX,MOX-5,1,,N,Aeromonas caviae,GQ152600
+C,MOX,MOX-6,1,,N,Aeromonas caviae,GQ152601
+C,MOX,MOX-7,1,,N,Aeromonas caviae,GQ152602
+C,MOX,MOX-8,1,,N,Aeromonas caviae,JX173956
+C,MOX,MOX-9,1,,A,NA,KJ746495
+C,MOX,MOX-10,1,,N,Aeromonas caviae,LN609374
+C,MOX,MOX-11,1,,N,Aeromonas media,LN609375
+C,MOX,MOX-12,1,,N,Aeromonas caviae,JTBG01000004
+C,MOX,MOX-13,2,,A,NA,MF795086
+C,MOX,MOX-14,,,A,NA,MN550985
+C,MOX,MOX-15,,,N,Aeromonas sp. ASNIH7,CP026226
+C,MOX,MOX-16,,ESBL,N,Aeromonas caviae,LC659430
+C,MOX,MOX-17,,,N,Aeromonas caviae,OP142444
+C,MOX,MOX-18,,ESBL,N,Aeromonas caviae,LC732553
+C,MOX,MOX-19,,ESBL,N,Aeromonas caviae,LC732554
+C,MOX,MOX-20,,ESBL,N,Aeromonas caviae,LC732555
+C,MOX,MOX-21,,ESBL,N,Aeromonas caviae,LC732556
+C,MOX,MOX-22,,ESBL,N,Aeromonas caviae,LC733692
+C,MOX,MOX-23,,ESBL,N,Aeromonas caviae,LC733693
+C,MOX,MOX-24,,ESBL,N,Aeromonas caviae,LC733694
+C,MOX,MOX-25,,ESBL,N,Aeromonas caviae,AP022110
+A,CTX-M,CTX-M-1,2be,ESBL,A,NA,DQ915955
+A,CTX-M,CTX-M-2,2be,ESBL,A,NA,AB176535
+A,CTX-M,CTX-M-3,2be,ESBL,N,*Kluyvera ascorbata,JQ397652
+A,CTX-M,CTX-M-4,2be,ESBL,A,NA,Y14156
+A,CTX-M,CTX-M-5,2be,ESBL,N,*Kluyvera ascorbata,AJ251722
+A,CTX-M,CTX-M-6,2be,ESBL,A,NA,AJ005044
+A,CTX-M,CTX-M-7,2be,ESBL,A,NA,AJ005045
+A,CTX-M,CTX-M-8,2be,ESBL,A,NA,AF189721
+A,CTX-M,CTX-M-9,2be,ESBL,A,NA,DQ108615
+A,CTX-M,CTX-M-10,2be,ESBL,A,NA,AF255298
+A,CTX-M,CTX-M-11,,,,NA,—
+A,CTX-M,CTX-M-12,2be,ESBL,A,NA,JZXT01000050
+A,CTX-M,CTX-M-13,2be,ESBL,A,NA,AF252623
+A,CTX-M,CTX-M-14,,ESBL,N,*Kluyvera sp. N03-0458,EF416289
+A,CTX-M,CTX-M-15,2be,ESBL,A,NA,JN788266
+A,CTX-M,CTX-M-16,2be,ESBL,A,NA,AY029068
+A,CTX-M,CTX-M-17,2be,ESBL,A,NA,AY033516
+A,CTX-M,CTX-M-18,,,,NA,—
+A,CTX-M,CTX-M-19,2be,ESBL,A,NA,HG000669
+A,CTX-M,CTX-M-20,2be,ESBL,A,NA,AJ416344
+A,CTX-M,CTX-M-21,2be,ESBL,A,NA,AJ416346
+A,CTX-M,CTX-M-22,2be,ESBL,A,NA,AY954529
+A,CTX-M,CTX-M-23,2be,ESBL,A,NA,AF488377
+A,CTX-M,CTX-M-24,2be,ESBL,A,NA,EF374096
+A,CTX-M,CTX-M-25,2be,ESBL,A,NA,AF518567
+A,CTX-M,CTX-M-26,2be,ESBL,A,NA,AY157676
+A,CTX-M,CTX-M-27,2be,ESBL,A,NA,AY156923
+A,CTX-M,CTX-M-28,2be,ESBL,A,NA,EF545555
+A,CTX-M,CTX-M-29,2be,ESBL,A,NA,AY267213
+A,CTX-M,CTX-M-30,2be,ESBL,A,NA,AY292654
+A,CTX-M,CTX-M-31,2be,ESBL,A,NA,AJ567482
+A,CTX-M,CTX-M-32,2be,ESBL,A,NA,KT459669
+A,CTX-M,CTX-M-33,2be,ESBL,A,NA,AY238472
+A,CTX-M,CTX-M-34,2be,ESBL,A,NA,AY515297
+A,CTX-M,CTX-M-35,2be,ESBL,A,NA,AB176533
+A,CTX-M,CTX-M-36,2be,ESBL,A,NA,FKBV01000019
+A,CTX-M,CTX-M-37,2be,ESBL,N,*Kluyvera cryocrescens,AY649755
+A,CTX-M,CTX-M-38,2be,ESBL,A,NA,AY822595
+A,CTX-M,CTX-M-39,2be,ESBL,A,NA,KP975074
+A,CTX-M,CTX-M-40,2be,ESBL,A,NA,AY750914
+A,CTX-M,CTX-M-41,2be,ESBL,A,NA,DQ023162
+A,CTX-M,CTX-M-42,2be,ESBL,A,NA,DQ061159
+A,CTX-M,CTX-M-43,2be,ESBL,A,NA,DQ102702
+A,CTX-M,CTX-M-44,2be,ESBL,A,NA,D37830
+A,CTX-M,CTX-M-45*,2be,ESBL,A,NA,D89862
+A,CTX-M,CTX-M-46,2be,ESBL,A,NA,AY847147
+A,CTX-M,CTX-M-47,2be,ESBL,A,NA,AY847143
+A,CTX-M,CTX-M-48,2be,ESBL,A,NA,AY847144
+A,CTX-M,CTX-M-49,2be,ESBL,A,NA,AY847145
+A,CTX-M,CTX-M-50,2be,ESBL,A,NA,AY847146
+A,CTX-M,CTX-M-51,2be,ESBL,A,NA,DQ211987
+A,CTX-M,CTX-M-52,2be,ESBL,A,NA,DQ223685
+A,CTX-M,CTX-M-53,2be,ESBL,A,NA,DQ268764
+A,CTX-M,CTX-M-54,2be,ESBL,A,NA,DQ303459
+A,CTX-M,CTX-M-55,2be,ESBL,A,NA,DQ885477
+A,CTX-M,CTX-M-56,2be,ESBL,A,NA,EF374097
+A,CTX-M,CTX-M-57,,,,NA,—
+A,CTX-M,CTX-M-58,2be,ESBL,A,NA,EF210159
+A,CTX-M,CTX-M-59,2be,ESBL,A,NA,DQ408762
+A,CTX-M,CTX-M-60,2be,ESBL,A,NA,AM411407
+A,CTX-M,CTX-M-61,2be,ESBL,A,NA,EF219142
+A,CTX-M,CTX-M-62,2be,ESBL,A,NA,EF219134
+A,CTX-M,CTX-M-63,2be,ESBL,A,NA,AB205197
+A,CTX-M,CTX-M-64,2be,ESBL,A,NA,GQ300937
+A,CTX-M,CTX-M-65,2be,ESBL,A,NA,EF394372
+A,CTX-M,CTX-M-66,2be,ESBL,A,NA,EF576988
+A,CTX-M,CTX-M-67,2be,ESBL,A,NA,EF581888
+A,CTX-M,CTX-M-68,2be,ESBL,A,NA,EU177100
+A,CTX-M,CTX-M-69,2be,ESBL,A,NA,EU402393
+A,CTX-M,CTX-M-70,2be,ESBL,A,NA,DABGLW010000191
+A,CTX-M,CTX-M-71,2be,ESBL,A,NA,FJ815436
+A,CTX-M,CTX-M-72,2be,ESBL,A,NA,AY847148
+A,CTX-M,CTX-M-73,2be,ESBL,A,NA,DQ343292
+A,CTX-M,CTX-M-74,2be,ESBL,A,NA,GQ149243
+A,CTX-M,CTX-M-75,2be,ESBL,A,NA,GQ149244
+A,CTX-M,CTX-M-76,2be,ESBL,N,Kluyvera ascorbata,AM982520
+A,CTX-M,CTX-M-77,2be,ESBL,N,Kluyvera ascorbata,AM982521
+A,CTX-M,CTX-M-78,2be,ESBL,N,Kluyvera georgiana,AM982522
+A,CTX-M,CTX-M-79,2be,ESBL,A,NA,EF426798
+A,CTX-M,CTX-M-80,2be,ESBL,A,NA,EU202673
+A,CTX-M,CTX-M-81,2be,ESBL,A,NA,EU136031
+A,CTX-M,CTX-M-82,2be,ESBL,A,NA,DQ256091
+A,CTX-M,CTX-M-83,2be,ESBL,A,NA,FJ214366
+A,CTX-M,CTX-M-84,2be,ESBL,A,NA,FJ214367
+A,CTX-M,CTX-M-85,2be,ESBL,A,NA,FJ214368
+A,CTX-M,CTX-M-86,2be,ESBL,A,NA,FJ214369
+A,CTX-M,CTX-M-87,2be,ESBL,A,NA,EU545409
+A,CTX-M,CTX-M-88,2be,ESBL,A,NA,FJ873739
+A,CTX-M,CTX-M-89,2be,ESBL,A,NA,FJ971899
+A,CTX-M,CTX-M-90,2be,ESBL,A,NA,GQ896553
+A,CTX-M,CTX-M-91,2be,ESBL,A,NA,GQ870432
+A,CTX-M,CTX-M-92,2be,ESBL,A,NA,GU127598
+A,CTX-M,CTX-M-93,2b + CAZ,broad spectrum + CAZ,A,NA,HQ166709
+A,CTX-M,CTX-M-94,2be,ESBL,A,NA,HM167760
+A,CTX-M,CTX-M-95,2be,ESBL,N,Kluyvera ascorbata,FN813245
+A,CTX-M,CTX-M-96,2be,ESBL,A,NA,LPQT01000020
+A,CTX-M,CTX-M-97,2be,ESBL,A,NA,HM776707
+A,CTX-M,CTX-M-98,2be,ESBL,A,NA,HM755448
+A,CTX-M,CTX-M-99,2be,ESBL,A,NA,HM803271
+A,CTX-M,CTX-M-100,2be,ESBL,A,NA,FR682582
+A,CTX-M,CTX-M-101,2be,ESBL,A,NA,HQ398214
+A,CTX-M,CTX-M-102,2be,ESBL,A,NA,HQ398215
+A,CTX-M,CTX-M-103,2be,ESBL,A,NA,HG423149
+A,CTX-M,CTX-M-104,2be,ESBL,A,NA,GU226840
+A,CTX-M,CTX-M-105,2be,ESBL,A,NA,HQ833651
+A,CTX-M,CTX-M-106,,,,NA,—
+A,CTX-M,CTX-M-107,,,,NA,—
+A,CTX-M,CTX-M-108,,,,NA,—
+A,CTX-M,CTX-M-109,,,,NA,—
+A,CTX-M,CTX-M-110,2be,ESBL,A,NA,JF274242
+A,CTX-M,CTX-M-111,2be,ESBL,A,NA,JF274243
+A,CTX-M,CTX-M-112,2be,ESBL,A,NA,JF274246
+A,CTX-M,CTX-M-113,2be,ESBL,A,NA,JF274247
+A,CTX-M,CTX-M-114,2be,ESBL,A,NA,GQ351346
+A,CTX-M,CTX-M-115,2be,ESBL,N,*Kluyvera ascorbata ATCC 33433,KJ911020
+A,CTX-M,CTX-M-116,2be,ESBL,A,NA,JF966749
+A,CTX-M,CTX-M-117,2be,ESBL,A,NA,JN227085
+A,CTX-M,CTX-M-118,,,,NA,
+A,CTX-M,CTX-M-119,,,,NA,
+A,CTX-M,CTX-M-120,,,,NA,
+A,CTX-M,CTX-M-121,2be,ESBL,A,NA,JN790862
+A,CTX-M,CTX-M-122,2be,ESBL,A,NA,JN790863
+A,CTX-M,CTX-M-123,2be,ESBL,A,NA,JN790864
+A,CTX-M,CTX-M-124,2be,ESBL,N,*Kluyvera ascorbata,JQ429324
+A,CTX-M,CTX-M-125,2be,ESBL,A,NA,JQ724542
+A,CTX-M,CTX-M-126,2be,ESBL,A,NA,AB703103
+A,CTX-M,CTX-M-127,,ESBL,A,NA,MF196229
+A,CTX-M,CTX-M-128,,,,NA,
+A,CTX-M,CTX-M-129,2be,ESBL,A,NA,JX017364
+A,CTX-M,CTX-M-130,2be,ESBL,A,NA,JX017365
+A,CTX-M,CTX-M-131,2be,ESBL,A,NA,JN969893
+A,CTX-M,CTX-M-132,2be,ESBL,A,NA,JX313020
+A,CTX-M,CTX-M-133,,,,NA,—
+A,CTX-M,CTX-M-134,2be,ESBL,A,NA,JX896165
+A,CTX-M,CTX-M-135,,,,NA,
+A,CTX-M,CTX-M-136,2be,ESBL,A,NA,KU760765
+A,CTX-M,CTX-M-137,2be,ESBL,A,NA,KF790923
+A,CTX-M,CTX-M-138,2be,ESBL,A,NA,KF526119
+A,CTX-M,CTX-M-139,2be,ESBL,A,NA,KC107824
+A,CTX-M,CTX-M-140,,ESBL,A,NA,NG_068166
+A,CTX-M,CTX-M-141,2be,ESBL,A,NA,KC964871
+A,CTX-M,CTX-M-142,2be,ESBL,A,NA,KF240809
+A,CTX-M,CTX-M-143,,ESBL,A,NA,MN715319
+A,CTX-M,CTX-M-144,2be,ESBL,A,NA,KJ020573
+A,CTX-M,CTX-M-145,,,,NA,
+A,CTX-M,CTX-M-146,,ESBL,A,NA,KY938173
+A,CTX-M,CTX-M-147,2be,ESBL,A,NA,KF513180
+A,CTX-M,CTX-M-148,2be,ESBL,A,NA,KJ020574
+A,CTX-M,CTX-M-149,,,,NA,
+A,CTX-M,CTX-M-150,2be,ESBL,A,NA,KF769131
+A,CTX-M,CTX-M-151,2be,ESBL,A,NA,AB916359
+A,CTX-M,CTX-M-152,,ESBL,N,Kluyvera georgiana ATCC 51603,LXEU01000033
+A,CTX-M,CTX-M-153,,ESBL,A,NA,MT156338
+A,CTX-M,CTX-M-154,,ESBL,A,NA,JQGM01000063
+A,CTX-M,CTX-M-155,2be,ESBL,A,NA,KM211508
+A,CTX-M,CTX-M-156,2be,ESBL,A,NA,KM211509
+A,CTX-M,CTX-M-157,2be,ESBL,A,NA,KM211510
+A,CTX-M,CTX-M-158,2be,ESBL,A,NA,KM211691
+A,CTX-M,CTX-M-159,2be,ESBL,A,NA,AB976602
+A,CTX-M,CTX-M-160,2be,ESBL,A,NA,KP050493
+A,CTX-M,CTX-M-161,2be,ESBL,A,NA,KP128034
+A,CTX-M,CTX-M-162,2be,ESBL,A,NA,KP681697
+A,CTX-M,CTX-M-163,2be,ESBL,A,NA,KP681698
+A,CTX-M,CTX-M-164,2be,ESBL,A,NA,KP727571
+A,CTX-M,CTX-M-165,2be,ESBL,A,NA,KP727572
+A,CTX-M,CTX-M-166,2be,ESBL,A,NA,KU978909
+A,CTX-M,CTX-M-167,2be,ESBL,A,NA,KR537428
+A,CTX-M,CTX-M-168,2be,ESBL,A,NA,KR537429
+A,CTX-M,CTX-M-169,2be,ESBL,A,NA,KR779864
+A,CTX-M,CTX-M-170,2be,ESBL,A,NA,KR822223
+A,CTX-M,CTX-M-171,2be,ESBL,A,NA,KT277545
+A,CTX-M,CTX-M-172,2be,ESBL,A,NA,KT251041
+A,CTX-M,CTX-M-173,2be,ESBL,A,NA,KT997884
+A,CTX-M,CTX-M-174,2be,ESBL,A,NA,KT997886
+A,CTX-M,CTX-M-175,2be,ESBL,A,NA,KT997887
+A,CTX-M,CTX-M-176,2be,ESBL,A,NA,KT997888
+A,CTX-M,CTX-M-177,2be,ESBL,A,NA,KT997889
+A,CTX-M,CTX-M-178,,ESBL,A,NA,KU586457
+A,CTX-M,CTX-M-179,2be,ESBL,A,NA,KU705393
+A,CTX-M,CTX-M-180,2be,ESBL,A,NA,KX056899
+A,CTX-M,CTX-M-181,2be,ESBL,A,NA,KX056900
+A,CTX-M,CTX-M-182,2be,ESBL,A,NA,KX056901
+A,CTX-M,CTX-M-183,2be,ESBL,A,NA,KX263246
+A,CTX-M,CTX-M-184,2be,ESBL,A,NA,KX263247
+A,CTX-M,CTX-M-185,2be,ESBL,N,Kluyvera ascorbata WCH1410,KX266838
+A,CTX-M,CTX-M-186,2be,ESBL,A,NA,KX446939
+A,CTX-M,CTX-M-187,,ESBL,A,NA,KX621166
+A,CTX-M,CTX-M-188,2be,ESBL,A,NA,KX676491
+A,CTX-M,CTX-M-189,2be,ESBL,A,NA,FJ657512
+A,CTX-M,CTX-M-190,2be,ESBL,A,NA,KX664469
+A,CTX-M,CTX-M-191,,ESBL,A,NA,KY271097
+A,CTX-M,CTX-M-192,,ESBL,A,NA,KY271098
+A,CTX-M,CTX-M-193,2be,ESBL,A,NA,KY563766
+A,CTX-M,CTX-M-194,2be,ESBL,A,NA,KY563767
+A,CTX-M,CTX-M-195,2be,ESBL,A,NA,KY563768
+A,CTX-M,CTX-M-196,2be,ESBL,A,NA,KY563769
+A,CTX-M,CTX-M-197,,ESBL,A,NA,KY646303
+A,CTX-M,CTX-M-198,,ESBL,A,NA,KY646304
+A,CTX-M,CTX-M-199,,ESBL,A,NA,KY786032
+A,CTX-M,CTX-M-200,,ESBL,A,NA,KY997188
+A,CTX-M,CTX-M-201,,ESBL,A,NA,KY997189
+A,CTX-M,CTX-M-202,,ESBL,A,NA,MF195067
+A,CTX-M,CTX-M-203,,ESBL,A,NA,MF196230
+A,CTX-M,CTX-M-204,,ESBL,A,NA,MF281085
+A,CTX-M,CTX-M-205,,ESBL,N,*Kluyvera georgiana 11A1213CRGN035,MG028655
+A,CTX-M,CTX-M-206,,ESBL,A,NA,KJ802520
+A,CTX-M,CTX-M-207,,ESBL,A,NA,LC348384
+A,CTX-M,CTX-M-208,,ESBL,A,NA,MH067958
+A,CTX-M,CTX-M-209,,ESBL,A,NA,MH067959
+A,CTX-M,CTX-M-210,,ESBL,A,NA,MH067960
+A,CTX-M,CTX-M-211,,ESBL,A,NA,MH067961
+A,CTX-M,CTX-M-212,,ESBL,A,NA,MH067962
+A,CTX-M,CTX-M-213,,ESBL,N,Kluyvera ascorbata,MH094805
+A,CTX-M,CTX-M-214,,ESBL,A,NA,MH121688
+A,CTX-M,CTX-M-215,,ESBL,A,NA,MH230880
+A,CTX-M,CTX-M-216,,ESBL,A,NA,MH243352
+A,CTX-M,CTX-M-217,,ESBL,A,NA,MH243354
+A,CTX-M,CTX-M-218,,ESBL,A,NA,MH243358
+A,CTX-M,CTX-M-219,,ESBL,A,NA,CP019080
+A,CTX-M,CTX-M-220,,ESBL,A,NA,MH450163
+A,CTX-M,CTX-M-221,,ESBL,A,NA,MH538139
+A,CTX-M,CTX-M-222,,ESBL,A,NA,MH685905
+A,CTX-M,CTX-M-223,,ESBL,A,NA,MH814718
+A,CTX-M,CTX-M-224,,ESBL,A,NA,MK033739
+A,CTX-M,CTX-M-225,,ESBL,A,NA,MK628510
+A,CTX-M,CTX-M-226,,ESBL,A,NA,MK704279
+A,CTX-M,CTX-M-227,,ESBL,A,NA,MN104597
+A,CTX-M,CTX-M-228,,ESBL,A,NA,MN219695
+A,CTX-M,CTX-M-229,,ESBL,A,NA,MN267698
+A,CTX-M,CTX-M-230,,ESBL,A,NA,MN550980
+A,CTX-M,CTX-M-231,,ESBL,A,NA,MN550981
+A,CTX-M,CTX-M-232,,ESBL,A,NA,MN550982
+A,CTX-M,CTX-M-233,,ESBL,A,NA,MN550983
+A,CTX-M,CTX-M-234,,ESBL,A,NA,MT156337
+A,CTX-M,CTX-M-235,,ESBL,A,NA,MT210560
+A,CTX-M,CTX-M-236,,ESBL,A,NA,CP044378
+A,CTX-M,CTX-M-237,,ESBL,A,NA,MT872414
+A,CTX-M,CTX-M-238,,ESBL,A,NA,MT872415
+A,CTX-M,CTX-M-239,,ESBL,A,NA,MT872416
+A,CTX-M,CTX-M-240,,ESBL,A,NA,JAAMGZ010000068
+A,CTX-M,CTX-M-241,,ESBL,A,NA,MT872418
+A,CTX-M,CTX-M-242,,ESBL,A,NA,MT969044
+A,CTX-M,CTX-M-243,,ESBL,A,NA,MW345818
+A,CTX-M,CTX-M-244,,ESBL,A,NA,MW385261
+A,CTX-M,CTX-M-245,,ESBL,A,NA,MN928785
+A,CTX-M,CTX-M-246,,ESBL,A,NA,MZ092824
+A,CTX-M,CTX-M-247,,ESBL,A,NA,MZ379780
+A,CTX-M,CTX-M-248,,ESBL,A,NA,DANUES010000092
+A,CTX-M,CTX-M-249,,ESBL,A,NA,DAMSAK010000104
+A,CTX-M,CTX-M-250,,,,NA,
+A,CTX-M,CTX-M-251,,ESBL,A,NA,OK217281
+A,CTX-M,CTX-M-252,,ESBL,A,NA,JALEFN010000066
+A,CTX-M,CTX-M-253,,ESBL,A,NA,AB770487
+A,CTX-M,CTX-M-254,,ESBL,A,NA,ON651487
+A,CTX-M,CTX-M-255,,ESBL,A,NA,JANAIJ010000077
+A,CTX-M,CTX-M-256,,ESBL,A,NA,OP081688
+A,CTX-M,CTX-M-257,,ESBL,A,NA,OP297846
+A,CTX-M,CTX-M-258,,ESBL,A,NA,OP346113
+A,CTX-M,CTX-M-259,,ESBL,A,NA,OP572233
+A,CTX-M,CTX-M-260,,ESBL,A,NA,OQ726107
+A,CTX-M,CTX-M-261,,ESBL,A,NA,CP094334
+A,CTX-M,CTX-M-262,,ESBL,A,NA,OQ135098
+A,CTX-M,CTX-M-263,,ESBL,A,NA,OQ135099
+A,CTX-M,CTX-M-264,,ESBL,A,NA,OQ135100
+A,CTX-M,CTX-M-265,,ESBL,A,NA,OQ135101
+A,CTX-M,CTX-M-266,,ESBL,A,NA,OR224962
+A,CTX-M,CTX-M-267,,ESBL,A,NA,JAUPMU010000029
+A,CTX-M,CTX-M-268,,ESBL,A,NA,OR350836
+A,CTX-M,CTX-M-269,,ESBL,A,NA,LC779874
+A,CTX-M,CTX-M-270,,ESBL,N,Kluyvera ascorbata,JAXOAR010000008
+A,CTX-M,CTX-M-271,,ESBL,A,NA,ABTDWX010000102
+A,CTX-M,CTX-M-272,,ESBL,A,NA,LC841927
+A,CTX-M,CTX-M-273,,ESBL,A,NA,PQ324802
+A,CTX-M,CTX-M-274,2be,ESBL,A,NA,PQ394541
+A,CTX-M,CTX-M-275,,ESBL,A,NA,PQ394542
+A,CTX-M,CTX-M-276,,ESBL,A,NA,PQ394543
+A,CTX-M,CTX-M-277,,ESBL,A,NA,PQ394544
+A,CTX-M,CTX-M-278,,ESBL,A,NA,PQ394545
+A,CTX-M,CTX-M-279,,ESBL,A,NA,PV075147
+A,CTX-M,CTX-M-280,,ESBL,A,NA,PV075149
+A,CTX-M,CTX-M-281,,ESBL,A,NA,PV075151
+A,CTX-M,CTX-M-282,,IR ESBL,A,NA,DAFMJB010000059
+A,CTX-M,CTX-M-283,,ESBL,N,Kluyvera sp. 142359,PV575350
+A,CTX-M,CTX-M-P5,2be,ESBL,A,NA,JF274245
+A,CTX-M,CTX-M-P6,2be,ESBL,A,NA,JF274248
+A,CTX-M,CTX-M-P44,2be,ESBL,A,NA,AY005110
+A,CTX-M,CTX-M-P45,2be,ESBL,A,NA,HQ913565
+A,GES,GES-1,2f,ESBL view,A,NA,HM370522
+A,GES,GES-2,2f,ESBL,A,NA,JZKY01000067
+A,GES,GES-3,2f,ESBL,A,NA,AB113580
+A,GES,GES-4,2f,carbapenemase,A,NA,AB116260
+A,GES,GES-5,2f,carbapenemase view,A,NA,KR014105
+A,GES,GES-6,2f,IR carbapenemase,A,NA,KX230795
+A,GES,GES-7,2f,ESBL,A,NA,HM453325
+A,GES,GES-8,2f,ESBL,A,NA,AF329699
+A,GES,GES-9,2f,ESBL,A,NA,AY920928
+A,GES,GES-10,2f,ESBL,A,NA,FJ820124
+A,GES,GES-11,2f,ESBL view,A,NA,FJ538287
+A,GES,GES-12,2f,ESBL view,A,NA,HM622145
+A,GES,GES-13,2f,ESBL,A,NA,GU169702
+A,GES,GES-14,2f,carbapenemase view,A,NA,GU207844
+A,GES,GES-15,2f,ESBL,A,NA,GU208678
+A,GES,GES-16,2f,carbapenemase,A,NA,HM173356
+A,GES,GES-17,2f,ESBL,A,NA,HQ874631
+A,GES,GES-18,2f,IR carbapenemase view,A,NA,JQ028729
+A,GES,GES-19,2f,ESBL,A,NA,JN596280
+A,GES,GES-20,2f,carbapenemase,A,NA,NC_019081
+A,GES,GES-21,2f,carbapenemase,A,NA,JQ772478
+A,GES,GES-22,2f,ESBL,A,NA,JX023441
+A,GES,GES-23,2f,ESBL,A,NA,KF179354
+A,GES,GES-24,2f,carbapenemase,A,NA,AB901141
+A,GES,GES-25,2f,carbapenemase,A,NA,KT732289
+A,GES,GES-26,2f,ESBL,A,NA,KP096411
+A,GES,GES-27,2f,,A,NA,KT151556
+A,GES,GES-28,2f,carbapenemase,A,NA,KT626944
+A,GES,GES-29,2f,,A,NA,KT997885
+A,GES,GES-30,2f,carbapenemase,A,NA,LC126615
+A,GES,GES-31,2f,ESBL,A,NA,KX034181
+A,GES,GES-32,2f,ESBL,A,NA,KX753225
+A,GES,GES-33,,carbapenemase,A,NA,KY783911
+A,GES,GES-34,,,A,NA,MG748726
+A,GES,GES-35,,,A,NA,MH388469
+A,GES,GES-36,,,A,NA,LC385763
+A,GES,GES-37,,,A,NA,LC385764
+A,GES,GES-38,,ESBL,A,NA,MH780082
+A,GES,GES-39,,carbapenemase,A,NA,MH780083
+A,GES,GES-40,,carbapenemase,A,NA,MK105833
+A,GES,GES-41,,carbapenemase,A,NA,MK880227
+A,GES,GES-42,,,A,NA,MN065796
+A,GES,GES-43,,,A,NA,MN219691
+A,GES,GES-44,,ESBL,A,NA,MT160807
+A,GES,GES-45,,ESBL,A,NA,LC558356
+A,GES,GES-46,,,A,NA,MW295358
+A,GES,GES-47,,carbapenemase,A,NA,LC612389
+A,GES,GES-48,,carbapenemase,A,NA,LC612390
+A,GES,GES-49,,carbapenemase,A,NA,LC637995
+A,GES,GES-50,,carbapenemase,A,NA,LC654878
+A,GES,GES-51,,carbapenemase,A,NA,AP022467
+A,GES,GES-52,,ESBL,A,NA,ON166564
+A,GES,GES-53,,carbapenemase,A,NA,ON418962
+A,GES,GES-54,,carbapenemase,A,NA,LC709174
+A,GES,GES-55,,,A,NA,ON714048
+A,GES,GES-56,,,A,NA,OP158701
+A,GES,GES-57,,,A,NA,OP716785
+A,GES,GES-58,,carbapenemase,A,NA,LC763412
+A,GES,GES-59,,,A,NA,ABLOOO020000132
+A,GES,GES-60,,ESBL,A,NA,PP695362
+A,GES,GES-61,,,A,NA,JAYGON010000276
+A,GES,GES-62,,,A,NA,PQ117759
+A,GES,GES-63,,,,NA,
+A,GES,GES-64,,,,NA,
+A,GES,GES-65,,,A,NA,PQ394547
+A,GES,GES-66,,carbapenemase,A,NA,JBFSES010000053
+A,GES,GES-67,,,A,NA,PV088249
+A,GES,GES-68,,,A,NA,PX238429
+A,GES,GES-69,,,A,NA,PX278758
+A,KPC,KPC-1,,,,NA,—
+A,KPC,KPC-2,2f,carbapenemase view,A,NA,LDDY01000008
+A,KPC,KPC-3,2f,carbapenemase,A,NA,KJ748372
+A,KPC,KPC-4,2f,carbapenemase,A,NA,JMUK01000029
+A,KPC,KPC-5,2f,carbapenemase,A,NA,LPOR01000022
+A,KPC,KPC-6,2f,carbapenemase,A,NA,EU555534
+A,KPC,KPC-7,2f,carbapenemase,A,NA,EU729727
+A,KPC,KPC-8,2f,IR carbapenemase,A,NA,FJ234412
+A,KPC,KPC-9,,,,NA,—
+A,KPC,KPC-10,2f,carbapenemase,A,NA,GQ140348
+A,KPC,KPC-11,2f,carbapenemase,A,NA,HM066995
+A,KPC,KPC-12,2f,ESBL,A,NA,HQ641422
+A,KPC,KPC-13,2f,carbapenemase,A,NA,HQ342889
+A,KPC,KPC-14,2f,IR ESBL,A,NA,JX524191
+A,KPC,KPC-15,2f,carbapenemase,A,NA,KC433553
+A,KPC,KPC-16,2f,carbapenemase,A,NA,KC465199
+A,KPC,KPC-17,2f,carbapenemase,A,NA,KC465200
+A,KPC,KPC-18,2f,carbapenemase,A,NA,KT884517
+A,KPC,KPC-19,2f,carbapenemase,A,NA,KJ775801
+A,KPC,KPC-20,2f,,A,NA,MF772496
+A,KPC,KPC-21,2f,carbapenemase,A,NA,LN609376
+A,KPC,KPC-22,2f,carbapenemase,A,NA,KM379100
+A,KPC,KPC-23,2f,carbapenemase,A,NA,MH450213
+A,KPC,KPC-24,2f,carbapenemase,A,NA,KR052099
+A,KPC,KPC-25,2f,IR ESBL,A,NA,KU216748
+A,KPC,KPC-26,2f,carbapenemase,A,NA,KX619622
+A,KPC,KPC-27,2f,carbapenemase,A,NA,KX828722
+A,KPC,KPC-28,2f,IR ESBL,A,NA,KY282958
+A,KPC,KPC-29,,IR carbapenemase,A,NA,KY563764
+A,KPC,KPC-30,,IR carbapenemase,A,NA,KY646302
+A,KPC,KPC-31,,IR ESBL,A,NA,MAPH01000113
+A,KPC,KPC-32,,IR ESBL,A,NA,MAPO01000050
+A,KPC,KPC-33,,IR ESBL,A,NA,CP025144
+A,KPC,KPC-34,,carbapenemase,A,NA,KU985429
+A,KPC,KPC-35,,IR ESBL,A,NA,MH404098
+A,KPC,KPC-36,,carbapenemase,A,NA,MH593787
+A,KPC,KPC-37,,carbapenemase,A,NA,MH718730
+A,KPC,KPC-38,,carbapenemase,A,NA,MK098861
+A,KPC,KPC-39,,IR ESBL,A,NA,MK118771
+A,KPC,KPC-40,,IR carbapenemase,A,NA,QRBR01000058
+A,KPC,KPC-41,,IR carbapenemase,A,NA,MK497255
+A,KPC,KPC-42,,carbapenemase,A,NA,MK467612
+A,KPC,KPC-43,,carbapenemase,A,NA,MK628511
+A,KPC,KPC-44,,IR carbapenemase,A,NA,MK823188
+A,KPC,KPC-45,,carbapenemase,A,NA,MN104596
+A,KPC,KPC-46,,IR ESBL,A,NA,MN267701
+A,KPC,KPC-47,,IR ESBL,A,NA,MN422012
+A,KPC,KPC-48,,IR ESBL,A,NA,MN422013
+A,KPC,KPC-49,,IR ESBL,A,NA,WIRG01000024
+A,KPC,KPC-50,,IR ESBL,A,NA,MN654342
+A,KPC,KPC-51,,IR ESBL,A,NA,MN725731
+A,KPC,KPC-52,,IR ESBL,A,NA,MN725732
+A,KPC,KPC-53,,IR ESBL,A,NA,WNWP01000038
+A,KPC,KPC-54,,carbapenemase,A,NA,MN854706
+A,KPC,KPC-55,,carbapenemase,A,NA,MT028409
+A,KPC,KPC-56,,carbapenemase,A,NA,NDBX01000081
+A,KPC,KPC-57,,IR ESBL,A,NA,MT358626
+A,KPC,KPC-58,,IR,A,NA,MT463289
+A,KPC,KPC-59,,carbapenemase,A,NA,MT463290
+A,KPC,KPC-60,,carbapenemase,A,NA,MT482411
+A,KPC,KPC-61,,IR ESBL,A,NA,MK559426
+A,KPC,KPC-62,,IR ESBL,A,NA,MT604163
+A,KPC,KPC-63,,IR ESBL,A,NA,MT604164
+A,KPC,KPC-64,,IR ESBL,A,NA,MT604165
+A,KPC,KPC-65,,IR ESBL,A,NA,MT604166
+A,KPC,KPC-66,,IR ESBL,A,NA,MT833884
+A,KPC,KPC-67,,IR carbapenemase,A,NA,MT809697
+A,KPC,KPC-68,,IR ESBL,A,NA,MT809698
+A,KPC,KPC-69,,IR ESBL,A,NA,MT809700
+A,KPC,KPC-70,,IR ESBL,A,NA,MT809701
+A,KPC,KPC-71,,IR ESBL,A,NA,MW015092
+A,KPC,KPC-72,,IR ESBL,A,NA,MT833885
+A,KPC,KPC-73,,IR ESBL,A,NA,MT833886
+A,KPC,KPC-74,,IR ESBL,A,NA,MT856045
+A,KPC,KPC-75,,carbapenemase,A,NA,MT920645
+A,KPC,KPC-76,,IR ESBL,A,NA,MT550690
+A,KPC,KPC-77,,carbapenemase,A,NA,MW030519
+A,KPC,KPC-78,,IR carbapenemase,A,NA,MW319056
+A,KPC,KPC-79,,IR ESBL,A,NA,MT875328
+A,KPC,KPC-80,,carbapenemase,A,NA,MW444845
+A,KPC,KPC-81,,carbapenemase,A,NA,MW444846
+A,KPC,KPC-82,,IR ESBL,A,NA,JAERIK010000005
+A,KPC,KPC-83,,carbapenemase,A,NA,MW581775
+A,KPC,KPC-84,,IR carbapenemase,A,NA,MW657985
+A,KPC,KPC-85,,carbapenemase,A,NA,MW896839
+A,KPC,KPC-86,,IR ESBL,A,NA,MZ067229
+A,KPC,KPC-87,,IR carbapenemase,A,NA,MZ067230
+A,KPC,KPC-88,,IR ESBL,A,NA,MZ067231
+A,KPC,KPC-89,,carbapenemase,A,NA,MZ401141
+A,KPC,KPC-90,,IR ESBL,A,NA,MZ404504
+A,KPC,KPC-91,,carbapenemase,A,NA,MZ404505
+A,KPC,KPC-92,,IR ESBL,A,NA,MZ461464
+A,KPC,KPC-93,,IR ESBL,A,NA,MZ569034
+A,KPC,KPC-94,,IR ESBL,A,NA,MZ646140
+A,KPC,KPC-95,,IR ESBL,A,NA,MZ646141
+A,KPC,KPC-96,,carbapenemase,A,NA,OK086970
+A,KPC,KPC-97,,carbapenemase,A,NA,OK086971
+A,KPC,KPC-98,,carbapenemase,A,NA,MZ893466
+A,KPC,KPC-99,,IR carbapenemase,A,NA,OK086803
+A,KPC,KPC-100,,IR carbapenemase,A,NA,ON521726
+A,KPC,KPC-101,,IR carbapenemase,A,NA,OK086805
+A,KPC,KPC-102,,carbapenemase,A,NA,OK652013
+A,KPC,KPC-103,,,A,NA,OL445423
+A,KPC,KPC-104,,,A,NA,OL445424
+A,KPC,KPC-105,,,A,NA,OL445426
+A,KPC,KPC-106,,,A,NA,OL445428
+A,KPC,KPC-107,,,A,NA,OL445425
+A,KPC,KPC-108,,,A,NA,OL445427
+A,KPC,KPC-109,,IR carbapenemase,A,NA,OL744263
+A,KPC,KPC-110,,IR,A,NA,CP100313
+A,KPC,KPC-111,,IR,A,NA,OL744330
+A,KPC,KPC-112,,IR ESBL,A,NA,OM177660
+A,KPC,KPC-113,,IR carbapenemase,A,NA,OM728506
+A,KPC,KPC-114,,IR carbapenemase,A,NA,OM728507
+A,KPC,KPC-115,,IR,A,NA,OM714909
+A,KPC,KPC-116,,carbapenemase,A,NA,OM729575
+A,KPC,KPC-117,,IR carbapenemase,A,NA,OM933711
+A,KPC,KPC-118,,carbapenemase,A,NA,OM933712
+A,KPC,KPC-119,,carbapenemase,A,NA,OM933713
+A,KPC,KPC-120,,carbapenemase,A,NA,OM933715
+A,KPC,KPC-121,,carbapenemase,A,NA,OM933717
+A,KPC,KPC-122,,carbapenemase,A,NA,OM933720
+A,KPC,KPC-123,,IR ESBL,A,NA,ON012820
+A,KPC,KPC-124,,IR carbapenemase,A,NA,ON221403
+A,KPC,KPC-125,,IR carbapenemase,A,NA,CP095778
+A,KPC,KPC-126,,carbapenemase,A,NA,OM830488
+A,KPC,KPC-127,,carbapenemase,A,NA,ON521725
+A,KPC,KPC-128,,carbapenemase,A,NA,ON521727
+A,KPC,KPC-129,,,A,NA,ON751738
+A,KPC,KPC-130,,,A,NA,JAMZRN010000028
+A,KPC,KPC-131,,carbapenemase,A,NA,ON823194
+A,KPC,KPC-132,,IR,A,NA,OP081092
+A,KPC,KPC-133,,carbapenemase,A,NA,OP081531
+A,KPC,KPC-134,,IR,A,NA,OP293349
+A,KPC,KPC-135,,IR,A,NA,OP205646
+A,KPC,KPC-136,,carbapenemase,A,NA,OQ579152
+A,KPC,KPC-137,,IR,A,NA,OR596987
+A,KPC,KPC-138,,IR ESBL,A,NA,OP432320
+A,KPC,KPC-139,,IR carbapenemase,A,NA,OP503887
+A,KPC,KPC-140,,IR carbapenemase,A,NA,OP503888
+A,KPC,KPC-141,,IR carbapenemase,A,NA,OP503889
+A,KPC,KPC-142,,IR carbapenemase,A,NA,OP503890
+A,KPC,KPC-143,,IR carbapenemase,A,NA,OP503891
+A,KPC,KPC-144,,IR carbapenemase,A,NA,MW440447
+A,KPC,KPC-145,,IR ESBL,A,NA,OP626310
+A,KPC,KPC-146,,carbapenemase,A,NA,OP696903
+A,KPC,KPC-147,,carbapenemase,A,NA,OP696904
+A,KPC,KPC-148,,,A,NA,NG_148625
+A,KPC,KPC-149,,carbapenemase,A,NA,OP778041
+A,KPC,KPC-150,,IR,A,NA,OP787490
+A,KPC,KPC-151,,IR ESBL,A,NA,OP823148
+A,KPC,KPC-152,,IR ESBL,A,NA,OP856888
+A,KPC,KPC-153,,IR ESBL,A,NA,OP884096
+A,KPC,KPC-154,,IR ESBL,A,NA,OQ096263
+A,KPC,KPC-155,,IR,A,NA,OQ139542
+A,KPC,KPC-156,,carbapenemase,A,NA,OQ390084
+A,KPC,KPC-157,,carbapenemase,A,NA,JALIZZ010000036
+A,KPC,KPC-158,,IR carbapenemase,A,NA,OQ305823
+A,KPC,KPC-159,,IR ESBL,A,NA,OQ450354
+A,KPC,KPC-160,,carbapenemase,A,NA,MW077228
+A,KPC,KPC-161,,carbapenemase,A,NA,OQ579137
+A,KPC,KPC-162,,carbapenemase,A,NA,OQ579138
+A,KPC,KPC-163,,carbapenemase,A,NA,OQ579139
+A,KPC,KPC-164,,carbapenemase,A,NA,OQ579140
+A,KPC,KPC-165,,carbapenemase,A,NA,OQ579141
+A,KPC,KPC-166,,carbapenemase,A,NA,DAGFBH010000045
+A,KPC,KPC-167,,,A,NA,OQ592370
+A,KPC,KPC-168,,IR carbapenemase,A,NA,OR568564
+A,KPC,KPC-169,,IR ESBL,A,NA,OQ856767
+A,KPC,KPC-170,,IR ESBL,A,NA,ABKQIY010000010
+A,KPC,KPC-171,,IR carbapenemase,A,NA,OQ856769
+A,KPC,KPC-172,,IR ESBL,A,NA,OQ856771
+A,KPC,KPC-173,,IR ESBL,A,NA,MW077230
+A,KPC,KPC-174,,IR carbapenemase,A,NA,OQ856773
+A,KPC,KPC-175,,IR ESBL,A,NA,OQ856774
+A,KPC,KPC-176,,IR carbapenemase,A,NA,OR687591
+A,KPC,KPC-177,,IR carbapenemase,A,NA,OQ856765
+A,KPC,KPC-178,,IR,A,NA,OQ926587
+A,KPC,KPC-179,,IR,A,NA,OR115556
+A,KPC,KPC-180,,IR carbapenemase,A,NA,OR206047
+A,KPC,KPC-181,,carbapenemase,A,NA,JAREOJ010000064
+A,KPC,KPC-182,,carbapenemase,A,NA,OR282796
+A,KPC,KPC-183,,carbapenemase,A,NA,OR282800
+A,KPC,KPC-184,,carbapenemase,A,NA,OR282801
+A,KPC,KPC-185,,IR ESBL,A,NA,OR359279
+A,KPC,KPC-186,,IR ESBL,A,NA,OR466746
+A,KPC,KPC-187,,IR,A,NA,OR466751
+A,KPC,KPC-188,,,,NA,
+A,KPC,KPC-189,,ESBL,A,NA,OR501577
+A,KPC,KPC-190,,IR,A,NA,OR499110
+A,KPC,KPC-191,,IR,A,NA,OR499111
+A,KPC,KPC-192,,IR ESBL,A,NA,OR529436
+A,KPC,KPC-193,,,A,NA,OR568565
+A,KPC,KPC-194,,IR ESBL,A,NA,OR578928
+A,KPC,KPC-195,,carbapenemase,A,NA,OR590804
+A,KPC,KPC-196,,IR carbapenemase,A,NA,OR612035
+A,KPC,KPC-197,,IR ESBL,A,NA,OR633287
+A,KPC,KPC-198,,,,NA,
+A,KPC,KPC-199,,,,NA,
+A,KPC,KPC-200,,,,NA,
+A,KPC,KPC-201,,IR ESBL,A,NA,JAUYZF010000003
+A,KPC,KPC-202,,IR carbapenemase,A,NA,OR839185
+A,KPC,KPC-203,,IR ESBL,A,NA,JAXHPW010000039
+A,KPC,KPC-204,,IR carbapenemase,A,NA,JAXUDR010000056
+A,KPC,KPC-205,,IR,A,NA,JAYEEW010000028
+A,KPC,KPC-206,,IR ESBL,A,NA,PP051499
+A,KPC,KPC-207,,IR ESBL,A,NA,PP125175
+A,KPC,KPC-208,,IR ESBL,A,NA,PP125176
+A,KPC,KPC-209,,IR ESBL,A,NA,PP165529
+A,KPC,KPC-210,,,,NA,
+A,KPC,KPC-211,,carbapenemase,A,NA,PP194258
+A,KPC,KPC-212,,carbapenemase,A,NA,PP194259
+A,KPC,KPC-213,,IR carbapenemase,A,NA,PP194260
+A,KPC,KPC-214,,IR carbapenemase,A,NA,PP194261
+A,KPC,KPC-215,,IR carbapenemase,A,NA,PP194263
+A,KPC,KPC-216,,IR carbapenemase,A,NA,PP379169
+A,KPC,KPC-217,,IR,A,NA,PP693362
+A,KPC,KPC-218,,IR,A,NA,PP693363
+A,KPC,KPC-219,,,,NA,
+A,KPC,KPC-220,,,,NA,
+A,KPC,KPC-221,,,,NA,
+A,KPC,KPC-222,,,,NA,
+A,KPC,KPC-223,,carbapenemase,A,NA,PP701811
+A,KPC,KPC-224,,IR carbapenemase,A,NA,PP728767
+A,KPC,KPC-225,,IR carbapenemase,A,NA,PP723735
+A,KPC,KPC-226,,IR ESBL,A,NA,PP770481
+A,KPC,KPC-227,,IR carbapenemase,A,NA,PP770482
+A,KPC,KPC-228,,IR ESBL,A,NA,PP860922
+A,KPC,KPC-229,,,,NA,
+A,KPC,KPC-230,,IR ESBL,A,NA,PP988013
+A,KPC,KPC-231,,carbapenemase,A,NA,PQ117760
+A,KPC,KPC-232,,carbapenemase,A,NA,PQ117762
+A,KPC,KPC-233,,IR carbapenemase,A,NA,PQ287843
+A,KPC,KPC-234,,IR carbapenemase,A,NA,PQ311675
+A,KPC,KPC-235,,,,NA,
+A,KPC,KPC-236,,carbapenemase,A,NA,PQ394549
+A,KPC,KPC-237,,carbapenemase,A,NA,PQ394550
+A,KPC,KPC-238,,carbapenemase,A,NA,PQ394551
+A,KPC,KPC-239,,carbapenemase,A,NA,PQ394552
+A,KPC,KPC-240,,carbapenemase,A,NA,PQ394553
+A,KPC,KPC-241,,carbapenemase,A,NA,PQ394554
+A,KPC,KPC-242,,carbapenemase,A,NA,PQ394555
+A,KPC,KPC-243,,carbapenemase,A,NA,PQ571658
+A,KPC,KPC-244,,carbapenemase,A,NA,ABEZTZ040000033
+A,KPC,KPC-245,,carbapenemase,A,NA,JBJGWA010000036
+A,KPC,KPC-246,,carbapenemase,A,NA,PQ666868
+A,KPC,KPC-247,,carbapenemase,A,NA,PQ666870
+A,KPC,KPC-248,,IR ESBL,A,NA,PQ666871
+A,KPC,KPC-249,,IR carbapenemase,A,NA,PQ763404
+A,KPC,KPC-250,,,A,NA,JBJJSZ010000066
+A,KPC,KPC-251,,carbapenemase,A,NA,PQ825746
+A,KPC,KPC-252,,IR carbapenemase,A,NA,PQ881806
+A,KPC,KPC-253,,,,NA,
+A,KPC,KPC-254,,,,NA,
+A,KPC,KPC-255,,IR ESBL,A,NA,PV068515
+A,KPC,KPC-256,,carbapenemase,A,NA,PV075146
+A,KPC,KPC-257,,carbapenemase,A,NA,PV075145
+A,KPC,KPC-258,,IR ESBL,A,NA,PV103143
+A,KPC,KPC-259,,IR ESBL,A,NA,PV103221
+A,KPC,KPC-260,,IR carbapenemase,A,NA,PV105721
+A,KPC,KPC-261,,IR,A,NA,PV107385
+A,KPC,KPC-262,,carbapenemase,A,NA,JBLMKQ010000073
+A,KPC,KPC-263,,carbapenemase,A,NA,PV219192
+A,KPC,KPC-264,,IR ESBL,A,NA,JBDKWS010000005
+A,KPC,KPC-265,,IR carbapenemase,A,NA,PV290226
+A,KPC,KPC-266,,IR carbapenemase,A,NA,PV335540
+A,KPC,KPC-267,,IR,A,NA,PV357208
+A,KPC,KPC-268,,IR,A,NA,PV357209
+A,KPC,KPC-269,,IR ESBL,A,NA,PV454371
+A,KPC,KPC-270,,IR carbapenemase,A,NA,PV487508
+A,KPC,KPC-271,,IR carbapenemase,A,NA,PV530466
+A,KPC,KPC-272,,IR ESBL,A,NA,PV615266
+A,KPC,KPC-273,,IR,A,NA,PV626809
+A,KPC,KPC-274,,IR,A,NA,PV626810
+A,KPC,KPC-275,,IR,A,NA,PV626811
+A,KPC,KPC-276,,IR carbapenemase,A,NA,MAPK01000127
+A,KPC,KPC-277,,IR carbapenemase,A,NA,PV666438
+A,KPC,KPC-278,,IR carbapenemase,A,NA,PV666439
+A,KPC,KPC-279,,IR,A,NA,PV759336
+A,KPC,KPC-280,,IR,A,NA,PV764590
+A,KPC,KPC-281,,carbapenemase,A,NA,PV791199
+A,KPC,KPC-282,,IR carbapenemase,A,NA,PX119674
+A,KPC,KPC-283,,IR,A,NA,PV809687
+A,KPC,KPC-284,,IR,A,NA,PV809688
+A,ROB,ROB-1,,broad spectrum,A and N,Actinobacillus pleuropneumoniae,S51028
+A,ROB,ROB-2,,,N,Mannheimia haemolytica 48,MH316128
+A,ROB,ROB-3,,,N,Moraxella pluranimalium,MUYU01000013
+A,ROB,ROB-4,,,N,Moraxella porci DSM 25326,MUYV01000026
+A,ROB,ROB-5,,,N,Moraxella sp. RCAD0137,LTCC01000022
+A,ROB,ROB-6,,,N,uncultured bacterium,KJ910989
+A,ROB,ROB-7,,,N,uncultured bacterium,KJ910995
+A,ROB,ROB-8,,,N,uncultured bacterium,KJ910996
+A,ROB,ROB-9,,,,NA,
+A,ROB,ROB-10,,,N,Glaesserella parasuis,WIGU01000059
+A,ROB,ROB-11,,,N,Pasteurella multocida,LC554899
+A,ROB,ROB-12,,,N,Pasteurella multocida,MW735842
+A,ROB,ROB-13,,,N,Bibersteinia trehalosi USDA-ARS-USMARC-192,CP003745
+A,SHV,SHV-1,2b,broad spectrum,A,NA,AY787643
+A,SHV,SHV-1b-b,2b,broad spectrum,A,NA,DQ166783
+A,SHV,SHV-2,2be,ESBL,A,NA,AF148851
+A,SHV,SHV-2a,2be,ESBL,A,NA,DQ889460
+A,SHV,SHV-3,2be,ESBL,N,Klebsiella pneumoniae,KX092356
+A,SHV,SHV-4,2be,,A,NA,LT985229
+A,SHV,SHV-5,2be,ESBL,A,NA,EF653399
+A,SHV,SHV-6,2be,,N,Klebsiella pneumoniae 1707142,DAGOBI010000132
+A,SHV,SHV-7,2be,ESBL,N,Enterobacter sp. MGH 14,AXLK01000004
+A,SHV,SHV-8,2be,ESBL,N,Escherichia coli,U92041
+A,SHV,SHV-9,2be,,A,NA,S82452
+A,SHV,SHV-10,2br,,,NA,—
+A,SHV,SHV-11,2b,broad spectrum,A,NA,AY293069
+A,SHV,SHV-12,2be,ESBL,A,NA,AY259163
+A,SHV,SHV-13,2be,ESBL,N,Klebsiella pneumoniae,AF164577
+A,SHV,SHV-14,2b,broad spectrum,N,Klebsiella pneumoniae,AF226622
+A,SHV,SHV-15,2be,ESBL,A,NA,AJ011428
+A,SHV,SHV-16,2be,ESBL,N,Klebsiella pneumoniae,AF072684
+A,SHV,SHV-17,,,,NA,
+A,SHV,SHV-18,2be,ESBL,A,NA,EU684753
+A,SHV,SHV-19,2b,,N,Klebsiella pneumoniae,DAGGWD010000033
+A,SHV,SHV-20,,,,NA,—
+A,SHV,SHV-21,,,,NA,—
+A,SHV,SHV-22,,,,NA,—
+A,SHV,SHV-23,,,,NA,—
+A,SHV,SHV-24,2be,ESBL,A,NA,AB023477
+A,SHV,SHV-25,2b,broad spectrum,N,Klebsiella pneumoniae,AF208796
+A,SHV,SHV-26,2b,broad spectrum,N,Klebsiella pneumoniae,AF227204
+A,SHV,SHV-27,2b,broad spectrum,N,Klebsiella pneumoniae,AF293345
+A,SHV,SHV-28,2b,broad spectrum,A,NA,AF299299
+A,SHV,SHV-29,2be,ESBL,N,Klebsiella pneumoniae,AF301532
+A,SHV,SHV-30,2be,ESBL,A,NA,AY661885
+A,SHV,SHV-31,2be,ESBL,N,Klebsiella pneumoniae,AY277255
+A,SHV,SHV-32,2b,broad spectrum,N,Klebsiella pneumoniae,AY037778
+A,SHV,SHV-33,2b,broad spectrum,N,Klebsiella pneumoniae,AY037779
+A,SHV,SHV-34,2be,ESBL,A,NA,AY036620
+A,SHV,SHV-35,2b,broad spectrum,A,NA,AY070258
+A,SHV,SHV-36,2b,broad spectrum,A,NA,AF467947
+A,SHV,SHV-37,2b,broad spectrum,N,Klebsiella pneumoniae,AF467948
+A,SHV,SHV-38,2b,broad spectrum,N,Klebsiella pneumoniae,AY079099
+A,SHV,SHV-39,,,,NA,—
+A,SHV,SHV-40,2b,broad spectrum,N,Klebsiella pneumoniae,AF535128
+A,SHV,SHV-41,2b,broad spectrum,N,Klebsiella pneumoniae,AF535129
+A,SHV,SHV-42,2b,broad spectrum,N,Klebsiella pneumoniae,AF535130
+A,SHV,SHV-43,2b,broad spectrum,A,NA,AY065991
+A,SHV,SHV-44,2b,broad spectrum,N,Klebsiella pneumoniae,AY259119
+A,SHV,SHV-45,2be,ESBL,N,Klebsiella pneumoniae,AF547625
+A,SHV,SHV-46,2be,ESBL,N,Klebsiella oxytoca,AY210887
+A,SHV,SHV-47,,,,NA,
+A,SHV,SHV-48,2b,broad spectrum,N,Klebsiella pneumoniae,AY263404
+A,SHV,SHV-49,2br,broad spectrum,N,Klebsiella pneumoniae,AY528718
+A,SHV,SHV-50,2b,broad spectrum,N,Klebsiella pneumoniae,AY288915
+A,SHV,SHV-51,2b,broad spectrum,N,Klebsiella pneumoniae,AY289548
+A,SHV,SHV-52,2br,IR broad spectrum,N,Klebsiella pneumoniae,HQ845196
+A,SHV,SHV-53,,,,NA,—
+A,SHV,SHV-54,,,,NA,
+A,SHV,SHV-55,2be,ESBL,N,Klebsiella pneumoniae,DQ054528
+A,SHV,SHV-56,2br,IR broad spectrum,N,Klebsiella pneumoniae,EU586041
+A,SHV,SHV-57,2be,ESBL,A,NA,AY223863
+A,SHV,SHV-58,,,,NA,
+A,SHV,SHV-59,2b,broad spectrum,A,NA,AY790341
+A,SHV,SHV-60,2b,broad spectrum,N,Klebsiella pneumoniae,AB302939
+A,SHV,SHV-61,2b,broad spectrum,N,Klebsiella pneumoniae,AJ866284
+A,SHV,SHV-62,2b,broad spectrum,N,Klebsiella pneumoniae,GU064395
+A,SHV,SHV-63,2b,broad spectrum,N,Klebsiella pneumoniae,EU342351
+A,SHV,SHV-64,2be,ESBL,N,Klebsiella pneumoniae,DQ174304
+A,SHV,SHV-65,2b,broad spectrum,N,Klebsiella pneumoniae,DQ174305
+A,SHV,SHV-66,2be,ESBL,N,Klebsiella pneumoniae,DQ174306
+A,SHV,SHV-67,2b,broad spectrum,N,Klebsiella pneumoniae,DQ174307
+A,SHV,SHV-68,,,,NA,
+A,SHV,SHV-69,2b,broad spectrum,N,Klebsiella pneumoniae,DQ174308
+A,SHV,SHV-70,2be,ESBL,A,NA,DQ013287
+A,SHV,SHV-71,2b,broad spectrum,N,Klebsiella pneumoniae,AM176546
+A,SHV,SHV-72,2br,IR broad spectrum,N,Klebsiella pneumoniae,AM176547
+A,SHV,SHV-73,2br,IR broad spectrum,N,Klebsiella pneumoniae,AM176548
+A,SHV,SHV-74,2b,broad spectrum,N,Klebsiella pneumoniae,AM176549
+A,SHV,SHV-75,2b,broad spectrum,N,Klebsiella pneumoniae,AM176550
+A,SHV,SHV-76,2b,broad spectrum,N,Klebsiella pneumoniae,EF210158
+A,SHV,SHV-77,2b,broad spectrum,A,NA,EF373975
+A,SHV,SHV-78,2b,broad spectrum,N,Klebsiella pneumoniae,FJ685658
+A,SHV,SHV-79,2b,broad spectrum,N,Klebsiella pneumoniae,AM176554
+A,SHV,SHV-80,2b,broad spectrum,N,Klebsiella pneumoniae,AM176555
+A,SHV,SHV-81,2b,broad spectrum,N,Klebsiella pneumoniae,AM176556
+A,SHV,SHV-82,2b,broad spectrum,N,Klebsiella pneumoniae,AM176557
+A,SHV,SHV-83,,,,NA,
+A,SHV,SHV-84,2br,,A,NA,DAGGVK010000093
+A,SHV,SHV-85,2b,broad spectrum,N,Klebsiella pneumoniae,DQ322460
+A,SHV,SHV-86,2be,ESBL,A,NA,DQ328802
+A,SHV,SHV-87,,,,NA,
+A,SHV,SHV-88,,,,NA,
+A,SHV,SHV-89,2b,broad spectrum,A,NA,DQ193536
+A,SHV,SHV-90,2be,,,NA,—
+A,SHV,SHV-91,2be,,,NA,—
+A,SHV,SHV-92,2br,IR broad spectrum,A,NA,DQ836922
+A,SHV,SHV-93,2b,broad spectrum,N,Klebsiella pneumoniae,EF373969
+A,SHV,SHV-94,2b,broad spectrum,N,Klebsiella pneumoniae,EF373970
+A,SHV,SHV-95,2b,broad spectrum,A,NA,EF373972
+A,SHV,SHV-96,2b,broad spectrum,A,NA,EF373971
+A,SHV,SHV-97,2b,broad spectrum,A,NA,EF373973
+A,SHV,SHV-98,2b,broad spectrum,N,Klebsiella pneumoniae,AM922304
+A,SHV,SHV-99,2b,broad spectrum,N,Klebsiella pneumoniae,AM922305
+A,SHV,SHV-100,2b,broad spectrum,N,Klebsiella pneumoniae,AM922306
+A,SHV,SHV-101,2b,broad spectrum,N,Klebsiella pneumoniae,EU155018
+A,SHV,SHV-102,2be,ESBL,A,NA,EU024485
+A,SHV,SHV-103,2b,broad spectrum,N,Klebsiella pneumoniae,EU032604
+A,SHV,SHV-104,2b,broad spectrum,A,NA,EU274581
+A,SHV,SHV-105,2be,ESBL,N,Klebsiella pneumoniae,FJ194944
+A,SHV,SHV-106,2be,ESBL,N,Klebsiella pneumoniae,AM941847
+A,SHV,SHV-107,2br,IR broad spectrum,N,Klebsiella pneumoniae,AM922308
+A,SHV,SHV-108,2b,broad spectrum,N,Klebsiella pneumoniae,HM751100
+A,SHV,SHV-109,2b,broad spectrum,N,Klebsiella pneumoniae,EU418913
+A,SHV,SHV-110,2b,broad spectrum,N,Klebsiella pneumoniae,HQ877614
+A,SHV,SHV-111,2b,broad spectrum,N,Klebsiella pneumoniae,AB372881
+A,SHV,SHV-112,,,,NA,—
+A,SHV,SHV-113,?,,,NA,—
+A,SHV,SHV-114,?,,,NA,—
+A,SHV,SHV-115,2b,broad spectrum,N,Klebsiella pneumoniae,MN550984
+A,SHV,SHV-116,2b,broad spectrum,N,Klebsiella pneumoniae,UKXT01000002
+A,SHV,SHV-117,?,,,NA,—
+A,SHV,SHV-118,,,,NA,
+A,SHV,SHV-119,2b,broad spectrum,N,Klebsiella pneumoniae,JX192924
+A,SHV,SHV-120,2b,broad spectrum,A,NA,JF812965
+A,SHV,SHV-121,2b,broad spectrum,N,Klebsiella pneumoniae,GQ428198
+A,SHV,SHV-122b,2b,broad spectrum,,NA,HM751103
+A,SHV,SHV-123,,,,NA,—
+A,SHV,SHV-124,,,,NA,—
+A,SHV,SHV-125,,,,NA,—
+A,SHV,SHV-126,,,,NA,—
+A,SHV,SHV-127,,,,NA,—
+A,SHV,SHV-128,2be,ESBL,A,NA,GU932590
+A,SHV,SHV-129,2be,ESBL,A,NA,GU827715
+A,SHV,SHV-130,,,,NA,
+A,SHV,SHV-131,,,,NA,
+A,SHV,SHV-132,2br,IR broad spectrum,N,Klebsiella pneumoniae,GU981741
+A,SHV,SHV-133,2b,broad spectrum,N,Klebsiella pneumoniae,AB551737
+A,SHV,SHV-134,2be,ESBL,N,Klebsiella pneumoniae,HM559945
+A,SHV,SHV-135,2b,broad spectrum,A,NA,HQ637576
+A,SHV,SHV-136,,,,NA,—
+A,SHV,SHV-137,2b,broad spectrum,N,Klebsiella pneumoniae,HQ661363
+A,SHV,SHV-138,,,,NA,
+A,SHV,SHV-139,,,,NA,
+A,SHV,SHV-140,,,,NA,—
+A,SHV,SHV-141,2be,ESBL,N,Klebsiella pneumoniae,JQ388884
+A,SHV,SHV-142,2b,broad spectrum,N,Klebsiella pneumoniae,JQ029959
+A,SHV,SHV-143,2b,broad spectrum,N,Klebsiella pneumoniae,JQ341060
+A,SHV,SHV-144,2b,broad spectrum,N,Klebsiella pneumoniae,JQ926986
+A,SHV,SHV-145,2b,broad spectrum,N,Klebsiella pneumoniae,JX013655
+A,SHV,SHV-146,2b,broad spectrum,N,Klebsiella pneumoniae,KC688283
+A,SHV,SHV-147,2b,broad spectrum,N,Klebsiella pneumoniae,JX121114
+A,SHV,SHV-148,2b,broad spectrum,N,Klebsiella pneumoniae,JX121115
+A,SHV,SHV-149,2b,broad spectrum,N,Klebsiella pneumoniae,JX121116
+A,SHV,SHV-150,2b,broad spectrum,N,Klebsiella pneumoniae,JX121117
+A,SHV,SHV-151,2b,broad spectrum,N,Klebsiella pneumoniae,JX121118
+A,SHV,SHV-152,2be,ESBL,N,Klebsiella pneumoniae,JX121119
+A,SHV,SHV-153,2be,ESBL,N,Klebsiella pneumoniae,JX121120
+A,SHV,SHV-154,2be,ESBL,N,Klebsiella pneumoniae,JX121121
+A,SHV,SHV-155,2b,broad spectrum,N,Klebsiella pneumoniae,JX121122
+A,SHV,SHV-156,2b,broad spectrum,N,Klebsiella pneumoniae,JX121123
+A,SHV,SHV-157,2b,broad spectrum,N,Klebsiella pneumoniae,JX121124
+A,SHV,SHV-158,2b,broad spectrum,N,Klebsiella pneumoniae,JX121125
+A,SHV,SHV-159,2b,broad spectrum,N,Klebsiella pneumoniae,JX121126
+A,SHV,SHV-160,2be,ESBL,N,Klebsiella pneumoniae,JX121127
+A,SHV,SHV-161,2b,broad spectrum,N,Klebsiella pneumoniae,JX121128
+A,SHV,SHV-162,2be,ESBL,N,Klebsiella pneumoniae,JX121129
+A,SHV,SHV-163,2be,ESBL,N,Klebsiella pneumoniae,JX121130
+A,SHV,SHV-164,2b,broad spectrum,N,Klebsiella pneumoniae,HE981194
+A,SHV,SHV-165,2be,ESBL,N,Klebsiella pneumoniae,JX121131
+A,SHV,SHV-166,,,,NA,
+A,SHV,SHV-167,,,,NA,
+A,SHV,SHV-168,2b,broad spectrum,N,Klebsiella pneumoniae,JX870080
+A,SHV,SHV-169,,,,NA,
+A,SHV,SHV-170,,,,NA,
+A,SHV,SHV-171,2b,broad spectrum,N,Klebsiella pneumoniae,FLAQ01000002
+A,SHV,SHV-172,2b,broad spectrum,N,Klebsiella pneumoniae,KF513177
+A,SHV,SHV-173,2b,broad spectrum,N,Klebsiella pneumoniae,KF513178
+A,SHV,SHV-174,,,,NA,
+A,SHV,SHV-175,2b,broad spectrum,N,Klebsiella pneumoniae,NG_242311
+A,SHV,SHV-176,,,,NA,
+A,SHV,SHV-177,,,,NA,
+A,SHV,SHV-178,2b,broad spectrum,N,Klebsiella pneumoniae,KF705209
+A,SHV,SHV-179,2b,broad spectrum,N,Klebsiella pneumoniae,KF705208
+A,SHV,SHV-180,2b,broad spectrum,N,Klebsiella pneumoniae,KP050487
+A,SHV,SHV-181,,,,NA,—
+A,SHV,SHV-182,2b,broad spectrum,N,Klebsiella pneumoniae,KP050489
+A,SHV,SHV-183,2be,ESBL,A,NA,HG934764
+A,SHV,SHV-184,,,,NA,—
+A,SHV,SHV-185,2b,broad spectrum,N,Klebsiella pneumoniae,KM233164
+A,SHV,SHV-186,2b,broad spectrum,N,Klebsiella pneumoniae,KM233165
+A,SHV,SHV-187,2b,broad spectrum,N,Klebsiella pneumoniae,LN515533
+A,SHV,SHV-188,2b,broad spectrum,N,Klebsiella pneumoniae,LN515534
+A,SHV,SHV-189,2b,broad spectrum,N,Klebsiella pneumoniae,KP050494
+A,SHV,SHV-190,2b,broad spectrum,N,Klebsiella pneumoniae,KP868753
+A,SHV,SHV-191,2b,broad spectrum,N,Klebsiella pneumoniae,KP868754
+A,SHV,SHV-192,,,,NA,—
+A,SHV,SHV-193,2b,broad spectrum,N,Klebsiella pneumoniae,KR347170
+A,SHV,SHV-194,2b,broad spectrum,N,Klebsiella pneumoniae,KX421191
+A,SHV,SHV-195,2b,broad spectrum,N,Klebsiella pneumoniae,KX619652
+A,SHV,SHV-196,2b,broad spectrum,N,Klebsiella pneumoniae,KX714286
+A,SHV,SHV-197,2b,broad spectrum,A,NA,KT946904
+A,SHV,SHV-198,2b,broad spectrum,N,Klebsiella pneumoniae 1409130,MF281086
+A,SHV,SHV-199,2b,broad spectrum,A,NA,MF373391
+A,SHV,SHV-200,2be,ESBL,N,Klebsiella pneumoniae CCUG 70747,MF871643
+A,SHV,SHV-201,2b,broad spectrum,N,Klebsiella pneumoniae,MF804905
+A,SHV,SHV-202,2b,broad spectrum,N,Klebsiella pneumoniae,MF804906
+A,SHV,SHV-203,2br,IR broad spectrum,N,Klebsiella pneumoniae N11-00072,MG028656
+A,SHV,SHV-204,2b,broad spectrum,N,Klebsiella pneumoniae,MH243356
+A,SHV,SHV-205,2b,broad spectrum,N,Klebsiella pneumoniae,MH814719
+A,SHV,SHV-206,2b,broad spectrum,N,Klebsiella pneumoniae,MH886581
+A,SHV,SHV-207,2b,broad spectrum,N,Klebsiella pneumoniae,KC688280
+A,SHV,SHV-208,2b,broad spectrum,N,Klebsiella pneumoniae,MH886583
+A,SHV,SHV-209,2b,broad spectrum,N,Klebsiella pneumoniae,KC688282
+A,SHV,SHV-210,2b,broad spectrum,N,Klebsiella pneumoniae,MH886585
+A,SHV,SHV-211,2b,broad spectrum,N,Klebsiella pneumoniae,MH886587
+A,SHV,SHV-212,2b,broad spectrum,N,Klebsiella pneumoniae,MH886588
+A,SHV,SHV-213,2b,broad spectrum,N,Klebsiella pneumoniae,MH886589
+A,SHV,SHV-214,2b,broad spectrum,N,Klebsiella pneumoniae,MH886590
+A,SHV,SHV-215,2b,broad spectrum,N,Klebsiella pneumoniae,MH886591
+A,SHV,SHV-216,2b,broad spectrum,N,Klebsiella pneumoniae,MH886592
+A,SHV,SHV-217,2b,broad spectrum,N,Klebsiella pneumoniae,MH886593
+A,SHV,SHV-218,2b,broad spectrum,N,Klebsiella pneumoniae,MH886594
+A,SHV,SHV-219,2b,broad spectrum,N,Klebsiella pneumoniae,MH886595
+A,SHV,SHV-220,2b,broad spectrum,N,Klebsiella pneumoniae,MH886596
+A,SHV,SHV-221,2b,broad spectrum,N,Klebsiella pneumoniae,MH886597
+A,SHV,SHV-222,2b,broad spectrum,N,Klebsiella pneumoniae,MH886598
+A,SHV,SHV-223,2b,broad spectrum,N,Klebsiella pneumoniae,MH886599
+A,SHV,SHV-224,2b,broad spectrum,N,Klebsiella pneumoniae,MH886600
+A,SHV,SHV-225,2b,broad spectrum,N,Klebsiella pneumoniae,MH886601
+A,SHV,SHV-226,2b,broad spectrum,N,Klebsiella pneumoniae,MH886602
+A,SHV,SHV-227,2b,broad spectrum,N,Klebsiella pneumoniae,MH886603
+A,SHV,SHV-228,2b,broad spectrum,N,Klebsiella pneumoniae,MH886604
+A,SHV,SHV-229,2b,broad spectrum,N,Klebsiella pneumoniae,MZ748304
+A,SHV,SHV-230,2be,ESBL,A,NA,OP762696
+A,SHV,SHV-231,2ber,IR ESBL,N,Klebsiella pneumoniae,OP951208
+A,SHV,SHV-232,2b,broad spectrum,N,Klebsiella pneumoniae,DAFXAO010000011
+A,SHV,SHV-233,2ber,IR ESBL,N,Klebsiella pneumoniae,OR826346
+A,SHV,SHV-234,2br,IR broad spectrum,N,Klebsiella pneumoniae,OR863406
+A,SHV,SHV-235,2br,broad spectrum,N,Klebsiella pneumoniae,DAFVIM010000002
+A,SHV,SHV-236,2br,broad spectrum,N,Klebsiella pneumoniae,ABLWJE010000001
+A,SHV,SHV-237,2br,broad spectrum,N,Klebsiella pneumoniae,DAGLWQ010000015
+A,SHV,SHV-238,2ber,IR ESBL,N,Klebsiella pneumoniae,OR880707
+A,SHV,SHV-239,2br,IR broad spectrum,N,Klebsiella pneumoniae,DAFYDT010000019
+A,SHV,SHV-240,2br,IR broad spectrum,N,Klebsiella pneumoniae,DAFXXO010000005
+A,SHV,SHV-241,2br,IR broad spectrum,N,Klebsiella pneumoniae,OR876333
+A,SHV,SHV-242,2br,IR broad spectrum,N,Klebsiella pneumoniae,DAGAQC010000004
+A,SHV,SHV-243,2b,broad spectrum,N,Klebsiella pneumoniae,DAPTUV010000001
+A,SHV,SHV-244,,,N,Klebsiella pneumoniae,DAGQEY010000270
+A,SHV,SHV-245,,,N,Klebsiella pneumoniae 21029,PP847210
+A,SHV,SHV-246,,,A,NA,PV075178
+A,SHV,SHV-247,,,A,NA,PV075179
+A,SHV,SHV-248,,,N,Klebsiella pneumoniae 23-010493-01,PV075180
+A,SHV,SHV-249,,,N,Klebsiella pneumoniae 22-118011-01,PV075181
+A,SHV,SHV-250,,,N,Klebsiella pneumoniae 23-009519-01,PV075182
+A,SHV,SHV-251,,,N,Klebsiella pneumoniae 23-127413-01,PV075183
+A,SHV,SHV-252,,,N,Klebsiella pneumoniae 23-028967-01,PV075184
+A,SHV,SHV-253,,,N,Klebsiella pneumoniae 335-2b,JBJLTU020000001
+A,SHV,SHV-254,,,N,Klebsiella pneumoniae 233-1c,JBJLSZ020000001
+A,SHV,SHV-255,,,N,Klebsiella pneumoniae 188-1a,PV712801
+A,SHV,SHV-P1,2b,,,NA,JN051143
+A,SHV,SHV-P2,2be,,,NA,AY150585
+A,SHV,SHV-P3,?,,N,Klebsiella pneumoniae,EU477409
+A,SHV,SHV-P7,?,,,NA,GQ390809
+A,SHV,SHV-P10,?,,,NA,GQ390807
+A,SHV,SHV-P13,?,,,NA,GQ390805
+A,SHV,SHV-P17,2b,,,NA,AF117745
+A,SHV,SHV-P29,?,,N,Escherichia coli 5556,GQ390808
+A,SHV,SHV-P35,?,,N,Klebsiella pneumoniae,AY590467
+A,SHV,SHV-P44,?2be,,,NA,AF117747
+A,SHV,SHV-P46,2b,,,NA,AF117746
+A,SHV,SHV-P47,?,,,NA,GQ390806
+A,SHV,SHV-P54,2b,,,NA,AF117744
+A,TEM,TEM-1,2b,broad spectrum,A,NA,AY263331
+A,TEM,TEM-2,2b,broad spectrum,A,NA,BN000925
+A,TEM,TEM-3,2be,ESBL,A,NA,FKZZ01000044
+A,TEM,TEM-4,2be,ESBL,A,NA,LK391770
+A,TEM,TEM-5,2be,ESBL,A,NA,NG_068215
+A,TEM,TEM-6,2be,ESBL,A,NA,X57972
+A,TEM,TEM-7,2be,ESBL,A,NA,NZ_BGKN01000023
+A,TEM,TEM-8,2be,ESBL,A,NA,X65252
+A,TEM,TEM-9,2be,ESBL,A,NA,KY271103
+A,TEM,TEM-10,2be,ESBL,A,NA,ADTP01000014
+A,TEM,TEM-11,2be,ESBL,A,NA,KP870110
+A,TEM,TEM-12,2be,ESBL,A,NA,LAAD01000027
+A,TEM,TEM-13,2b,broad spectrum,A,NA,—
+A,TEM,TEM-14,,,,NA,—
+A,TEM,TEM-15,2be,ESBL,A,NA,LEDF01000033
+A,TEM,TEM-16,2be,ESBL,A,NA,X65254
+A,TEM,TEM-17,2be,ESBL,A,NA,Y14574
+A,TEM,TEM-18,2be,ESBL,A,NA,—
+A,TEM,TEM-19,2be,ESBL,A,NA,JX042489
+A,TEM,TEM-20,2be,ESBL,A,NA,EU527189
+A,TEM,TEM-21,2be,ESBL,A,NA,Y17582
+A,TEM,TEM-22,2be,ESBL,A,NA,Y17583
+A,TEM,TEM-23,,,,NA,—
+A,TEM,TEM-24,2be,ESBL,A,NA,FO203354
+A,TEM,TEM-25,2be,ESBL,A,NA,—
+A,TEM,TEM-26,2be,ESBL,A,NA,LDCJ01000052
+A,TEM,TEM-27,2be,ESBL,A,NA,—
+A,TEM,TEM-28,2be,ESBL,A,NA,U37195
+A,TEM,TEM-29,2be,ESBL,A,NA,Y17584
+A,TEM,TEM-30,2br,broad spectrum,A,NA,AJ437107
+A,TEM,TEM-31,2br,broad spectrum,A,NA,KY739237
+A,TEM,TEM-32,2br,broad spectrum,A,NA,CXLQ01000061
+A,TEM,TEM-33,2br,broad spectrum,A,NA,GU371926
+A,TEM,TEM-34,2br,broad spectrum,A,NA,KC844056
+A,TEM,TEM-35,2br,broad spectrum,A,NA,KP860986
+A,TEM,TEM-36,2br,broad spectrum,A,NA,KY305958
+A,TEM,TEM-37,2br,broad spectrum,A,NA,DABBXO010000081
+A,TEM,TEM-38,2br,broad spectrum,A,NA,—
+A,TEM,TEM-39,2br,broad spectrum,A,NA,MN175303
+A,TEM,TEM-40,2br,broad spectrum,A,NA,FR717535
+A,TEM,TEM-41,,,,NA,
+A,TEM,TEM-42,,,,NA,—
+A,TEM,TEM-43,2be,ESBL,A,NA,U95363
+A,TEM,TEM-44,2br,broad spectrum,A,NA,—
+A,TEM,TEM-45,2br,broad spectrum,A,NA,X95401
+A,TEM,TEM-46,2be,ESBL,A,NA,—
+A,TEM,TEM-47,2be,ESBL,A,NA,Y10279
+A,TEM,TEM-48,2be,ESBL,A,NA,Y10280
+A,TEM,TEM-49,2be,ESBL,A,NA,Y10281
+A,TEM,TEM-50,2ber,ESBL + IRT,A,NA,—
+A,TEM,TEM-51,2br,broad spectrum,A,NA,—
+A,TEM,TEM-52,2be,ESBL,A,NA,JF776874
+A,TEM,TEM-53,2be,ESBL,A,NA,AF104441
+A,TEM,TEM-54,2br,broad spectrum,A,NA,AF104442
+A,TEM,TEM-55,2b,broad spectrum,A,NA,DQ286729
+A,TEM,TEM-56,2be,ESBL,A,NA,—
+A,TEM,TEM-57,2b,broad spectrum,A,NA,FJ405211
+A,TEM,TEM-58,2br,broad spectrum,A,NA,—
+A,TEM,TEM-59,,,,NA,—
+A,TEM,TEM-60,2be,ESBL,A,NA,AF047171
+A,TEM,TEM-61,2be,ESBL,A,NA,LC542923
+A,TEM,TEM-62,,,A,NA,
+A,TEM,TEM-63,2be,ESBL,A,NA,AF332513
+A,TEM,TEM-64,,,,NA,—
+A,TEM,TEM-65,2br,broad spectrum,A,NA,—
+A,TEM,TEM-66,2be,ESBL,A,NA,—
+A,TEM,TEM-67,2br,broad spectrum,A,NA,AF091113
+A,TEM,TEM-68,2ber,ESBL,A,NA,AJ239002
+A,TEM,TEM-69,,,,NA,
+A,TEM,TEM-70,?,,A,NA,AF188199
+A,TEM,TEM-71,2be,ESBL,A,NA,AF203816
+A,TEM,TEM-72,2be,ESBL,A,NA,AF157553
+A,TEM,TEM-73,2br,broad spectrum,A,NA,—
+A,TEM,TEM-74,2br,broad spectrum,A,NA,—
+A,TEM,TEM-75,,,,NA,—
+A,TEM,TEM-76,2br,broad spectrum,A,NA,AF190694
+A,TEM,TEM-77,2br,broad spectrum,A,NA,AF190695
+A,TEM,TEM-78,2br,broad spectrum,A,NA,AF190693
+A,TEM,TEM-79,2br,broad spectrum,A,NA,AF190692
+A,TEM,TEM-80,2br,broad spectrum,A,NA,AF347054
+A,TEM,TEM-81,2br,broad spectrum,A,NA,AF427127
+A,TEM,TEM-82,2br,broad spectrum,A,NA,AF427128
+A,TEM,TEM-83,2br,broad spectrum,A,NA,AF427129
+A,TEM,TEM-84,2br,broad spectrum,A,NA,AF427130
+A,TEM,TEM-85,2be,ESBL,A,NA,AJ277414
+A,TEM,TEM-86,2be,ESBL,A,NA,AJ277415
+A,TEM,TEM-87,2be,ESBL,A,NA,AF250872
+A,TEM,TEM-88,2be,ESBL,A,NA,AY027590
+A,TEM,TEM-89,,,,NA,—
+A,TEM,TEM-90,2b,broad spectrum,A,NA,AF351241
+A,TEM,TEM-91,2be,ESBL,A,NA,AB049569
+A,TEM,TEM-92,2be,ESBL,A,NA,AF143804
+A,TEM,TEM-93,2be,ESBL,A,NA,AJ318093
+A,TEM,TEM-94,2be,ESBL,A,NA,AJ318094
+A,TEM,TEM-95,2b,broad spectrum,A,NA,AJ308558
+A,TEM,TEM-96,?,,A,NA,AY092401
+A,TEM,TEM-97,,,A,NA,AF397067
+A,TEM,TEM-98,,,A,NA,AF397068
+A,TEM,TEM-99,,,A,NA,AF397066
+A,TEM,TEM-100,,,A,NA,
+A,TEM,TEM-101,2be,ESBL,A,NA,AF495873
+A,TEM,TEM-102,2be,ESBL,A,NA,AY040093
+A,TEM,TEM-103,2br,broad spectrum,A,NA,AAAGNS010000063
+A,TEM,TEM-104,?,,A,NA,HM036340
+A,TEM,TEM-105,?,,A,NA,AF516720
+A,TEM,TEM-106,2be,ESBL,A,NA,AY101578
+A,TEM,TEM-107,2be,ESBL,A,NA,AY101764
+A,TEM,TEM-108,?,,A,NA,AF506748
+A,TEM,TEM-109,2ber,ESBL,A,NA,AY628175
+A,TEM,TEM-110,?2b,broad spectrum,A,NA,AY072920
+A,TEM,TEM-111,?,,A,NA,AF468003
+A,TEM,TEM-112,2be,ESBL,A,NA,AY589493
+A,TEM,TEM-113,2be,ESBL,A,NA,AY589494
+A,TEM,TEM-114,2be,ESBL,A,NA,AY589495
+A,TEM,TEM-115,2be,ESBL,A,NA,AF535127
+A,TEM,TEM-116,2b,ESBL,A,NA,AB713995
+A,TEM,TEM-117,,,A,NA,NCLI01000117
+A,TEM,TEM-118,,,,NA,—
+A,TEM,TEM-119,,,A,NA,
+A,TEM,TEM-120,2be,ESBL,A,NA,AY243512
+A,TEM,TEM-121,2ber,ESBL,A,NA,AY271267
+A,TEM,TEM-122,2br,broad spectrum,A,NA,AY307100
+A,TEM,TEM-123,2be,ESBL,A,NA,AY327539
+A,TEM,TEM-124,2be,ESBL,A,NA,AY327540
+A,TEM,TEM-125,2ber,ESBL,A,NA,AY628176
+A,TEM,TEM-126,2be,ESBL,A,NA,AY628199
+A,TEM,TEM-127,2b,broad spectrum,A,NA,AY368236
+A,TEM,TEM-128,2b,broad spectrum,A,NA,AY368237
+A,TEM,TEM-129,2be,ESBL,A,NA,AJ746225
+A,TEM,TEM-130,2be,ESBL,A,NA,AJ866988
+A,TEM,TEM-131,2be,ESBL,A,NA,AY436361
+A,TEM,TEM-132,2be,ESBL,A,NA,AB201267
+A,TEM,TEM-133,2be,ESBL,A,NA,AY528425
+A,TEM,TEM-134,2be,ESBL,A,NA,AY574271
+A,TEM,TEM-135,2b,broad spectrum,A,NA,GQ149345
+A,TEM,TEM-136,2be,ESBL,A,NA,AY826417
+A,TEM,TEM-137,2be,ESBL,A,NA,AM286274
+A,TEM,TEM-138,2be,ESBL,A,NA,AY853593
+A,TEM,TEM-139,2be,ESBL,A,NA,DQ072853
+A,TEM,TEM-140,,,A,NA,
+A,TEM,TEM-141,2b,broad spectrum,A,NA,AY956335
+A,TEM,TEM-142,?,,A,NA,DQ388882
+A,TEM,TEM-143,2be,ESBL,A,NA,DQ075245
+A,TEM,TEM-144,2be,ESBL,A,NA,AM049400
+A,TEM,TEM-145,2br,broad spectrum,A,NA,DQ105528
+A,TEM,TEM-146,?,,A,NA,DQ105529
+A,TEM,TEM-147,2be,ESBL,A,NA,DQ279850
+A,TEM,TEM-148,?,,A,NA,AM087454
+A,TEM,TEM-149,2be,ESBL,A,NA,DQ369751
+A,TEM,TEM-150,?,,A,NA,FJ349257
+A,TEM,TEM-151,2ber,ESBL,A,NA,DQ834729
+A,TEM,TEM-152,2ber,ESBL,A,NA,DQ834728
+A,TEM,TEM-153,2be,ESBL,A,NA,KC149518
+A,TEM,TEM-154,2ber,ESBL,A,NA,FJ807656
+A,TEM,TEM-155,2be,ESBL,A,NA,DQ679961
+A,TEM,TEM-156,?,,A,NA,CP014489
+A,TEM,TEM-157,2be,ESBL,A,NA,DQ909059
+A,TEM,TEM-158,2ber,ESBL,A,NA,EF534736
+A,TEM,TEM-159,2br,broad spectrum,A,NA,EF136376
+A,TEM,TEM-160,2br,broad spectrum,A,NA,EF136377
+A,TEM,TEM-161,?,,A,NA,—
+A,TEM,TEM-162,?,,A,NA,EF468463
+A,TEM,TEM-163,?2br,broad spectrum,A,NA,EU815939
+A,TEM,TEM-164,2be,ESBL,A,NA,EU274580
+A,TEM,TEM-165,?,,A,NA,—
+A,TEM,TEM-166,?,,A,NA,FJ197316
+A,TEM,TEM-167,2be,ESBL,A,NA,FJ360884
+A,TEM,TEM-168,?2be,ESBL,A,NA,FJ919776
+A,TEM,TEM-169,2be,ESBL,A,NA,KP012538
+A,TEM,TEM-170,?,,A,NA,—
+A,TEM,TEM-171,?,,A,NA,LC142817
+A,TEM,TEM-172,?,,A,NA,—
+A,TEM,TEM-173,?,,A,NA,—
+A,TEM,TEM-174,?,,A,NA,—
+A,TEM,TEM-175,,,A,NA,
+A,TEM,TEM-176,?,,A,NA,LIGA01000024
+A,TEM,TEM-177,2be,ESBL,A,NA,FN652295
+A,TEM,TEM-178,2ber,ESBL,A,NA,X97254
+A,TEM,TEM-179,,,A,NA,
+A,TEM,TEM-180,,,A,NA,
+A,TEM,TEM-181,,,A,NA,KM977568
+A,TEM,TEM-182,2br,broad spectrum,A,NA,HQ317449
+A,TEM,TEM-183,2b,broad spectrum,A,NA,HQ529916
+A,TEM,TEM-184,2be,ESBL,A,NA,FR848831
+A,TEM,TEM-185,2br,broad spectrum,A,NA,JF795538
+A,TEM,TEM-186,2b,broad spectrum,A,NA,JN227084
+A,TEM,TEM-187,2be,ESBL,A,NA,HM246246
+A,TEM,TEM-188,2be,ESBL,A,NA,JN211012
+A,TEM,TEM-189,?,,A,NA,JN254627
+A,TEM,TEM-190,,,A,NA,JN416112
+A,TEM,TEM-191,?,,A,NA,KY432484
+A,TEM,TEM-192,,,,NA,—
+A,TEM,TEM-193,,,A,NA,JN935135
+A,TEM,TEM-194,,,A,NA,JN935136
+A,TEM,TEM-195,,,A,NA,JN935137
+A,TEM,TEM-196,,,A,NA,JQ034306
+A,TEM,TEM-197,2be,ESBL,A,NA,HQ877606
+A,TEM,TEM-198,?,,A,NA,AB700703
+A,TEM,TEM-199,,,,NA,—
+A,TEM,TEM-200,2be,ESBL,A,NA,
+A,TEM,TEM-201,?,,A,NA,JX310327
+A,TEM,TEM-202,2be,ESBL,A,NA,
+A,TEM,TEM-203,,,A,NA,
+A,TEM,TEM-204,2be,ESBL,A,NA,KR703576
+A,TEM,TEM-205,,,A,NA,KC900516
+A,TEM,TEM-206,2b,broad spectrum,A,NA,KC783461
+A,TEM,TEM-207,2be,ESBL,A,NA,AF308742
+A,TEM,TEM-208,,,A,NA,KC865667
+A,TEM,TEM-209,,,A,NA,KF240808
+A,TEM,TEM-210,,,A,NA,KJ484630
+A,TEM,TEM-211,2be,ESBL,A,NA,KF513179
+A,TEM,TEM-212,,,A,NA,KF481968
+A,TEM,TEM-213,,,A,NA,LJEE02000034
+A,TEM,TEM-214,,,A,NA,KP050491
+A,TEM,TEM-215,,,A,NA,KP050492
+A,TEM,TEM-216,,,A,NA,KF944358
+A,TEM,TEM-217,,,A,NA,HG934763
+A,TEM,TEM-218,,,A,NA,
+A,TEM,TEM-219,,,A,NA,KM114268
+A,TEM,TEM-220,,,A,NA,KM998962
+A,TEM,TEM-221,,,A,NA,
+A,TEM,TEM-222,,,A,NA,
+A,TEM,TEM-223,,,A,NA,
+A,TEM,TEM-224,,,A,NA,KU664545
+A,TEM,TEM-225,,,A,NA,KY432403
+A,TEM,TEM-226,,,A,NA,KY646301
+A,TEM,TEM-227,,,A,NA,KY418040
+A,TEM,TEM-228,,,A,NA,KY851075
+A,TEM,TEM-229,,,A,NA,MG821356
+A,TEM,TEM-230,,,A,NA,MG821377
+A,TEM,TEM-231,,,A,NA,MG821378
+A,TEM,TEM-232,,,A,NA,MH079593
+A,TEM,TEM-233,,,A,NA,MH270416
+A,TEM,TEM-234,,,A,NA,MH243353
+A,TEM,TEM-235,,,A,NA,GQ343167
+A,TEM,TEM-236,,ESBL,A,NA,MH133325
+A,TEM,TEM-237,,,A,NA,GQ983341
+A,TEM,TEM-238,,,A,NA,MK125014
+A,TEM,TEM-239,,,A,NA,JADWTR010000065
+A,TEM,TEM-240,,,A,NA,MK529911
+A,TEM,TEM-241,,,A,NA,MN065797
+A,TEM,TEM-242,,,A,NA,MN219693
+A,TEM,TEM-243,,,A,NA,MW261527
+A,TEM,TEM-244,,,A,NA,MZ026156
+A,TEM,TEM-245,,,A,NA,OM617737
+A,TEM,TEM-246,,,A,NA,OM617738
+A,TEM,TEM-247,,,A,NA,ON651488
+A,TEM,TEM-248,,,A,NA,OP142511
+A,TEM,TEM-249,,,A,NA,OP142512
+A,TEM,TEM-250,,,A,NA,OQ592371
+A,TEM,TEM-251,,,A,NA,JAINSE010000048
+A,TEM,TEM-252,,,A,NA,PP933208
+A,TEM,TEM-253,,,A,NA,PQ037599
+A,TEM,TEM-254,,,A,NA,PQ037600
+A,TEM,TEM-255,,,A,NA,PQ284151
+A,TEM,TEM-256,,,A,NA,PQ284152
+A,TEM,TEM-257,,,A,NA,PQ284153
+A,TEM,TEM-258,,,A,NA,PQ362078
+A,TEM,TEM-259,,,A,NA,PV075185
+A,TEM,TEM-260,,,A,NA,PV075188
+A,TEM,TEM-261,,,A,NA,PV075189
+A,TEM,TEM-262,,,A,NA,PV075190
+A,TEM,TEM-263,,IR broad spectrum,A,NA,DBFPZU010000060
+A,TEM,TEM-264,,,A,NA,JBJJAU010000011
+A,TEM,TEM-265,,,A,NA,PX115215
+A,TEM,TEM-266,,,A,NA,PX115216
+A,TEM,TEM-267,,,A,NA,PX115217
+A,TEM,TEM-268,,,A,NA,PX115218
+A,TEM,TEM-269,,,A,NA,PX115219
+A,TEM,TEM-270,,,A,NA,PX115220
+A,TEM,TEM-271,,,A,NA,PX115223
+A,TEM,TEM-272,,,A,NA,PX115224
+A,TEM,TEM-P14,?,,A,NA,JF949915
+A,TEM,TEM-P114,2br,broad spectrum,A,NA,AF062386
+A,TEM,TEM-P116,2be,ESBL,A,NA,X98047
+A,TEM,TEM-P117,2be,ESBL,A,NA,AY130284
+A,TEM,TEM-P118,2be,ESBL,A,NA,AY130285
+A,TEM,TEM-P120,2ber,ESBL + IRT,A,NA,AY039040
+A,TEM,TEM-P121,,,A,NA,JX050178
+A,TLA,TLA-1,,ESBL,A,NA,GU441460
+A,TLA,TLA-2,,,,NA,—
+A,TLA,TLA-3,,ESBL,A,NA,LRJO01000047
+A,TLA,TLA2-1,,ESBL,A,NA,AJ698325
+B1,IMP,IMP-1,3a,carbapenemase view,A,NA,EF027105
+B1,IMP,IMP-2,3a,carbapenemase,A,NA,AJ243491
+B1,IMP,IMP-3,3a,carbapenemase,A,NA,AB010417
+B1,IMP,IMP-4,3a,carbapenemase,A,NA,AF244145
+B1,IMP,IMP-5,3a,carbapenemase,A,NA,AF290912
+B1,IMP,IMP-6,3a,carbapenemase,A,NA,AB753460
+B1,IMP,IMP-7,3a,carbapenemase,A,NA,AF318077
+B1,IMP,IMP-8,3a,carbapenemase,A,NA,DQ845788
+B1,IMP,IMP-9,3a,carbapenemase,A,NA,FJ655384
+B1,IMP,IMP-10,3a,carbapenemase,A,NA,AB074435
+B1,IMP,IMP-11,3a,carbapenemase,A,NA,AB074436
+B1,IMP,IMP-12,3a,carbapenemase,A,NA,AJ420864
+B1,IMP,IMP-13,3a,carbapenemase,A,NA,JMUP01000026
+B1,IMP,IMP-14,3a,carbapenemase,A,NA,KJ406505
+B1,IMP,IMP-15,3a,carbapenemase,A,NA,AY553333
+B1,IMP,IMP-16,3a,carbapenemase,A,NA,AJ584652
+B1,IMP,IMP-17,3a,carbapenemase,A,NA,AJ512502
+B1,IMP,IMP-18,3a,carbapenemase,A,NA,AY780674
+B1,IMP,IMP-19,3a,carbapenemase,A,NA,AB201263
+B1,IMP,IMP-20,3a,carbapenemase,A,NA,AB196988
+B1,IMP,IMP-21,3a,carbapenemase,A,NA,AB204557
+B1,IMP,IMP-22,3a,carbapenemase,A,NA,AB754495
+B1,IMP,IMP-23,3a,carbapenemase,A,NA,DQ417222
+B1,IMP,IMP-24,3a,carbapenemase,A,NA,EF192154
+B1,IMP,IMP-25,3a,carbapenemase,A,NA,EU541448
+B1,IMP,IMP-26,3a,carbapenemase,A,NA,DQ307573
+B1,IMP,IMP-27,3a,carbapenemase,A,NA,JF894248
+B1,IMP,IMP-28,3a,carbapenemase,A,NA,HQ263342
+B1,IMP,IMP-29,3a,carbapenemase,A,NA,HQ438058
+B1,IMP,IMP-30,3a,carbapenemase,A,NA,KM589497
+B1,IMP,IMP-31,3a,carbapenemase,A,NA,KF148593
+B1,IMP,IMP-32,3a,carbapenemase,A,NA,JQ002629
+B1,IMP,IMP-33,3a,carbapenemase,A,NA,JN848782
+B1,IMP,IMP-34,3a,carbapenemase,A,NA,KM877517
+B1,IMP,IMP-35,3a,carbapenemase,A,NA,JF816544
+B1,IMP,IMP-36,,carbapenemase,,NA,
+B1,IMP,IMP-37,3a,carbapenemase,A,NA,JX131372
+B1,IMP,IMP-38,3a,carbapenemase,A,NA,HQ875573
+B1,IMP,IMP-39,3a,carbapenemase,A,NA,MK507818
+B1,IMP,IMP-40,3a,carbapenemase,A,NA,AB753457
+B1,IMP,IMP-41,3a,carbapenemase,A,NA,AB753458
+B1,IMP,IMP-42,3a,carbapenemase,A,NA,AB753456
+B1,IMP,IMP-43,3a,carbapenemase,A,NA,AB777500
+B1,IMP,IMP-44,3a,carbapenemase,A,NA,AB777501
+B1,IMP,IMP-45,3a,carbapenemase,A,NA,EU352796
+B1,IMP,IMP-46,,carbapenemase,A,NA,MK507819
+B1,IMP,IMP-47,,,,NA,—
+B1,IMP,IMP-48,3a,carbapenemase,A,NA,KM087857
+B1,IMP,IMP-49,3a,carbapenemase,A,NA,KP681694
+B1,IMP,IMP-50,3a,carbapenemase,A,NA,JAXAEM010000010
+B1,IMP,IMP-51,3a,carbapenemase,A,NA,LC031883
+B1,IMP,IMP-52,3a,carbapenemase,A,NA,LC055762
+B1,IMP,IMP-53,3a,carbapenemase,A,NA,HM106457
+B1,IMP,IMP-54,3a,carbapenemase,A,NA,KU052795
+B1,IMP,IMP-55,3a,carbapenemase,A,NA,KT935306
+B1,IMP,IMP-56,3a,carbapenemase,A,NA,KU315553
+B1,IMP,IMP-57,,carbapenemase,A,NA,
+B1,IMP,IMP-58,3a,carbapenemase,A,NA,KU647281
+B1,IMP,IMP-59,3a,carbapenemase,A,NA,KX196782
+B1,IMP,IMP-60,3a,carbapenemase,A,NA,LC159227
+B1,IMP,IMP-61,3a,carbapenemase,A,NA,KX462700
+B1,IMP,IMP-62,3a,carbapenemase,A,NA,KX753224
+B1,IMP,IMP-63,3a,carbapenemase,A,NA,KX821663
+B1,IMP,IMP-64,3a,carbapenemase,A,NA,KX949735
+B1,IMP,IMP-65,,carbapenemase,A,NA,KY315991
+B1,IMP,IMP-66,,carbapenemase,A,NA,LC190726
+B1,IMP,IMP-67,,carbapenemase,A,NA,MF281100
+B1,IMP,IMP-68,,carbapenemase,A,NA,MF669572
+B1,IMP,IMP-69,,carbapenemase,A,NA,MF678349
+B1,IMP,IMP-70,,carbapenemase,A,NA,MG748725
+B1,IMP,IMP-71,,carbapenemase,A,NA,MG818167
+B1,IMP,IMP-72,,carbapenemase,A,NA,
+B1,IMP,IMP-73,,carbapenemase,A,NA,MH021848
+B1,IMP,IMP-74,,carbapenemase,A,NA,MH243349
+B1,IMP,IMP-75,,carbapenemase,A,NA,MH243350
+B1,IMP,IMP-76,,carbapenemase,A,NA,LC389062
+B1,IMP,IMP-77,,carbapenemase,A,NA,LC389063
+B1,IMP,IMP-78,,carbapenemase,A,NA,LC389064
+B1,IMP,IMP-79,,carbapenemase,A,NA,MG873561
+B1,IMP,IMP-80,,carbapenemase,A,NA,LC420635
+B1,IMP,IMP-81,,carbapenemase,A,NA,MN017299
+B1,IMP,IMP-82,,carbapenemase,A,NA,MN057782
+B1,IMP,IMP-83,,carbapenemase,A,NA,MN104595
+B1,IMP,IMP-84,,carbapenemase,A,NA,MN219692
+B1,IMP,IMP-85,,carbapenemase,A,NA,MN510335
+B1,IMP,IMP-86,,carbapenemase,A,NA,MT241520
+B1,IMP,IMP-87,,carbapenemase,A,NA,MT241521
+B1,IMP,IMP-88,,carbapenemase,A,NA,LC558310
+B1,IMP,IMP-89,,carbapenemase,A,NA,MN961670
+B1,IMP,IMP-90,,carbapenemase,A,NA,MW811441
+B1,IMP,IMP-91,,carbapenemase,A,NA,CP059995
+B1,IMP,IMP-92,,carbapenemase,A,NA,OM280335
+B1,IMP,IMP-93,,carbapenemase,A,NA,JAKEVW010000034
+B1,IMP,IMP-94,,carbapenemase,A,NA,OM460740
+B1,IMP,IMP-95,,carbapenemase,A,NA,OM933716
+B1,IMP,IMP-96,,carbapenemase,A,NA,JACNSP010000038
+B1,IMP,IMP-97,,carbapenemase,A,NA,LC727551
+B1,IMP,IMP-98,,carbapenemase,A,NA,LC740578
+B1,IMP,IMP-99,,carbapenemase,A,NA,OQ533023
+B1,IMP,IMP-100,,carbapenemase,A,NA,CATODC010000003
+B1,IMP,IMP-101,,carbapenemase,A,NA,OR063824
+B1,IMP,IMP-102,,carbapenemase,A,NA,OR367336
+B1,IMP,IMP-103,,,,NA,
+B1,IMP,IMP-104,,,A,NA,PQ218333
+B1,IMP,IMP-105,,,A,NA,PQ394548
+B1,IMP,IMP-106,,,A,NA,PQ493434
+B1,IMP,IMP-107,,,,NA,
+B1,IMP,IMP-108,,,,NA,
+B1,IMP,IMP-109,,,,NA,
+B1,IMP,IMP-110,,,A,NA,PV035074
+B1,IMP,IMP-111,,,A,NA,PV055916
+B1,NDM,NDM-1,3a,carbapenemase view,A,NA,KJ018857
+B1,NDM,NDM-2,3a,carbapenemase,A,NA,JF703135
+B1,NDM,NDM-3,3a,carbapenemase,A,NA,JQ734687
+B1,NDM,NDM-4,3a,carbapenemase,A,NA,JQ348841
+B1,NDM,NDM-5,3a,carbapenemase,A,NA,KX062216
+B1,NDM,NDM-6,3a,carbapenemase,A,NA,JN967644
+B1,NDM,NDM-7,3a,carbapenemase,A,NA,KP826705
+B1,NDM,NDM-8,3a,carbapenemase,A,NA,KP265938
+B1,NDM,NDM-9,3a,carbapenemase,A,NA,KC999080
+B1,NDM,NDM-10,3a,carbapenemase,A,NA,KF361506
+B1,NDM,NDM-11,3a,carbapenemase,A,NA,KP265939
+B1,NDM,NDM-12,3a,carbapenemase,A,NA,AB926431
+B1,NDM,NDM-13,3a,carbapenemase,A,NA,LC012596
+B1,NDM,NDM-14,3a,carbapenemase,A,NA,KM210086
+B1,NDM,NDM-15,3a,carbapenemase,A,NA,KP735848
+B1,NDM,NDM-16a,3a,carbapenemase,A,NA,KP862821
+B1,NDM,NDM-16b,3a,carbapenemase,A,NA,KU285430
+B1,NDM,NDM-17,3a,carbapenemase,A,NA,KX812714
+B1,NDM,NDM-18,3a,carbapenemase,A,NA,KY503030
+B1,NDM,NDM-19,3a,carbapenemase,A,NA,MF370080
+B1,NDM,NDM-20,,carbapenemase,A,NA,KY654092
+B1,NDM,NDM-21,,carbapenemase,A,NA,MG183694
+B1,NDM,NDM-22,,carbapenemase,A,NA,MH243357
+B1,NDM,NDM-23,,carbapenemase,A,NA,MH450214
+B1,NDM,NDM-24,,carbapenemase,A,NA,MH450215
+B1,NDM,NDM-25,,carbapenemase,A,NA,MH986670
+B1,NDM,NDM-26,,carbapenemase,A,NA,MK079575
+B1,NDM,NDM-27,,carbapenemase,A,NA,MK105832
+B1,NDM,NDM-28,,carbapenemase,A,NA,MK425035
+B1,NDM,NDM-29,,carbapenemase,A,NA,MN624980
+B1,NDM,NDM-30,,carbapenemase,A,NA,MW306748
+B1,NDM,NDM-31,,carbapenemase,A,NA,MW306749
+B1,NDM,NDM-32,,,,NA,
+B1,NDM,NDM-33,,carbapenemase,A,NA,JAGTHW010000086
+B1,NDM,NDM-34,,carbapenemase,A,NA,MZ254705
+B1,NDM,NDM-35,,carbapenemase,A,NA,MZ265788
+B1,NDM,NDM-36,,carbapenemase,A,NA,JAHAWN010000063
+B1,NDM,NDM-37,,carbapenemase,A,NA,JAHAWM010000071
+B1,NDM,NDM-38,,carbapenemase,A,NA,MZ359766
+B1,NDM,NDM-39,,carbapenemase,A,NA,MZ748325
+B1,NDM,NDM-40,,carbapenemase,A,NA,MZ748326
+B1,NDM,NDM-41,,carbapenemase,A,NA,MZ913436
+B1,NDM,NDM-42,,carbapenemase,A,NA,ON205946
+B1,NDM,NDM-43,,carbapenemase,A,NA,ON954084
+B1,NDM,NDM-44,,carbapenemase,A,NA,OP288001
+B1,NDM,NDM-45,,carbapenemase,A,NA,OP696898
+B1,NDM,NDM-46,,carbapenemase,A,NA,OP696899
+B1,NDM,NDM-47,,carbapenemase,A,NA,OP696900
+B1,NDM,NDM-48,,carbapenemase,A,NA,OP696902
+B1,NDM,NDM-49,,carbapenemase,A,NA,OP966824
+B1,NDM,NDM-50,,carbapenemase,A,NA,NG_149664
+B1,NDM,NDM-51,,carbapenemase,A,NA,OQ442836
+B1,NDM,NDM-52,,carbapenemase,A,NA,OQ564973
+B1,NDM,NDM-53,,carbapenemase,A,NA,OQ595422
+B1,NDM,NDM-54,,carbapenemase,A,NA,OQ595423
+B1,NDM,NDM-55,,carbapenemase,A,NA,OQ708894
+B1,NDM,NDM-56,,,A,NA,JARWSI010000078
+B1,NDM,NDM-57,,,A,NA,JARXHV010000071
+B1,NDM,NDM-58,,,A,NA,OR081828
+B1,NDM,NDM-59,,,,NA,
+B1,NDM,NDM-60,,,A,NA,OR139852
+B1,NDM,NDM-61,,,A,NA,DAPGEA010000082
+B1,NDM,NDM-62,,,,NA,
+B1,NDM,NDM-63,,,,NA,
+B1,NDM,NDM-64,,,A,NA,PP238488
+B1,NDM,NDM-65,,,A,NA,PP296993
+B1,NDM,NDM-66,,,A,NA,PP479854
+B1,NDM,NDM-67,,,A,NA,PP503724
+B1,NDM,NDM-68,,,A,NA,PP503725
+B1,NDM,NDM-69,,,A,NA,LC810945
+B1,NDM,NDM-70,,,A,NA,PP895199
+B1,NDM,NDM-71,,,A,NA,PQ117761
+B1,NDM,NDM-72,,,A,NA,PQ117763
+B1,NDM,NDM-73,,,A,NA,PQ394556
+B1,NDM,NDM-74,,,A,NA,PQ394557
+B1,NDM,NDM-75,,,A,NA,PQ484195
+B1,NDM,NDM-76,,,A,NA,PQ484196
+B1,NDM,NDM-77,,,A,NA,PQ484197
+B1,NDM,NDM-78,,,A,NA,PQ484198
+B1,NDM,NDM-79,,,A,NA,PQ664912
+B1,NDM,NDM-80,,,,NA,
+B1,NDM,NDM-81,,,,NA,
+B1,NDM,NDM-82,,,A,NA,LC861705
+B1,NDM,NDM-83,,,A,NA,PV075117
+B1,NDM,NDM-84,,,A,NA,PV088247
+B1,NDM,NDM-85,,,A,NA,PV454384
+B1,NDM,NDM-86,,,A,NA,PV549322
+B1,NDM,NDM-87,,,A,NA,PV588279
+B1,NDM,NDM-88,,,A,NA,JBJJAU010000057
+B1,NDM,NDM-89,,,A,NA,PV665649
+B1,NDM,NDM-90,,,A,NA,PV700346
+B1,NDM,NDM-91,,,A,NA,PV700347
+B1,NDM,NDM-92,,,A,NA,PX238181
+B1,NDM,NDM-93,,,A,NA,LC895397
